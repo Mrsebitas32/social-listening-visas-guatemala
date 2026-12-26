@@ -1,0 +1,3189 @@
+{
+  "meta": {
+    "status": "verified",
+    "title": "Guatemala · Narcopolítica y Restricciones de Visas",
+    "subtitle": "Estudio de Escucha Digital e Inteligencia Reputacional · Corte al 26 de diciembre de 2026",
+    "periodFrom": "2026-11-26",
+    "periodTo": "2026-12-26",
+    "eventDate": "2026-12-23",
+    "generatedAt": "2026-12-26T13:15:00-05:00",
+    "methodologySummary": "Monitoreo de fuentes abiertas digitales (prensa nacional e internacional, X, TikTok, YouTube/Videos, blogs y portales web) con auditoría cualitativa de sentimiento dual e ironía. Canales cerrados o con acceso restringido en plataformas de Meta no forman parte de este corte."
+  },
+  "dailyTimeline": [
+    {
+      "date": "2026-12-23",
+      "dateLabel": "23 dic",
+      "mentions": 316,
+      "reach": 3279310,
+      "color": "#E11D48",
+      "driverTag": "Pico 11,9x sobre base",
+      "headline": "Estallido del comunicado y revelación de los 20 nombres",
+      "summary": "Washington anuncia revocación/denegación de visas bajo política de tolerancia cero contra el narcoterrorismo y financiamiento ilícito. Medios nacionales e internacionales difunden los 4 presidenciables, 8 diputados y 8 alcaldes; X y TikTok explotan en minutos."
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "24 dic",
+      "mentions": 223,
+      "reach": 1339829,
+      "color": "#662B81",
+      "driverTag": "Pico de Alegría (455k alc.)",
+      "headline": "Descargos políticos y ola de sátira navideña en TikTok",
+      "summary": "Se parte el discurso: Nery Ramos acusa posible presión/lobby, Carlos Pineda pide pruebas y la UNE habla de \"malentendido\", mientras Zury Ríos y VOS respaldan la medida. En TikTok domina la celebración navideña (\"regalo de Navidad\") y el debate sobre la ausencia de Neto Bran."
+    },
+    {
+      "date": "2026-12-25",
+      "dateLabel": "25 dic",
+      "mentions": 47,
+      "reach": 131834,
+      "color": "#0092A4",
+      "driverTag": "Efecto feriado navideño",
+      "headline": "Caída por Navidad, presión al TSE y respuestas locales",
+      "summary": "El volumen baja por el feriado, pero el debate se vuelve más jurídico y crítico en X: usuarios exigen al TSE no inscribir candidatos bajo el Art. 113; Luis Aguirre anuncia solicitud formal de motivos y el alcalde JJ Paredes niega nexos desde Petén."
+    },
+    {
+      "date": "2026-12-26",
+      "dateLabel": "26 dic",
+      "mentions": 3,
+      "reach": 311,
+      "color": "#D97706",
+      "driverTag": "Corte mediodía · Pausa",
+      "headline": "Resaca post-feriado y expectativa por nuevas rondas",
+      "summary": "Actividad mínima en la mañana del 26 dic a la espera del retorno de noticieros, columnistas y bancadas entre el 28 y 30 de diciembre. Sigue latente la advertencia oficial de que la lista de 20 personas no es definitiva."
+    }
+  ],
+  "mediaVsStreet": {
+    "media": {
+      "title": "Agenda Periodística (Prensa, Web y Blogs)",
+      "metrics": "286 menciones (48,6%) · 1,78 M de alcance",
+      "toneBadge": "94,8% tono neutro",
+      "bullets": [
+        "Cobertura institucional y cautelosa: replica el comunicado oficial y aclara que las restricciones no detallan expedientes judiciales.",
+        "Foco en el listado completo de 20 perfiles (4 presidenciables, 8 diputados, 8 alcaldes) y en las respuestas formales de UNE, Nery Ramos, Carlos Pineda, Luis Aguirre y JJ Paredes.",
+        "Análisis electoral técnico: criterios de inscripción 2027, impacto en bloques legislativos y advertencia de nuevas rondas."
+      ]
+    },
+    "street": {
+      "title": "Conversación Ciudadana (X, TikTok y Videos)",
+      "metrics": "303 menciones (51,4%) · 2,97 M de alcance",
+      "toneBadge": "78,8% del tono crítico",
+      "bullets": [
+        "En TikTok (1,48 M alc.) domina el tono celebratorio y sarcástico (\"regalo de Navidad\", \"aguinaldo inesperado\") junto a explicaciones directas del Art. 113 constitucional.",
+        "En X (26,1% negativo) predominan el escrutinio duro de periodistas, burlas a las excusas de los políticos y llamados explícitos al TSE para bloquear inscripciones.",
+        "Preguntas orgánicas ausentes en prensa tradicional: \"¿por qué no apareció Neto Bran?\", críticas a VOS por acoger ex-UNE y cinismo (\"igual Sandra pasa a segunda vuelta\")."
+      ]
+    },
+    "takeaway": "Mientras los medios informan con prudencia procesal, la conversación digital en X y TikTok ya emitió un veredicto reputacional duro contra los señalados y convirtió las visas en el primer filtro simbólico de la contienda 2027."
+  },
+  "fiveQuestions": [
+    {
+      "num": "01",
+      "question": "¿Qué sentimiento está generando la decisión de EE. UU.?",
+      "verdict": "Polarización asimétrica: celebración ciudadana en TikTok vs. indignación política en X",
+      "metric": "89,8% neutro · 8,8% negativo · 1,4% positivo (tono automático)",
+      "accent": "#0092A4",
+      "answer": "El tono automático parece mayoritariamente neutro por el peso informativo de la prensa (42,3%), pero la auditoría emocional y cualitativa revela una fuerte asimetría: la emoción de Alegría/Celebración lidera el alcance (469 mil el 24 dic en TikTok llamando la medida un \"regalo de Navidad\"), mientras Enojo (20 menc.) y Rechazo (14 menc.) se dirigen contra la clase política señalada, no contra la sanción."
+    },
+    {
+      "num": "02",
+      "question": "¿Qué dicen los ciudadanos guatemaltecos sobre el retiro de visas?",
+      "verdict": "Sátira navideña, exigencia de filtros al TSE y sospecha sobre \"quién faltó\"",
+      "metric": "51,4% del volumen y 62,6% del alcance viven en redes sociales",
+      "accent": "#662B81",
+      "answer": "En redes dominan tres reacciones populares: burlas navideñas (\"sin visa en Nochebuena\" / \"aguinaldo inesperado\"), presión al Tribunal Supremo Electoral bajo el Art. 113 constitucional para impedir candidaturas en 2027, y cuestionamientos sobre ausencias notables en la lista (destacando el debate viral en TikTok sobre Neto Bran)."
+    },
+    {
+      "num": "03",
+      "question": "¿Se interpreta como lucha anticorrupción o como injerencia extranjera?",
+      "verdict": "Domina ampliamente el marco anticorrupción/narcopolítica (2,4x sobre injerencia)",
+      "metric": "26,5% anticorrupción (156) y 52,8% narco (311) vs. 11,0% injerencia (65)",
+      "accent": "#059669",
+      "answer": "La tesis de intervención política o lobby electoral (impulsada por Nery Ramos y algunos análisis externos) solo alcanza el 11,0% de la conversación (582 mil de alcance). Más de la mitad del debate (52,8%) asume el encuadre de narcopolítica y un 26,5% lo lee como freno ante la impunidad local."
+    },
+    {
+      "num": "04",
+      "question": "¿Qué conversación genera sobre narcotráfico y financiamiento electoral?",
+      "verdict": "Se conecta de inmediato con el tablero presidencial y legislativo 2027",
+      "metric": "60,8% Elecciones 2027 (358) · 26,0% Financiamiento ilícito (153)",
+      "accent": "#D97706",
+      "answer": "El anuncio no se discute como un trámite migratorio aislado, sino como el primer sismo de las elecciones de 2027. Creadores, juristas y medios cuestionan quién financia las campañas de los partidos afectados (UNE, Cabal, Firmes, Servir, Vamos, Cambio) y si los 4 presidenciables podrán competir."
+    },
+    {
+      "num": "05",
+      "question": "¿Qué medios, periodistas y actores están impulsando la conversación?",
+      "verdict": "Agenda marcada por medios nacionales en X/TikTok y periodistas de investigación",
+      "metric": "Top amplificadores: TV Azteca GT (1,64M), Emisoras Unidas (1,51M), EFE (2,23M)",
+      "accent": "#E11D48",
+      "answer": "La noticia se amplifica por un bloque dual: prensa nacional y regional (Prensa Libre, La Hora, Emisoras Unidas, Soy502, Canal Antigua, Publinews, EFE, Infobae, El País) junto a periodistas críticos (@Sonny_Figueroa, @marvindelcid, @VoxPopuliGuate), juristas (@edgarortizgtm) y figuras políticas rivales (Edmond Mulet, Zury Ríos, VOS)."
+    }
+  ],
+  "kpis": {
+    "totalMentions": 589,
+    "eventWindowMentions": 589,
+    "baselineMentions": 718,
+    "total30dMentions": 1307,
+    "totalReach": 4751284,
+    "eventWindowReach": 4751284,
+    "total30dReach": 8672949,
+    "socialMentions": 303,
+    "socialSharePct": 51.4,
+    "socialReach": 2972891,
+    "pressMentions": 286,
+    "pressSharePct": 48.6,
+    "pressReach": 1778393,
+    "positive": 8,
+    "negative": 52,
+    "neutral": 529,
+    "positivePct": 1.4,
+    "negativePct": 8.8,
+    "neutralPct": 89.8,
+    "guatemalaSharePct": 36,
+    "usSharePct": 12.1,
+    "internationalSharePct": 31.9,
+    "unknownOriginSharePct": 32.1,
+    "ironyFlaggedCount": 14
+  },
+  "dualSentiment": {
+    "towardUsMeasure": {
+      "supportPct": 26.5,
+      "criticismPct": 11,
+      "neutralOrInfoPct": 62.5,
+      "supportCount": 156,
+      "criticismCount": 65,
+      "neutralCount": 368,
+      "basis": "Lectura comparada en coyuntura (23–26 dic): marco anticorrupción y tolerancia cero (156 menc., 26,5%) frente a marco de injerencia y presión política (65 menc., 11,0%)."
+    },
+    "towardGuatemalanPoliticians": {
+      "rejectionPct": 52.8,
+      "defensePct": 8.5,
+      "neutralOrInfoPct": 38.7,
+      "rejectionCount": 311,
+      "defenseCount": 50,
+      "neutralCount": 228,
+      "basis": "Lectura comparada en coyuntura (23–26 dic): crítica por narcopolítica y desconfianza (311 menc., 52,8%) frente a defensa partidaria y exigencia de pruebas (50 menc., 8,5%)."
+    },
+    "ironyNote": "El etiquetado automático subestima el humor político: gran parte de las menciones negativas en X y de las publicaciones de Alegría en TikTok (469 mil de alcance) son sátira navideña dirigida contra los políticos sancionados, no rechazo a la decisión de Washington."
+  },
+  "emotions": [
+    {
+      "key": "anger",
+      "label": "Enojo",
+      "emoji": "😠",
+      "polarity": "negative",
+      "mentions": 20,
+      "reach": 73220,
+      "pct": 21.5
+    },
+    {
+      "key": "surprise",
+      "label": "Sorpresa",
+      "emoji": "😮",
+      "polarity": "positive",
+      "mentions": 15,
+      "reach": 292563,
+      "pct": 16.1
+    },
+    {
+      "key": "disgust",
+      "label": "Rechazo",
+      "emoji": "🤢",
+      "polarity": "negative",
+      "mentions": 14,
+      "reach": 17249,
+      "pct": 15.1
+    },
+    {
+      "key": "joy",
+      "label": "Alegría",
+      "emoji": "😄",
+      "polarity": "positive",
+      "mentions": 11,
+      "reach": 469288,
+      "pct": 11.8
+    },
+    {
+      "key": "distrust",
+      "label": "Desconfianza",
+      "emoji": "🤨",
+      "polarity": "negative",
+      "mentions": 10,
+      "reach": 18206,
+      "pct": 10.8
+    },
+    {
+      "key": "fear",
+      "label": "Preocupación",
+      "emoji": "😨",
+      "polarity": "negative",
+      "mentions": 10,
+      "reach": 175451,
+      "pct": 10.8
+    },
+    {
+      "key": "anticipation",
+      "label": "Expectativa",
+      "emoji": "🤩",
+      "polarity": "positive",
+      "mentions": 7,
+      "reach": 54404,
+      "pct": 7.5
+    },
+    {
+      "key": "trust",
+      "label": "Confianza",
+      "emoji": "🤝",
+      "polarity": "positive",
+      "mentions": 3,
+      "reach": 448042,
+      "pct": 3.2
+    },
+    {
+      "key": "irony",
+      "label": "Ironía",
+      "emoji": "😏",
+      "polarity": "negative",
+      "mentions": 2,
+      "reach": 2121,
+      "pct": 2.2
+    },
+    {
+      "key": "sadness",
+      "label": "Tristeza",
+      "emoji": "😢",
+      "polarity": "negative",
+      "mentions": 1,
+      "reach": 150,
+      "pct": 1.1
+    }
+  ],
+  "lensCounts": {
+    "ALL": {
+      "mentions": 589,
+      "reach": 4751284,
+      "positive": 8,
+      "negative": 52,
+      "neutral": 529
+    },
+    "EEUU": {
+      "mentions": 443,
+      "reach": 4238164,
+      "positive": 5,
+      "negative": 36,
+      "neutral": 402
+    },
+    "NARCO": {
+      "mentions": 311,
+      "reach": 2999537,
+      "positive": 2,
+      "negative": 30,
+      "neutral": 279
+    },
+    "PRES": {
+      "mentions": 344,
+      "reach": 3686465,
+      "positive": 1,
+      "negative": 36,
+      "neutral": 307
+    },
+    "CIUD": {
+      "mentions": 303,
+      "reach": 2972891,
+      "positive": 6,
+      "negative": 41,
+      "neutral": 256
+    }
+  },
+  "dailySeries": [
+    {
+      "date": "2026-11-26",
+      "mentions": 29,
+      "reach": 160381,
+      "positive": 0,
+      "negative": 2,
+      "shortDate": "26 nov",
+      "neutral": 27
+    },
+    {
+      "date": "2026-11-27",
+      "mentions": 15,
+      "reach": 60028,
+      "positive": 0,
+      "negative": 1,
+      "shortDate": "27 nov",
+      "neutral": 14
+    },
+    {
+      "date": "2026-11-28",
+      "mentions": 10,
+      "reach": 10791,
+      "positive": 0,
+      "negative": 2,
+      "shortDate": "28 nov",
+      "neutral": 8
+    },
+    {
+      "date": "2026-11-29",
+      "mentions": 18,
+      "reach": 200933,
+      "positive": 0,
+      "negative": 2,
+      "shortDate": "29 nov",
+      "neutral": 16
+    },
+    {
+      "date": "2026-11-30",
+      "mentions": 31,
+      "reach": 418054,
+      "positive": 0,
+      "negative": 5,
+      "shortDate": "30 nov",
+      "neutral": 26
+    },
+    {
+      "date": "2026-12-01",
+      "mentions": 24,
+      "reach": 244305,
+      "positive": 0,
+      "negative": 4,
+      "shortDate": "1 dic",
+      "neutral": 20
+    },
+    {
+      "date": "2026-12-02",
+      "mentions": 16,
+      "reach": 17451,
+      "positive": 0,
+      "negative": 2,
+      "shortDate": "2 dic",
+      "neutral": 14
+    },
+    {
+      "date": "2026-12-03",
+      "mentions": 11,
+      "reach": 29325,
+      "positive": 1,
+      "negative": 0,
+      "shortDate": "3 dic",
+      "neutral": 10
+    },
+    {
+      "date": "2026-12-04",
+      "mentions": 22,
+      "reach": 82882,
+      "positive": 0,
+      "negative": 3,
+      "shortDate": "4 dic",
+      "neutral": 19
+    },
+    {
+      "date": "2026-12-05",
+      "mentions": 39,
+      "reach": 165974,
+      "positive": 0,
+      "negative": 1,
+      "shortDate": "5 dic",
+      "neutral": 38
+    },
+    {
+      "date": "2026-12-06",
+      "mentions": 62,
+      "reach": 208948,
+      "positive": 1,
+      "negative": 2,
+      "shortDate": "6 dic",
+      "neutral": 59
+    },
+    {
+      "date": "2026-12-07",
+      "mentions": 32,
+      "reach": 77618,
+      "positive": 0,
+      "negative": 3,
+      "shortDate": "7 dic",
+      "neutral": 29
+    },
+    {
+      "date": "2026-12-08",
+      "mentions": 32,
+      "reach": 143516,
+      "positive": 0,
+      "negative": 1,
+      "shortDate": "8 dic",
+      "neutral": 31
+    },
+    {
+      "date": "2026-12-09",
+      "mentions": 24,
+      "reach": 181068,
+      "positive": 0,
+      "negative": 1,
+      "shortDate": "9 dic",
+      "neutral": 23
+    },
+    {
+      "date": "2026-12-10",
+      "mentions": 34,
+      "reach": 168534,
+      "positive": 0,
+      "negative": 2,
+      "shortDate": "10 dic",
+      "neutral": 32
+    },
+    {
+      "date": "2026-12-11",
+      "mentions": 27,
+      "reach": 33613,
+      "positive": 1,
+      "negative": 0,
+      "shortDate": "11 dic",
+      "neutral": 26
+    },
+    {
+      "date": "2026-12-12",
+      "mentions": 14,
+      "reach": 9366,
+      "positive": 1,
+      "negative": 1,
+      "shortDate": "12 dic",
+      "neutral": 12
+    },
+    {
+      "date": "2026-12-13",
+      "mentions": 17,
+      "reach": 729832,
+      "positive": 0,
+      "negative": 3,
+      "shortDate": "13 dic",
+      "neutral": 14
+    },
+    {
+      "date": "2026-12-14",
+      "mentions": 24,
+      "reach": 79564,
+      "positive": 1,
+      "negative": 4,
+      "shortDate": "14 dic",
+      "neutral": 19
+    },
+    {
+      "date": "2026-12-15",
+      "mentions": 18,
+      "reach": 165413,
+      "positive": 1,
+      "negative": 2,
+      "shortDate": "15 dic",
+      "neutral": 15
+    },
+    {
+      "date": "2026-12-16",
+      "mentions": 21,
+      "reach": 104228,
+      "positive": 0,
+      "negative": 1,
+      "shortDate": "16 dic",
+      "neutral": 20
+    },
+    {
+      "date": "2026-12-17",
+      "mentions": 48,
+      "reach": 80481,
+      "positive": 0,
+      "negative": 1,
+      "shortDate": "17 dic",
+      "neutral": 47
+    },
+    {
+      "date": "2026-12-18",
+      "mentions": 36,
+      "reach": 42936,
+      "positive": 0,
+      "negative": 4,
+      "shortDate": "18 dic",
+      "neutral": 32
+    },
+    {
+      "date": "2026-12-19",
+      "mentions": 14,
+      "reach": 23277,
+      "positive": 0,
+      "negative": 0,
+      "shortDate": "19 dic",
+      "neutral": 14
+    },
+    {
+      "date": "2026-12-20",
+      "mentions": 22,
+      "reach": 117366,
+      "positive": 0,
+      "negative": 2,
+      "shortDate": "20 dic",
+      "neutral": 20
+    },
+    {
+      "date": "2026-12-21",
+      "mentions": 39,
+      "reach": 288731,
+      "positive": 2,
+      "negative": 0,
+      "shortDate": "21 dic",
+      "neutral": 37
+    },
+    {
+      "date": "2026-12-22",
+      "mentions": 39,
+      "reach": 77050,
+      "positive": 1,
+      "negative": 1,
+      "shortDate": "22 dic",
+      "neutral": 37
+    },
+    {
+      "date": "2026-12-23",
+      "mentions": 316,
+      "reach": 3279310,
+      "positive": 2,
+      "negative": 28,
+      "shortDate": "23 dic",
+      "neutral": 286
+    },
+    {
+      "date": "2026-12-24",
+      "mentions": 223,
+      "reach": 1339829,
+      "positive": 6,
+      "negative": 15,
+      "shortDate": "24 dic",
+      "neutral": 202
+    },
+    {
+      "date": "2026-12-25",
+      "mentions": 47,
+      "reach": 131834,
+      "positive": 0,
+      "negative": 9,
+      "shortDate": "25 dic",
+      "neutral": 38
+    },
+    {
+      "date": "2026-12-26",
+      "mentions": 3,
+      "reach": 311,
+      "positive": 0,
+      "negative": 0,
+      "shortDate": "26 dic",
+      "neutral": 3
+    }
+  ],
+  "platformDaily": {
+    "Noticias": [
+      {
+        "date": "2026-12-23",
+        "mentions": 132,
+        "reach": 806068,
+        "positive": 1,
+        "negative": 5,
+        "shortDate": "23 dic",
+        "neutral": 126
+      },
+      {
+        "date": "2026-12-24",
+        "mentions": 99,
+        "reach": 853826,
+        "positive": 1,
+        "negative": 6,
+        "shortDate": "24 dic",
+        "neutral": 92
+      },
+      {
+        "date": "2026-12-25",
+        "mentions": 16,
+        "reach": 58603,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "25 dic",
+        "neutral": 16
+      },
+      {
+        "date": "2026-12-26",
+        "mentions": 2,
+        "reach": 300,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "26 dic",
+        "neutral": 2
+      }
+    ],
+    "X (Twitter)": [
+      {
+        "date": "2026-12-23",
+        "mentions": 62,
+        "reach": 993927,
+        "positive": 0,
+        "negative": 18,
+        "shortDate": "23 dic",
+        "neutral": 44
+      },
+      {
+        "date": "2026-12-24",
+        "mentions": 39,
+        "reach": 210647,
+        "positive": 1,
+        "negative": 5,
+        "shortDate": "24 dic",
+        "neutral": 33
+      },
+      {
+        "date": "2026-12-25",
+        "mentions": 14,
+        "reach": 45288,
+        "positive": 0,
+        "negative": 7,
+        "shortDate": "25 dic",
+        "neutral": 7
+      },
+      {
+        "date": "2026-12-26",
+        "mentions": 0,
+        "reach": 0,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "26 dic",
+        "neutral": 0
+      }
+    ],
+    "TikTok": [
+      {
+        "date": "2026-12-23",
+        "mentions": 60,
+        "reach": 1249815,
+        "positive": 1,
+        "negative": 3,
+        "shortDate": "23 dic",
+        "neutral": 56
+      },
+      {
+        "date": "2026-12-24",
+        "mentions": 41,
+        "reach": 224157,
+        "positive": 4,
+        "negative": 3,
+        "shortDate": "24 dic",
+        "neutral": 34
+      },
+      {
+        "date": "2026-12-25",
+        "mentions": 8,
+        "reach": 6983,
+        "positive": 0,
+        "negative": 2,
+        "shortDate": "25 dic",
+        "neutral": 6
+      },
+      {
+        "date": "2026-12-26",
+        "mentions": 0,
+        "reach": 0,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "26 dic",
+        "neutral": 0
+      }
+    ],
+    "YouTube/Videos": [
+      {
+        "date": "2026-12-23",
+        "mentions": 38,
+        "reach": 157183,
+        "positive": 0,
+        "negative": 2,
+        "shortDate": "23 dic",
+        "neutral": 36
+      },
+      {
+        "date": "2026-12-24",
+        "mentions": 19,
+        "reach": 18610,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "24 dic",
+        "neutral": 19
+      },
+      {
+        "date": "2026-12-25",
+        "mentions": 5,
+        "reach": 19729,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "25 dic",
+        "neutral": 5
+      },
+      {
+        "date": "2026-12-26",
+        "mentions": 0,
+        "reach": 0,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "26 dic",
+        "neutral": 0
+      }
+    ],
+    "Blogs/Web": [
+      {
+        "date": "2026-12-23",
+        "mentions": 13,
+        "reach": 40802,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "23 dic",
+        "neutral": 13
+      },
+      {
+        "date": "2026-12-24",
+        "mentions": 20,
+        "reach": 17563,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "24 dic",
+        "neutral": 20
+      },
+      {
+        "date": "2026-12-25",
+        "mentions": 4,
+        "reach": 1231,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "25 dic",
+        "neutral": 4
+      },
+      {
+        "date": "2026-12-26",
+        "mentions": 0,
+        "reach": 0,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "26 dic",
+        "neutral": 0
+      }
+    ],
+    "Otras redes": [
+      {
+        "date": "2026-12-23",
+        "mentions": 11,
+        "reach": 31515,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "23 dic",
+        "neutral": 11
+      },
+      {
+        "date": "2026-12-24",
+        "mentions": 5,
+        "reach": 15026,
+        "positive": 0,
+        "negative": 1,
+        "shortDate": "24 dic",
+        "neutral": 4
+      },
+      {
+        "date": "2026-12-25",
+        "mentions": 0,
+        "reach": 0,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "25 dic",
+        "neutral": 0
+      },
+      {
+        "date": "2026-12-26",
+        "mentions": 1,
+        "reach": 11,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "26 dic",
+        "neutral": 1
+      }
+    ]
+  },
+  "lensDaily": {
+    "ALL": [
+      {
+        "date": "2026-12-23",
+        "mentions": 316,
+        "reach": 3279310,
+        "positive": 2,
+        "negative": 28,
+        "shortDate": "23 dic",
+        "neutral": 286
+      },
+      {
+        "date": "2026-12-24",
+        "mentions": 223,
+        "reach": 1339829,
+        "positive": 6,
+        "negative": 15,
+        "shortDate": "24 dic",
+        "neutral": 202
+      },
+      {
+        "date": "2026-12-25",
+        "mentions": 47,
+        "reach": 131834,
+        "positive": 0,
+        "negative": 9,
+        "shortDate": "25 dic",
+        "neutral": 38
+      },
+      {
+        "date": "2026-12-26",
+        "mentions": 3,
+        "reach": 311,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "26 dic",
+        "neutral": 3
+      }
+    ],
+    "EEUU": [
+      {
+        "date": "2026-12-23",
+        "mentions": 260,
+        "reach": 2915729,
+        "positive": 1,
+        "negative": 21,
+        "shortDate": "23 dic",
+        "neutral": 238
+      },
+      {
+        "date": "2026-12-24",
+        "mentions": 158,
+        "reach": 1243039,
+        "positive": 4,
+        "negative": 11,
+        "shortDate": "24 dic",
+        "neutral": 143
+      },
+      {
+        "date": "2026-12-25",
+        "mentions": 24,
+        "reach": 79246,
+        "positive": 0,
+        "negative": 4,
+        "shortDate": "25 dic",
+        "neutral": 20
+      },
+      {
+        "date": "2026-12-26",
+        "mentions": 1,
+        "reach": 150,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "26 dic",
+        "neutral": 1
+      }
+    ],
+    "NARCO": [
+      {
+        "date": "2026-12-23",
+        "mentions": 195,
+        "reach": 2381304,
+        "positive": 1,
+        "negative": 20,
+        "shortDate": "23 dic",
+        "neutral": 174
+      },
+      {
+        "date": "2026-12-24",
+        "mentions": 96,
+        "reach": 520942,
+        "positive": 1,
+        "negative": 8,
+        "shortDate": "24 dic",
+        "neutral": 87
+      },
+      {
+        "date": "2026-12-25",
+        "mentions": 19,
+        "reach": 97141,
+        "positive": 0,
+        "negative": 2,
+        "shortDate": "25 dic",
+        "neutral": 17
+      },
+      {
+        "date": "2026-12-26",
+        "mentions": 1,
+        "reach": 150,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "26 dic",
+        "neutral": 1
+      }
+    ],
+    "PRES": [
+      {
+        "date": "2026-12-23",
+        "mentions": 215,
+        "reach": 2581666,
+        "positive": 0,
+        "negative": 20,
+        "shortDate": "23 dic",
+        "neutral": 195
+      },
+      {
+        "date": "2026-12-24",
+        "mentions": 111,
+        "reach": 1075055,
+        "positive": 1,
+        "negative": 12,
+        "shortDate": "24 dic",
+        "neutral": 98
+      },
+      {
+        "date": "2026-12-25",
+        "mentions": 18,
+        "reach": 29744,
+        "positive": 0,
+        "negative": 4,
+        "shortDate": "25 dic",
+        "neutral": 14
+      },
+      {
+        "date": "2026-12-26",
+        "mentions": 0,
+        "reach": 0,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "26 dic",
+        "neutral": 0
+      }
+    ],
+    "CIUD": [
+      {
+        "date": "2026-12-23",
+        "mentions": 171,
+        "reach": 2432440,
+        "positive": 1,
+        "negative": 23,
+        "shortDate": "23 dic",
+        "neutral": 147
+      },
+      {
+        "date": "2026-12-24",
+        "mentions": 104,
+        "reach": 468440,
+        "positive": 5,
+        "negative": 9,
+        "shortDate": "24 dic",
+        "neutral": 90
+      },
+      {
+        "date": "2026-12-25",
+        "mentions": 27,
+        "reach": 72000,
+        "positive": 0,
+        "negative": 9,
+        "shortDate": "25 dic",
+        "neutral": 18
+      },
+      {
+        "date": "2026-12-26",
+        "mentions": 1,
+        "reach": 11,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "26 dic",
+        "neutral": 1
+      }
+    ]
+  },
+  "platforms": [
+    {
+      "platform": "Noticias",
+      "key": "Noticias",
+      "mentions": 249,
+      "sharePct": 42.3,
+      "reach": 1718797,
+      "positive": 2,
+      "negative": 11,
+      "neutral": 236,
+      "posRate": 0.8,
+      "negRate": 4.4,
+      "role": "Agenda informativa nacional e internacional; cobertura 94,8% neutra."
+    },
+    {
+      "platform": "X (Twitter)",
+      "key": "X (Twitter)",
+      "mentions": 115,
+      "sharePct": 19.5,
+      "reach": 1249862,
+      "positive": 1,
+      "negative": 30,
+      "neutral": 84,
+      "posRate": 0.9,
+      "negRate": 26.1,
+      "role": "Arena más polarizada (26,1% negativo): periodistas, sátira y presión al TSE."
+    },
+    {
+      "platform": "TikTok",
+      "key": "TikTok",
+      "mentions": 109,
+      "sharePct": 18.5,
+      "reach": 1480955,
+      "positive": 5,
+      "negative": 8,
+      "neutral": 96,
+      "posRate": 4.6,
+      "negRate": 7.3,
+      "role": "Mayor alcance por publicación (13,6 mil): celebraciones navideñas, Art. 113 y debate viral."
+    },
+    {
+      "platform": "YouTube/Videos",
+      "key": "YouTube/Videos",
+      "mentions": 62,
+      "sharePct": 10.5,
+      "reach": 195522,
+      "positive": 0,
+      "negative": 2,
+      "neutral": 60,
+      "posRate": 0,
+      "negRate": 3.2,
+      "role": "Noticieros audiovisuales (Prensa Libre, Canal Antigua, NTN24) y análisis largo."
+    },
+    {
+      "platform": "Blogs/Web",
+      "key": "Blogs/Web",
+      "mentions": 37,
+      "sharePct": 6.3,
+      "reach": 59596,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 37,
+      "posRate": 0,
+      "negRate": 0,
+      "role": "Columnas de opinión, portales secundarios y comunicados reproducidos."
+    },
+    {
+      "platform": "Otras redes",
+      "key": "Otras redes",
+      "mentions": 17,
+      "sharePct": 2.9,
+      "reach": 46552,
+      "positive": 0,
+      "negative": 1,
+      "neutral": 16,
+      "posRate": 0,
+      "negRate": 5.9,
+      "role": "Canales de Telegram y Bluesky replicando el listado de 20 señalados."
+    }
+  ],
+  "originBreakdown": [
+    {
+      "scope": "Guatemala (medios y cuentas geolocalizadas GT)",
+      "short": "Guatemala",
+      "mentions": 212,
+      "sharePct": 36,
+      "reach": 2213894,
+      "positive": 4,
+      "negative": 28,
+      "color": "#662B81"
+    },
+    {
+      "scope": "Sin geolocalización confirmada (incluye gran parte de TikTok/X GT)",
+      "short": "Sin geoloc.",
+      "mentions": 189,
+      "sharePct": 32.1,
+      "reach": 1183935,
+      "positive": 1,
+      "negative": 18,
+      "color": "#94A3B8"
+    },
+    {
+      "scope": "Otros países internacionales (MX, ES, CL, CO, SV, etc.)",
+      "short": "LatAm / Global",
+      "mentions": 117,
+      "sharePct": 19.9,
+      "reach": 866823,
+      "positive": 0,
+      "negative": 3,
+      "color": "#0092A4"
+    },
+    {
+      "scope": "Estados Unidos (US)",
+      "short": "Estados Unidos",
+      "mentions": 71,
+      "sharePct": 12.1,
+      "reach": 486632,
+      "positive": 3,
+      "negative": 3,
+      "color": "#F2BB39"
+    }
+  ],
+  "narratives": [
+    {
+      "id": "elecciones2027",
+      "mentions": 358,
+      "sharePct": 60.8,
+      "reach": 3159901,
+      "positive": 3,
+      "negative": 26,
+      "neutral": 329,
+      "lenses": [
+        "ALL",
+        "PRES",
+        "EEUU",
+        "CIUD"
+      ],
+      "sampleQuote": {
+        "author": "@edgarortizgtm · TikTok",
+        "text": "Debate constitucional sobre el Art. 113: ¿pueden inscribirse como candidatos en 2027 políticos a quienes EE. UU. revocó la visa por presuntos vínculos con el narcotráfico?"
+      }
+    },
+    {
+      "id": "narcopolitica",
+      "mentions": 311,
+      "sharePct": 52.8,
+      "reach": 2999537,
+      "positive": 2,
+      "negative": 30,
+      "neutral": 279,
+      "lenses": [
+        "ALL",
+        "NARCO",
+        "EEUU",
+        "CIUD"
+      ],
+      "sampleQuote": {
+        "author": "@edmondmulet / @Sonny_Figueroa",
+        "text": "El anuncio coloca el foco nacional sobre la penetración de la narcopolítica en partidos, Congreso y municipalidades de cara al ciclo electoral 2027."
+      }
+    },
+    {
+      "id": "anticorrupcion",
+      "mentions": 156,
+      "sharePct": 26.5,
+      "reach": 2007309,
+      "positive": 4,
+      "negative": 21,
+      "neutral": 131,
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "sampleQuote": {
+        "author": "Creadores ciudadanos · TikTok",
+        "text": "Respaldo a la política de \"tolerancia cero\" y celebraciones llamando el retiro de visas un \"regalo de Navidad\" frente a la percepción de impunidad local."
+      }
+    },
+    {
+      "id": "financiamiento",
+      "mentions": 153,
+      "sharePct": 26,
+      "reach": 1642464,
+      "positive": 2,
+      "negative": 13,
+      "neutral": 138,
+      "lenses": [
+        "ALL",
+        "NARCO",
+        "PRES"
+      ],
+      "sampleQuote": {
+        "author": "Debate ciudadano · TikTok y Prensa",
+        "text": "Llamados a la ciudadanía a exigir transparencia sobre el origen de los recursos que financian las campañas de los partidos implicados."
+      }
+    },
+    {
+      "id": "injerencia",
+      "mentions": 65,
+      "sharePct": 11,
+      "reach": 582233,
+      "positive": 0,
+      "negative": 3,
+      "neutral": 62,
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "PRES"
+      ],
+      "sampleQuote": {
+        "author": "Nery Ramos / Análisis editorial",
+        "text": "Preocupación de que restricciones migratorias se utilicen como presión política o incidencia electoral; críticas externas cuestionando el alcance de la medida."
+      }
+    },
+    {
+      "id": "pruebas",
+      "mentions": 50,
+      "sharePct": 8.5,
+      "reach": 322239,
+      "positive": 0,
+      "negative": 3,
+      "neutral": 47,
+      "lenses": [
+        "ALL",
+        "PRES",
+        "EEUU"
+      ],
+      "sampleQuote": {
+        "author": "Carlos Pineda / UNE / Luis Aguirre / JJ Paredes",
+        "text": "Exigencia de evidencias individuales y notificación formal frente a un comunicado que no detalla expedientes caso por caso; UNE lo calificó de \"malentendido\"."
+      }
+    }
+  ],
+  "actorStats": {
+    "sandra-torres": {
+      "mentions": 286,
+      "reach": 3387996,
+      "positive": 0,
+      "negative": 25,
+      "neutral": 261
+    },
+    "carlos-pineda": {
+      "mentions": 281,
+      "reach": 3354943,
+      "positive": 1,
+      "negative": 27,
+      "neutral": 253
+    },
+    "nery-ramos": {
+      "mentions": 266,
+      "reach": 3401824,
+      "positive": 0,
+      "negative": 19,
+      "neutral": 247
+    },
+    "roberto-arzu": {
+      "mentions": 246,
+      "reach": 3172246,
+      "positive": 0,
+      "negative": 17,
+      "neutral": 229
+    },
+    "luis-fernando-aguirre": {
+      "mentions": 130,
+      "reach": 1352630,
+      "positive": 0,
+      "negative": 10,
+      "neutral": 120
+    },
+    "esduin-javier": {
+      "mentions": 118,
+      "reach": 1747310,
+      "positive": 0,
+      "negative": 8,
+      "neutral": 110
+    },
+    "jose-ines-castillo": {
+      "mentions": 113,
+      "reach": 1071878,
+      "positive": 0,
+      "negative": 10,
+      "neutral": 103
+    },
+    "edilma-navarijo": {
+      "mentions": 85,
+      "reach": 829241,
+      "positive": 0,
+      "negative": 8,
+      "neutral": 77
+    },
+    "karen-ovalle": {
+      "mentions": 84,
+      "reach": 837656,
+      "positive": 0,
+      "negative": 6,
+      "neutral": 78
+    },
+    "carolina-orellana": {
+      "mentions": 81,
+      "reach": 862622,
+      "positive": 0,
+      "negative": 6,
+      "neutral": 75
+    },
+    "roderico-ramos": {
+      "mentions": 79,
+      "reach": 765799,
+      "positive": 0,
+      "negative": 6,
+      "neutral": 73
+    },
+    "juan-jose-paredes": {
+      "mentions": 76,
+      "reach": 832031,
+      "positive": 0,
+      "negative": 6,
+      "neutral": 70
+    },
+    "rudy-pereira": {
+      "mentions": 73,
+      "reach": 754695,
+      "positive": 0,
+      "negative": 6,
+      "neutral": 67
+    },
+    "leopoldo-salazar": {
+      "mentions": 70,
+      "reach": 697054,
+      "positive": 0,
+      "negative": 6,
+      "neutral": 64
+    },
+    "filomeno-hernandez": {
+      "mentions": 70,
+      "reach": 694679,
+      "positive": 0,
+      "negative": 6,
+      "neutral": 64
+    },
+    "isel-suniga": {
+      "mentions": 69,
+      "reach": 738105,
+      "positive": 0,
+      "negative": 6,
+      "neutral": 63
+    },
+    "sergio-arana": {
+      "mentions": 68,
+      "reach": 678867,
+      "positive": 0,
+      "negative": 4,
+      "neutral": 64
+    },
+    "carlos-marroquin": {
+      "mentions": 66,
+      "reach": 701013,
+      "positive": 0,
+      "negative": 6,
+      "neutral": 60
+    },
+    "miguel-jordan": {
+      "mentions": 19,
+      "reach": 237188,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 19
+    },
+    "sofia-hernandez": {
+      "mentions": 11,
+      "reach": 173586,
+      "positive": 0,
+      "negative": 1,
+      "neutral": 10
+    }
+  },
+  "mediaEcosystem": {
+    "topNationalMedia": [
+      {
+        "domain": "Prensa Libre",
+        "channelHint": "Web · YouTube (699k)",
+        "angle": "Criterios de inscripción electoral 2027 y advertencia de lista no definitiva",
+        "scope": "Nacional GT"
+      },
+      {
+        "domain": "La Hora",
+        "channelHint": "Web · X (601k)",
+        "angle": "Respuestas de señalados y contraste crítico con exoperadores UNE hoy en VOS",
+        "scope": "Nacional GT"
+      },
+      {
+        "domain": "Emisoras Unidas",
+        "channelHint": "Web · X (1,51M)",
+        "angle": "Seguimiento continuo a comunicados de Nery Ramos, UNE y Carlos Pineda",
+        "scope": "Nacional GT"
+      },
+      {
+        "domain": "TV Azteca Guate",
+        "channelHint": "TikTok (1,64M)",
+        "angle": "Mayor alcance audiovisual en formato corto resumiendo a los 4 presidenciables",
+        "scope": "Nacional GT"
+      },
+      {
+        "domain": "Soy502",
+        "channelHint": "Web digital",
+        "angle": "Perfilamiento de los 20 señalados e historia del financiamiento ilícito en GT",
+        "scope": "Nacional GT"
+      },
+      {
+        "domain": "Publinews GT",
+        "channelHint": "Web digital",
+        "angle": "Respaldo de SERVIR a Pineda, petición legal de Luis Aguirre y apoyo de Zury Ríos",
+        "scope": "Nacional GT"
+      },
+      {
+        "domain": "Canal Antigua",
+        "channelHint": "Web · X (605k) · YT (178k)",
+        "angle": "Análisis de política exterior sobre impacto institucional y partidario",
+        "scope": "Nacional GT"
+      },
+      {
+        "domain": "CRN Noticias / Metro Redes",
+        "channelHint": "Cobertura departamental",
+        "angle": "Desglose territorial de los 8 alcaldes (incl. JJ Paredes en Petén)",
+        "scope": "Departamental GT"
+      }
+    ],
+    "topInternationalMedia": [
+      {
+        "domain": "EFE Noticias",
+        "channelHint": "Agencia · X (2,23M)",
+        "angle": "Cable matriz: retiro de visas a 4 aspirantes presidenciales y 16 actores políticos",
+        "scope": "Internacional"
+      },
+      {
+        "domain": "NTN24",
+        "channelHint": "YouTube (2,33M)",
+        "angle": "Cobertura audiovisual de mayor audiencia regional sobre Centroamérica",
+        "scope": "Internacional"
+      },
+      {
+        "domain": "Infobae América",
+        "channelHint": "Web · X (1,34M)",
+        "angle": "Defensa del subsecretario Landau (\"la visa es un privilegio, no un derecho\")",
+        "scope": "Internacional"
+      },
+      {
+        "domain": "El País América",
+        "channelHint": "Web · X (617k)",
+        "angle": "Reconfiguración del tablero electoral 2027 y seguridad nacional",
+        "scope": "Internacional"
+      },
+      {
+        "domain": "AP News / UPI / Euronews",
+        "channelHint": "Cobertura global",
+        "angle": "Proyección internacional sobre combate al narcoterrorismo y campañas ilícitas",
+        "scope": "Global"
+      },
+      {
+        "domain": "El Universal MX / Semana / BioBioChile",
+        "channelHint": "Prensa LatAm",
+        "angle": "Lectura regional del golpe a redes de narcopolítica en Guatemala",
+        "scope": "Latinoamérica"
+      }
+    ],
+    "topAuthors": [
+      {
+        "name": "tvaztecaguateoficial",
+        "platform": "TikTok",
+        "role": "Medio de comunicación",
+        "origin": "Guatemala",
+        "followers": 1638980,
+        "reach": 1638980,
+        "influenceScore": 1,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "https://www.tiktok.com/@tvaztecaguateoficial/video/7722575681783106822",
+        "profileUrl": "https://www.tiktok.com/@tvaztecaguateoficial"
+      },
+      {
+        "name": "UHN_Plus",
+        "platform": "X (Twitter)",
+        "role": "Medio de comunicación",
+        "origin": "Internacional / Regional",
+        "followers": 1221164,
+        "reach": 1221164,
+        "influenceScore": 1,
+        "sentiment": "negative",
+        "date": "2026-12-23",
+        "url": "http://x.com/UHN_Plus/status/2135928460396687644",
+        "profileUrl": "http://twitter.com/UHN_Plus"
+      },
+      {
+        "name": "ManfredoGuate",
+        "platform": "X (Twitter)",
+        "role": "Periodista / Analista",
+        "origin": "Guatemala",
+        "followers": 45059,
+        "reach": 45059,
+        "influenceScore": 7,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "http://x.com/ManfredoGuate/status/2135801970665427320",
+        "profileUrl": "http://twitter.com/ManfredoGuate"
+      },
+      {
+        "name": "edmondmulet",
+        "platform": "TikTok",
+        "role": "Actor político",
+        "origin": "Guatemala",
+        "followers": 244257,
+        "reach": 244257,
+        "influenceScore": 6,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "https://www.tiktok.com/@edmondmulet/video/7722634858131934472",
+        "profileUrl": "https://www.tiktok.com/@edmondmulet"
+      },
+      {
+        "name": "contrastenoticiasgt",
+        "platform": "TikTok",
+        "role": "Medio de comunicación",
+        "origin": "Guatemala",
+        "followers": 31125,
+        "reach": 31125,
+        "influenceScore": 7,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "https://www.tiktok.com/@contrastenoticiasgt/video/7722638613350993170",
+        "profileUrl": "https://www.tiktok.com/@contrastenoticiasgt"
+      },
+      {
+        "name": "prensa_de_occidente",
+        "platform": "TikTok",
+        "role": "Medio de comunicación",
+        "origin": "Guatemala",
+        "followers": 15708,
+        "reach": 15708,
+        "influenceScore": 5,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "https://www.tiktok.com/@prensa_de_occidente/video/7722622340659612948",
+        "profileUrl": "https://www.tiktok.com/@prensa_de_occidente"
+      },
+      {
+        "name": "lavozinmigrante",
+        "platform": "TikTok",
+        "role": "Creador digital / Ciudadanía",
+        "origin": "Internacional / Regional",
+        "followers": 82102,
+        "reach": 82102,
+        "influenceScore": 10,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "https://www.tiktok.com/@lavozinmigrante/video/7722650767294860557",
+        "profileUrl": "https://www.tiktok.com/@lavozinmigrante"
+      },
+      {
+        "name": "elpais_america",
+        "platform": "X (Twitter)",
+        "role": "Medio de comunicación",
+        "origin": "Internacional / Regional",
+        "followers": 617454,
+        "reach": 617454,
+        "influenceScore": 10,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "http://x.com/elpais_america/status/2135899316413923400",
+        "profileUrl": "http://twitter.com/elpais_america"
+      },
+      {
+        "name": "Ricigt1",
+        "platform": "X (Twitter)",
+        "role": "Cuenta de opinión",
+        "origin": "Guatemala",
+        "followers": 35897,
+        "reach": 35897,
+        "influenceScore": 7,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "http://x.com/Ricigt1/status/2135807196206137756",
+        "profileUrl": "http://twitter.com/Ricigt1"
+      },
+      {
+        "name": "Latinar_rybar",
+        "platform": "X (Twitter)",
+        "role": "Cuenta de opinión",
+        "origin": "Internacional / Regional",
+        "followers": 10752,
+        "reach": 10752,
+        "influenceScore": 1,
+        "sentiment": "neutral",
+        "date": "2026-12-24",
+        "url": "http://x.com/Latinar_rybar/status/2136265673693360158",
+        "profileUrl": "http://twitter.com/Latinar_rybar"
+      },
+      {
+        "name": "elpuertoinforma",
+        "platform": "TikTok",
+        "role": "Medio de comunicación",
+        "origin": "Guatemala",
+        "followers": 230605,
+        "reach": 230605,
+        "influenceScore": 6,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "https://www.tiktok.com/@elpuertoinforma/video/7722723716836134174",
+        "profileUrl": "https://www.tiktok.com/@elpuertoinforma"
+      },
+      {
+        "name": "michiquimula",
+        "platform": "TikTok",
+        "role": "Medio de comunicación",
+        "origin": "Guatemala",
+        "followers": 2467,
+        "reach": 2467,
+        "influenceScore": 5,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "https://www.tiktok.com/@michiquimula/video/7722603179476602132",
+        "profileUrl": "https://www.tiktok.com/@michiquimula"
+      },
+      {
+        "name": "5toPoderSM",
+        "platform": "X (Twitter)",
+        "role": "Cuenta de opinión",
+        "origin": "Guatemala",
+        "followers": 23315,
+        "reach": 23315,
+        "influenceScore": 6,
+        "sentiment": "negative",
+        "date": "2026-12-23",
+        "url": "http://x.com/5toPoderSM/status/2135827314172731600",
+        "profileUrl": "http://twitter.com/5toPoderSM"
+      },
+      {
+        "name": "EFEnoticias",
+        "platform": "X (Twitter)",
+        "role": "Medio de comunicación",
+        "origin": "Internacional / Regional",
+        "followers": 2231047,
+        "reach": 2231047,
+        "influenceScore": 5,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "http://x.com/EFEnoticias/status/2135852267723014514",
+        "profileUrl": "http://twitter.com/EFEnoticias"
+      },
+      {
+        "name": "franklo33",
+        "platform": "TikTok",
+        "role": "Creador digital / Ciudadanía",
+        "origin": "Internacional / Regional",
+        "followers": 33607,
+        "reach": 33607,
+        "influenceScore": 7,
+        "sentiment": "neutral",
+        "date": "2026-12-24",
+        "url": "https://www.tiktok.com/@franklo33/video/7722871679562599693",
+        "profileUrl": "https://www.tiktok.com/@franklo33"
+      },
+      {
+        "name": "narconexiones",
+        "platform": "TikTok",
+        "role": "Creador digital / Ciudadanía",
+        "origin": "Internacional / Regional",
+        "followers": 29957,
+        "reach": 29957,
+        "influenceScore": 6,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "https://www.tiktok.com/@narconexiones/video/7722702422551907604",
+        "profileUrl": "https://www.tiktok.com/@narconexiones"
+      },
+      {
+        "name": "Somos El Combo",
+        "platform": "YouTube/Videos",
+        "role": "Cuenta de opinión",
+        "origin": "Internacional / Regional",
+        "followers": 27200,
+        "reach": 27200,
+        "influenceScore": 6,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "http://www.youtube.com/watch?v=LZnwvYThJI0",
+        "profileUrl": "http://www.youtube.com/channel/UCDvpZGLyno6g-bi-wwYq4wQ"
+      },
+      {
+        "name": "labanqueta1",
+        "platform": "TikTok",
+        "role": "Creador digital / Ciudadanía",
+        "origin": "Internacional / Regional",
+        "followers": 281,
+        "reach": 281,
+        "influenceScore": 3,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "https://www.tiktok.com/@labanqueta1/video/7722597300886834453",
+        "profileUrl": "https://www.tiktok.com/@labanqueta1"
+      },
+      {
+        "name": "NuestroDiario",
+        "platform": "X (Twitter)",
+        "role": "Medio de comunicación",
+        "origin": "Guatemala",
+        "followers": 910505,
+        "reach": 910505,
+        "influenceScore": 10,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "http://x.com/NuestroDiario/status/2135907059229184174",
+        "profileUrl": "http://twitter.com/NuestroDiario"
+      },
+      {
+        "name": "noticiasdeguatemala",
+        "platform": "TikTok",
+        "role": "Medio de comunicación",
+        "origin": "Guatemala",
+        "followers": 28253,
+        "reach": 28253,
+        "influenceScore": 6,
+        "sentiment": "neutral",
+        "date": "2026-12-24",
+        "url": "https://www.tiktok.com/@noticiasdeguatemala/video/7722864392454343954",
+        "profileUrl": "https://www.tiktok.com/@noticiasdeguatemala"
+      },
+      {
+        "name": "lacriticaderapoliticagt",
+        "platform": "TikTok",
+        "role": "Creador digital / Ciudadanía",
+        "origin": "Guatemala",
+        "followers": 467,
+        "reach": 467,
+        "influenceScore": 4,
+        "sentiment": "neutral",
+        "date": "2026-12-24",
+        "url": "https://www.tiktok.com/@lacriticaderapoliticagt/video/7722919653307174165",
+        "profileUrl": "https://www.tiktok.com/@lacriticaderapoliticagt"
+      },
+      {
+        "name": "el.reyde.delinfinito",
+        "platform": "TikTok",
+        "role": "Creador digital / Ciudadanía",
+        "origin": "Internacional / Regional",
+        "followers": 12541,
+        "reach": 12541,
+        "influenceScore": 5,
+        "sentiment": "neutral",
+        "date": "2026-12-24",
+        "url": "https://www.tiktok.com/@el.reyde.delinfinito/video/7722979694945062157",
+        "profileUrl": "https://www.tiktok.com/@el.reyde.delinfinito"
+      },
+      {
+        "name": "EmisorasUnidas",
+        "platform": "X (Twitter)",
+        "role": "Medio de comunicación",
+        "origin": "Guatemala",
+        "followers": 1510089,
+        "reach": 1510089,
+        "influenceScore": 1,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "http://x.com/EmisorasUnidas/status/2135904533234782363",
+        "profileUrl": "http://twitter.com/EmisorasUnidas"
+      },
+      {
+        "name": "infobaeamerica",
+        "platform": "X (Twitter)",
+        "role": "Medio de comunicación",
+        "origin": "Internacional / Regional",
+        "followers": 1342133,
+        "reach": 1342133,
+        "influenceScore": 1,
+        "sentiment": "neutral",
+        "date": "2026-12-24",
+        "url": "http://x.com/infobaeamerica/status/2136019045082443836",
+        "profileUrl": "http://twitter.com/infobaeamerica"
+      },
+      {
+        "name": "edgarortizgtm",
+        "platform": "TikTok",
+        "role": "Periodista / Analista",
+        "origin": "Guatemala",
+        "followers": 56635,
+        "reach": 56635,
+        "influenceScore": 10,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "https://www.tiktok.com/@edgarortizgtm/video/7722713113820286214",
+        "profileUrl": "https://www.tiktok.com/@edgarortizgtm"
+      },
+      {
+        "name": "orlandoblancolapola",
+        "platform": "TikTok",
+        "role": "Actor político",
+        "origin": "Guatemala",
+        "followers": 262586,
+        "reach": 262586,
+        "influenceScore": 6,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "https://www.tiktok.com/@orlandoblancolapola/video/7722671654978981140",
+        "profileUrl": "https://www.tiktok.com/@orlandoblancolapola"
+      },
+      {
+        "name": "NTN24",
+        "platform": "YouTube/Videos",
+        "role": "Medio de comunicación",
+        "origin": "Internacional / Regional",
+        "followers": 2330000,
+        "reach": 2330000,
+        "influenceScore": 5,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "http://www.youtube.com/watch?v=blsNdj6i_14&t=345s&cc_load_policy=1",
+        "profileUrl": "http://www.youtube.com/channel/UCEJs1fTF3KszRJGxJY14VrA"
+      },
+      {
+        "name": "CanalAntigua",
+        "platform": "X (Twitter)",
+        "role": "Medio de comunicación",
+        "origin": "Guatemala",
+        "followers": 605574,
+        "reach": 605574,
+        "influenceScore": 10,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "http://x.com/CanalAntigua/status/2135930653434618259",
+        "profileUrl": "http://twitter.com/CanalAntigua"
+      },
+      {
+        "name": "lahoragt",
+        "platform": "X (Twitter)",
+        "role": "Medio de comunicación",
+        "origin": "Guatemala",
+        "followers": 601181,
+        "reach": 601181,
+        "influenceScore": 10,
+        "sentiment": "neutral",
+        "date": "2026-12-24",
+        "url": "http://x.com/lahoragt/status/2136073880045228437",
+        "profileUrl": "http://twitter.com/lahoragt"
+      },
+      {
+        "name": "josechic89",
+        "platform": "TikTok",
+        "role": "Actor político",
+        "origin": "Guatemala",
+        "followers": 370025,
+        "reach": 370025,
+        "influenceScore": 7,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "https://www.tiktok.com/@josechic89/video/7722697630991584519",
+        "profileUrl": "https://www.tiktok.com/@josechic89"
+      }
+    ]
+  },
+  "citizenVoices": {
+    "supportUsMeasure": [
+      {
+        "author": "Creadores ciudadanos · TikTok GT",
+        "platform": "TikTok",
+        "date": "2026-12-23",
+        "lens": "CIUD",
+        "text": "Múltiples creadores celebraron la pérdida de visas como un \"regalo de Navidad\" y respaldaron la política de tolerancia cero para blindar instituciones frente al crimen organizado."
+      },
+      {
+        "author": "@edmondmulet · TikTok (244k seg.)",
+        "platform": "TikTok",
+        "date": "2026-12-23",
+        "lens": "NARCO",
+        "text": "El excandidato presidencial destacó que el anuncio estadounidense coloca la atención pública sobre el problema estructural de la narcopolítica en Guatemala.",
+        "url": "https://www.tiktok.com/@edmondmulet/video/7722634858131934472"
+      },
+      {
+        "author": "Zury Ríos · Cobertura en Publinews y TikTok",
+        "platform": "TikTok",
+        "date": "2026-12-23",
+        "lens": "EEUU",
+        "text": "Respaldó públicamente las medidas estadounidenses y agradeció a Washington por exponer presuntas redes de financiamiento ilícito rumbo a 2027."
+      },
+      {
+        "author": "Comentarista político · X (25 dic)",
+        "platform": "X (Twitter)",
+        "date": "2026-12-25",
+        "lens": "EEUU",
+        "text": "Planteó la restricción de visas como un primer paso que debería escalar hacia casos penales, retiro de antejuicios y eventuales extradiciones."
+      }
+    ],
+    "critiqueUsMeasure": [
+      {
+        "author": "Nery Ramos · El Metropolitano / X / TikTok",
+        "platform": "Noticias",
+        "date": "2026-12-23",
+        "lens": "PRES",
+        "text": "Advirtió preocupación porque las restricciones migratorias puedan usarse como presión política y denunció presunto lobby local para despejar el tablero electoral 2027."
+      },
+      {
+        "author": "Análisis editorial · PublicoGT",
+        "platform": "Noticias",
+        "date": "2026-12-23",
+        "lens": "EEUU",
+        "text": "Argumentó que la política estadounidense gestiona riesgos de la narcopolítica mediante sanciones selectivas sin transformar las condiciones estructurales locales."
+      },
+      {
+        "author": "Usuarios de opinión · X (24 dic)",
+        "platform": "X (Twitter)",
+        "date": "2026-12-24",
+        "lens": "CIUD",
+        "text": "Cuentas en X cuestionaron si el listado responde exclusivamente a criterios antinarcóticos o también a intereses geopolíticos y cabildeo de grupos locales."
+      },
+      {
+        "author": "Cobertura crítica externa · Prensa regional",
+        "platform": "Noticias",
+        "date": "2026-12-24",
+        "lens": "EEUU",
+        "text": "Enfoques críticos fuera de Guatemala calificaron la medida como injerencia en asuntos internos de otro país en antesala de elecciones."
+      }
+    ],
+    "demandEvidence": [
+      {
+        "author": "Carlos Pineda · TikTok / Emisoras Unidas",
+        "platform": "TikTok",
+        "date": "2026-12-24",
+        "lens": "PRES",
+        "text": "Sostuvo que los señalamientos deben sustentarse en hechos y pruebas verificables, no en suposiciones políticas ni rumores en redes."
+      },
+      {
+        "author": "Partido UNE · Comunicado oficial",
+        "platform": "X (Twitter)",
+        "date": "2026-12-24",
+        "lens": "PRES",
+        "text": "Calificó las medidas contra Sandra Torres y José Inés Castillo como un presunto \"malentendido\", dijo desconocer las razones y anunció gestiones institucionales."
+      },
+      {
+        "author": "Diputado Luis Aguirre · Bloque Cabal",
+        "platform": "TikTok",
+        "date": "2026-12-25",
+        "lens": "NARCO",
+        "text": "Anunció que sus abogados solicitarán los motivos por escrito, afirmó no tener acusaciones penales vigentes y prometió publicar la respuesta."
+      },
+      {
+        "author": "Alcalde Juan José Paredes · San Francisco, Petén",
+        "platform": "Noticias",
+        "date": "2026-12-25",
+        "lens": "NARCO",
+        "text": "Negó vínculos con el narcotráfico mediante comunicado oficial, indicó no tener notificación individual y aseguró que continuará al frente de su municipalidad."
+      }
+    ],
+    "politicalDistrust": [
+      {
+        "author": "Ciudadanía en X · Presión al TSE (25 dic)",
+        "platform": "X (Twitter)",
+        "date": "2026-12-25",
+        "lens": "CIUD",
+        "text": "Usuarios exigieron al Tribunal Supremo Electoral no inscribir a Carlos Pineda alegando campaña anticipada y falta de idoneidad constitucional (Art. 113)."
+      },
+      {
+        "author": "Creadores en TikTok · Debate sobre ausentes",
+        "platform": "TikTok",
+        "date": "2026-12-24",
+        "lens": "CIUD",
+        "text": "Varios videos virales cuestionaron la ausencia del alcalde de Mixco, Neto Bran, en el listado y llamaron a los votantes a fiscalizar el financiamiento de todas las campañas."
+      },
+      {
+        "author": "La Hora · Contraste político sobre VOS",
+        "platform": "Noticias",
+        "date": "2026-12-24",
+        "lens": "PRES",
+        "text": "Aunque el partido VOS celebró la sanción, medios y usuarios señalaron la contradicción de que exoperadores de la UNE de Sandra Torres ahora militen en sus filas."
+      },
+      {
+        "author": "@Sonny_Figueroa / @marvindelcid · X",
+        "platform": "X (Twitter)",
+        "date": "2026-12-23",
+        "lens": "NARCO",
+        "text": "Periodistas de investigación subrayaron la gravedad de que cuatro presidenciables y ocho diputados enfrenten señalamientos y alertaron sobre captura del Estado en 2027.",
+        "url": "https://x.com/Sonny_Figueroa/status/2135863070807171508"
+      }
+    ],
+    "ironyAudit": [
+      {
+        "author": "TikTok · Sátira de \"Regalo de Navidad\"",
+        "platform": "TikTok",
+        "date": "2026-12-24",
+        "sentiment": "positive",
+        "text": "Publicaciones celebrando el retiro de visas como \"el mejor regalo navideño\" mientras llaman \"corruptos\" a los señalados. Combina emoción positiva (alegría) con ataque duro a políticos."
+      },
+      {
+        "author": "X · Burla sobre \"20 años sin visa\"",
+        "platform": "X (Twitter)",
+        "date": "2026-12-23",
+        "sentiment": "negative",
+        "text": "Publicación irónica burlándose de Carlos Pineda afirmando que supuestamente llevaba 20 años sin visa. El clasificador automático lo marca negativo, aunque en realidad es sátira."
+      },
+      {
+        "author": "X · Sátira del pasaporte y bandera de EE. UU.",
+        "platform": "X (Twitter)",
+        "date": "2026-12-24",
+        "sentiment": "negative",
+        "text": "Crítica sarcástica contra Rudy Guzmán por mostrar su pasaporte junto a una bandera estadounidense mientras Sandra Torres y Edilma Navarijo figuraban en la lista."
+      },
+      {
+        "author": "X · Humor sobre \"inesperado aguinaldo\"",
+        "platform": "X (Twitter)",
+        "date": "2026-12-23",
+        "sentiment": "negative",
+        "text": "Múltiples tuits bromearon con la fecha del anuncio (23 de diciembre) llamándolo \"aguinaldo\" o \"Navidad sin viaje a EE. UU.\". Marcados como negativos por vocabulario ácido."
+      },
+      {
+        "author": "X · Escepticismo electoral (\"igual pasa a segunda vuelta\")",
+        "platform": "X (Twitter)",
+        "date": "2026-12-25",
+        "sentiment": "negative",
+        "text": "Comentario cínico prediciendo que pese al retiro de visa, Sandra Torres volvería a pasar a segunda vuelta, reflejando desencanto estructural con el sistema electoral."
+      }
+    ]
+  },
+  "insights": {
+    "concerns": [
+      "El tema se lee ante todo como un terremoto electoral 2027 (60,8% de menciones · 358) y un golpe a la narcopolítica (52,8% · 311), muy por encima de la narrativa de injerencia extranjera (11,0% · 65).",
+      "Las redes sociales superan a la prensa tradicional tanto en volumen (51,4% vs 48,6%) como en alcance (2,97 M vs 1,78 M), con brecha clara: X concentra la crítica dura (26,1% negativo) y TikTok domina el alcance (1,48 M) con humor navideño y pedagogía legal (Art. 113).",
+      "Entre los 4 presidenciables hay paridad de exposición (246 a 286 menciones), pero Carlos Pineda concentra la mayor carga negativa (27 neg.) y Nery Ramos el mayor alcance acumulado (3,40 M)."
+    ],
+    "openQuestions": [
+      "¿Podrán inscribirse en el TSE los 4 presidenciables sin visa estadounidense (debate Art. 113 constitucional) o la sanción quedará únicamente en desgaste reputacional?",
+      "¿Qué nuevos nombres podrían sumarse en futuras rondas tras la advertencia oficial de que la lista de 20 personas no es definitiva?",
+      "¿Logrará crecer la narrativa de \"exigencia de pruebas\" (hoy 8,5%) cuando se reactive la agenda política tras el feriado navideño (26–30 dic)?"
+    ],
+    "monitoringPriorities": [
+      "Medir el rebote post-Navidad del 26 al 30 de diciembre con el regreso de noticieros, columnistas y creadores de opinión.",
+      "Rastrear resoluciones, pronunciamientos del TSE y reacomodos en las bancadas afectadas (UNE, Cabal, Vamos, Cambio, Nosotros, Firmes, Servir).",
+      "Seguir el comportamiento de audiencias jóvenes en TikTok frente a la conversación más polarizada e investigativa en X."
+    ]
+  },
+  "mentionsSample": [
+    {
+      "id": "voice-1",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Medio de comunicación",
+      "source": "tvaztecaguateoficial",
+      "author": "@tvaztecaguateoficial",
+      "text": "Cobertura audiovisual de mayor alcance en TikTok (1,64M seg.) detallando a los 4 aspirantes presidenciales afectados rumbo a 2027.",
+      "sentiment": "neutral",
+      "reach": 1638980,
+      "url": "https://www.tiktok.com/@tvaztecaguateoficial/video/7722575681783106822",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-2",
+      "date": "2026-12-23",
+      "platform": "X (Twitter)",
+      "role": "Medio de comunicación",
+      "source": "UHN_Plus",
+      "author": "@UHN_Plus",
+      "text": "Alerta viral regional en X (1,22M seg.) amplificando el anuncio de EE. UU. por narcoterrorismo y corrupción política en Guatemala.",
+      "sentiment": "negative",
+      "reach": 1221164,
+      "url": "http://x.com/UHN_Plus/status/2135928460396687644",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": true
+    },
+    {
+      "id": "voice-3",
+      "date": "2026-12-23",
+      "platform": "X (Twitter)",
+      "role": "Periodista / Analista",
+      "source": "ManfredoGuate",
+      "author": "@ManfredoGuate",
+      "text": "Comentario ciudadano y de opinión en X (45k seg.) reaccionando a la publicación del comunicado del Departamento de Estado.",
+      "sentiment": "neutral",
+      "reach": 45059,
+      "url": "http://x.com/ManfredoGuate/status/2135801970665427320",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-4",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Actor político",
+      "source": "edmondmulet",
+      "author": "@edmondmulet",
+      "text": "El excandidato presidencial señaló en video que la decisión estadounidense coloca el foco nacional sobre la penetración de la narcopolítica.",
+      "sentiment": "neutral",
+      "reach": 244257,
+      "url": "https://www.tiktok.com/@edmondmulet/video/7722634858131934472",
+      "origin": "Guatemala",
+      "narratives": [
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD",
+        "NARCO"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-5",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Medio de comunicación",
+      "source": "contrastenoticiasgt",
+      "author": "@contrastenoticiasgt",
+      "text": "Medio de comunicación en TikTok resumiendo el listado de 20 señalados y recogiendo reacciones ciudadanas sobre las elecciones de 2027.",
+      "sentiment": "neutral",
+      "reach": 31125,
+      "url": "https://www.tiktok.com/@contrastenoticiasgt/video/7722638613350993170",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-6",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Medio de comunicación",
+      "source": "prensa_de_occidente",
+      "author": "@prensa_de_occidente",
+      "text": "Medio digital departamental en TikTok amplificando el impacto territorial de la lista en municipios y diputaciones locales.",
+      "sentiment": "neutral",
+      "reach": 15708,
+      "url": "https://www.tiktok.com/@prensa_de_occidente/video/7722622340659612948",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD",
+        "PRES"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-7",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Creador digital / Ciudadanía",
+      "source": "lavozinmigrante",
+      "author": "@lavozinmigrante",
+      "text": "Creador enfocado en comunidad migrante (TikTok/YouTube) explicando el alcance migratorio y político del retiro de visas.",
+      "sentiment": "neutral",
+      "reach": 82102,
+      "url": "https://www.tiktok.com/@lavozinmigrante/video/7722650767294860557",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-8",
+      "date": "2026-12-23",
+      "platform": "X (Twitter)",
+      "role": "Medio de comunicación",
+      "source": "elpais_america",
+      "author": "@elpais_america",
+      "text": "Enfoque internacional en X (617k seg.) sobre seguridad nacional y reconfiguración temprana de la carrera presidencial guatemalteca.",
+      "sentiment": "neutral",
+      "reach": 617454,
+      "url": "http://x.com/elpais_america/status/2135899316413923400",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-9",
+      "date": "2026-12-23",
+      "platform": "X (Twitter)",
+      "role": "Cuenta de opinión",
+      "source": "Ricigt1",
+      "author": "@Ricigt1",
+      "text": "Cuenta de opinión comentando el impacto político y reputacional del retiro de visas en la conversación digital de Guatemala.",
+      "sentiment": "neutral",
+      "reach": 35897,
+      "url": "http://x.com/Ricigt1/status/2135807196206137756",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-10",
+      "date": "2026-12-24",
+      "platform": "X (Twitter)",
+      "role": "Cuenta de opinión",
+      "source": "Latinar_rybar",
+      "author": "@Latinar_rybar",
+      "text": "Cuenta de opinión comentando el impacto político y reputacional del retiro de visas en la conversación digital de Guatemala.",
+      "sentiment": "neutral",
+      "reach": 10752,
+      "url": "http://x.com/Latinar_rybar/status/2136265673693360158",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-11",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Medio de comunicación",
+      "source": "elpuertoinforma",
+      "author": "@elpuertoinforma",
+      "text": "Medio digital departamental en TikTok amplificando el impacto territorial de la lista en municipios y diputaciones locales.",
+      "sentiment": "neutral",
+      "reach": 230605,
+      "url": "https://www.tiktok.com/@elpuertoinforma/video/7722723716836134174",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-12",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Medio de comunicación",
+      "source": "michiquimula",
+      "author": "@michiquimula",
+      "text": "Medio digital departamental en TikTok amplificando el impacto territorial de la lista en municipios y diputaciones locales.",
+      "sentiment": "neutral",
+      "reach": 2467,
+      "url": "https://www.tiktok.com/@michiquimula/video/7722603179476602132",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-13",
+      "date": "2026-12-23",
+      "platform": "X (Twitter)",
+      "role": "Cuenta de opinión",
+      "source": "5toPoderSM",
+      "author": "@5toPoderSM",
+      "text": "Reacción crítica en X desde enfoque departamental (San Marcos) cuestionando vínculos locales señalados en la lista.",
+      "sentiment": "negative",
+      "reach": 23315,
+      "url": "http://x.com/5toPoderSM/status/2135827314172731600",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": true
+    },
+    {
+      "id": "voice-14",
+      "date": "2026-12-23",
+      "platform": "X (Twitter)",
+      "role": "Medio de comunicación",
+      "source": "EFEnoticias",
+      "author": "@EFEnoticias",
+      "text": "Cable internacional de mayor distribución (2,23M seg.) proyectando el caso en medios de América Latina y Europa.",
+      "sentiment": "neutral",
+      "reach": 2231047,
+      "url": "http://x.com/EFEnoticias/status/2135852267723014514",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-15",
+      "date": "2026-12-24",
+      "platform": "TikTok",
+      "role": "Creador digital / Ciudadanía",
+      "source": "franklo33",
+      "author": "@franklo33",
+      "text": "Creador ciudadano en TikTok destacando reacciones populares y cuestionando quiénes faltaron en el listado (incl. menciones a Neto Bran).",
+      "sentiment": "neutral",
+      "reach": 33607,
+      "url": "https://www.tiktok.com/@franklo33/video/7722871679562599693",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-16",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Creador digital / Ciudadanía",
+      "source": "narconexiones",
+      "author": "@narconexiones",
+      "text": "Creador especializado en seguridad/narcotráfico en TikTok desglosando perfiles como Luis Aguirre y Esduin Javier (\"Tres Kiebres\").",
+      "sentiment": "neutral",
+      "reach": 29957,
+      "url": "https://www.tiktok.com/@narconexiones/video/7722702422551907604",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD",
+        "NARCO"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-17",
+      "date": "2026-12-23",
+      "platform": "YouTube/Videos",
+      "role": "Cuenta de opinión",
+      "source": "Somos El Combo",
+      "author": "@Somos El Combo",
+      "text": "Cuenta de opinión comentando el impacto político y reputacional del retiro de visas en la conversación digital de Guatemala.",
+      "sentiment": "neutral",
+      "reach": 27200,
+      "url": "http://www.youtube.com/watch?v=LZnwvYThJI0",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-18",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Creador digital / Ciudadanía",
+      "source": "labanqueta1",
+      "author": "@labanqueta1",
+      "text": "Creador digital / Ciudadanía en TikTok resumiendo el listado de 20 señalados y recogiendo reacciones ciudadanas sobre las elecciones de 2027.",
+      "sentiment": "neutral",
+      "reach": 281,
+      "url": "https://www.tiktok.com/@labanqueta1/video/7722597300886834453",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-19",
+      "date": "2026-12-23",
+      "platform": "X (Twitter)",
+      "role": "Medio de comunicación",
+      "source": "NuestroDiario",
+      "author": "@NuestroDiario",
+      "text": "Difusión masiva en X (910k seg.) orientada a audiencia popular resumiendo la lista de políticos guatemaltecos sin visa.",
+      "sentiment": "neutral",
+      "reach": 910505,
+      "url": "http://x.com/NuestroDiario/status/2135907059229184174",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-20",
+      "date": "2026-12-24",
+      "platform": "TikTok",
+      "role": "Medio de comunicación",
+      "source": "noticiasdeguatemala",
+      "author": "@noticiasdeguatemala",
+      "text": "Medio de comunicación en TikTok resumiendo el listado de 20 señalados y recogiendo reacciones ciudadanas sobre las elecciones de 2027.",
+      "sentiment": "neutral",
+      "reach": 28253,
+      "url": "https://www.tiktok.com/@noticiasdeguatemala/video/7722864392454343954",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-21",
+      "date": "2026-12-24",
+      "platform": "TikTok",
+      "role": "Creador digital / Ciudadanía",
+      "source": "lacriticaderapoliticagt",
+      "author": "@lacriticaderapoliticagt",
+      "text": "Creador ciudadano en TikTok destacando reacciones populares y cuestionando quiénes faltaron en el listado (incl. menciones a Neto Bran).",
+      "sentiment": "neutral",
+      "reach": 467,
+      "url": "https://www.tiktok.com/@lacriticaderapoliticagt/video/7722919653307174165",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-22",
+      "date": "2026-12-24",
+      "platform": "TikTok",
+      "role": "Creador digital / Ciudadanía",
+      "source": "el.reyde.delinfinito",
+      "author": "@el.reyde.delinfinito",
+      "text": "Creador digital / Ciudadanía en TikTok resumiendo el listado de 20 señalados y recogiendo reacciones ciudadanas sobre las elecciones de 2027.",
+      "sentiment": "neutral",
+      "reach": 12541,
+      "url": "https://www.tiktok.com/@el.reyde.delinfinito/video/7722979694945062157",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-23",
+      "date": "2026-12-23",
+      "platform": "X (Twitter)",
+      "role": "Medio de comunicación",
+      "source": "EmisorasUnidas",
+      "author": "@EmisorasUnidas",
+      "text": "Cobertura minuto a minuto en X (1,51M seg.) recogiendo las reacciones inmediatas de Nery Ramos, Carlos Pineda y el partido UNE.",
+      "sentiment": "neutral",
+      "reach": 1510089,
+      "url": "http://x.com/EmisorasUnidas/status/2135904533234782363",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-24",
+      "date": "2026-12-24",
+      "platform": "X (Twitter)",
+      "role": "Medio de comunicación",
+      "source": "infobaeamerica",
+      "author": "@infobaeamerica",
+      "text": "Cobertura regional en X (1,34M seg.) destacando la postura de Landau (\"una visa es un privilegio, no un derecho\") y respuestas locales.",
+      "sentiment": "neutral",
+      "reach": 1342133,
+      "url": "http://x.com/infobaeamerica/status/2136019045082443836",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-25",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Periodista / Analista",
+      "source": "edgarortizgtm",
+      "author": "@edgarortizgtm",
+      "text": "Análisis jurídico viral en TikTok sobre el Art. 113 constitucional: ¿pueden inscribirse como candidatos en 2027 políticos sin visa de EE. UU.?",
+      "sentiment": "neutral",
+      "reach": 56635,
+      "url": "https://www.tiktok.com/@edgarortizgtm/video/7722713113820286214",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD",
+        "PRES"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-26",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Actor político",
+      "source": "orlandoblancolapola",
+      "author": "@orlandoblancolapola",
+      "text": "Reacción política en TikTok (262k seg.) comentando el impacto legislativo y partidario de la lista en el Congreso.",
+      "sentiment": "neutral",
+      "reach": 262586,
+      "url": "https://www.tiktok.com/@orlandoblancolapola/video/7722671654978981140",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-27",
+      "date": "2026-12-23",
+      "platform": "YouTube/Videos",
+      "role": "Medio de comunicación",
+      "source": "NTN24",
+      "author": "@NTN24",
+      "text": "Cobertura televisiva internacional en YouTube (2,33M seg.) analizando el alcance geopolítico de la medida en Centroamérica.",
+      "sentiment": "neutral",
+      "reach": 2330000,
+      "url": "http://www.youtube.com/watch?v=blsNdj6i_14&t=345s&cc_load_policy=1",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-28",
+      "date": "2026-12-23",
+      "platform": "X (Twitter)",
+      "role": "Medio de comunicación",
+      "source": "CanalAntigua",
+      "author": "@CanalAntigua",
+      "text": "Cobertura multiplataforma (X y YouTube) detallando la composición de la lista (4 presidenciables, 8 diputados y 8 alcaldes) y su impacto.",
+      "sentiment": "neutral",
+      "reach": 605574,
+      "url": "http://x.com/CanalAntigua/status/2135930653434618259",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-29",
+      "date": "2026-12-24",
+      "platform": "X (Twitter)",
+      "role": "Medio de comunicación",
+      "source": "lahoragt",
+      "author": "@lahoragt",
+      "text": "Seguimiento editorial en X (601k seg.) a los descargos de los señalados y contraste crítico con exoperadores de UNE ahora en VOS.",
+      "sentiment": "neutral",
+      "reach": 601181,
+      "url": "http://x.com/lahoragt/status/2136073880045228437",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD",
+        "PRES"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-30",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Actor político",
+      "source": "josechic89",
+      "author": "@josechic89",
+      "text": "Comentario político en TikTok (370k seg.) sobre las implicaciones para el tablero electoral y bancadas del Congreso.",
+      "sentiment": "neutral",
+      "reach": 370025,
+      "url": "https://www.tiktok.com/@josechic89/video/7722697630991584519",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-31",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Creador digital / Ciudadanía",
+      "source": "vivaguate75",
+      "author": "@vivaguate75",
+      "text": "Creador digital / Ciudadanía en TikTok resumiendo el listado de 20 señalados y recogiendo reacciones ciudadanas sobre las elecciones de 2027.",
+      "sentiment": "neutral",
+      "reach": 24626,
+      "url": "https://www.tiktok.com/@vivaguate75/video/7722616612620078367",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-32",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Creador digital / Ciudadanía",
+      "source": "derekurizargt",
+      "author": "@derekurizargt",
+      "text": "Creador digital / Ciudadanía en TikTok resumiendo el listado de 20 señalados y recogiendo reacciones ciudadanas sobre las elecciones de 2027.",
+      "sentiment": "neutral",
+      "reach": 13749,
+      "url": "https://www.tiktok.com/@derekurizargt/video/7722578934784888084",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-33",
+      "date": "2026-12-25",
+      "platform": "X (Twitter)",
+      "role": "Cuenta de opinión",
+      "source": "CEDEguate",
+      "author": "@CEDEguate",
+      "text": "Publicación crítica en X alertando sobre el riesgo de captura del Estado por redes criminales rumbo a las elecciones de 2027.",
+      "sentiment": "negative",
+      "reach": 14651,
+      "url": "http://x.com/CEDEguate/status/2136591329111036058",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": true
+    },
+    {
+      "id": "voice-34",
+      "date": "2026-12-24",
+      "platform": "X (Twitter)",
+      "role": "Medio de comunicación",
+      "source": "laredcincoradio",
+      "author": "@laredcincoradio",
+      "text": "Radio informativa nacional en X amplificando entrevistas, reacciones partidarias y análisis de analistas locales.",
+      "sentiment": "neutral",
+      "reach": 339748,
+      "url": "http://x.com/laredcincoradio/status/2136016737674125393",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-35",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Creador digital / Ciudadanía",
+      "source": "edgardo.romn5",
+      "author": "@edgardo.romn5",
+      "text": "Creador digital / Ciudadanía en TikTok resumiendo el listado de 20 señalados y recogiendo reacciones ciudadanas sobre las elecciones de 2027.",
+      "sentiment": "neutral",
+      "reach": 5627,
+      "url": "https://www.tiktok.com/@edgardo.romn5/video/7722636271461485876",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-36",
+      "date": "2026-12-23",
+      "platform": "YouTube/Videos",
+      "role": "Cuenta de opinión",
+      "source": "Carlos Eduardo Espina",
+      "author": "@Carlos Eduardo Espina",
+      "text": "Creador enfocado en comunidad migrante (TikTok/YouTube) explicando el alcance migratorio y político del retiro de visas.",
+      "sentiment": "neutral",
+      "reach": 617000,
+      "url": "http://www.youtube.com/watch?v=TA0QAIGNOfQ&t=62s&cc_load_policy=1",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-37",
+      "date": "2026-12-23",
+      "platform": "YouTube/Videos",
+      "role": "Cuenta de opinión",
+      "source": "Canal Antigua",
+      "author": "@Canal Antigua",
+      "text": "Cuenta de opinión comentando el impacto político y reputacional del retiro de visas en la conversación digital de Guatemala.",
+      "sentiment": "neutral",
+      "reach": 178000,
+      "url": "http://www.youtube.com/watch?v=MEr_Kv3tph0",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-38",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Creador digital / Ciudadanía",
+      "source": "razoncautiva",
+      "author": "@razoncautiva",
+      "text": "Creador digital / Ciudadanía en TikTok resumiendo el listado de 20 señalados y recogiendo reacciones ciudadanas sobre las elecciones de 2027.",
+      "sentiment": "neutral",
+      "reach": 2504,
+      "url": "https://www.tiktok.com/@razoncautiva/video/7722580356838280469",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-39",
+      "date": "2026-12-24",
+      "platform": "X (Twitter)",
+      "role": "Medio de comunicación",
+      "source": "RadioPuntoGT",
+      "author": "@RadioPuntoGT",
+      "text": "Radio informativa nacional en X amplificando entrevistas, reacciones partidarias y análisis de analistas locales.",
+      "sentiment": "neutral",
+      "reach": 238619,
+      "url": "http://x.com/RadioPuntoGT/status/2136112811805638809",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-40",
+      "date": "2026-12-24",
+      "platform": "X (Twitter)",
+      "role": "Cuenta de opinión",
+      "source": "ElNuevoPais2026",
+      "author": "@ElNuevoPais2026",
+      "text": "Cuenta de opinión comentando el impacto político y reputacional del retiro de visas en la conversación digital de Guatemala.",
+      "sentiment": "neutral",
+      "reach": 237582,
+      "url": "http://x.com/ElNuevoPais2026/status/2136092664139227384",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-41",
+      "date": "2026-12-25",
+      "platform": "X (Twitter)",
+      "role": "Periodista / Analista",
+      "source": "RMendezRuiz",
+      "author": "@RMendezRuiz",
+      "text": "Análisis político en X (44k seg.) discutiendo escenarios legales, antejuicios y posibles consecuencias posteriores al retiro de visas.",
+      "sentiment": "neutral",
+      "reach": 44758,
+      "url": "http://x.com/RMendezRuiz/status/2136691669365932057",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-42",
+      "date": "2026-12-23",
+      "platform": "X (Twitter)",
+      "role": "Periodista / Analista",
+      "source": "Sonny_Figueroa",
+      "author": "@Sonny_Figueroa",
+      "text": "Periodismo de investigación en X destacando la gravedad de que cuatro presidenciables y ocho diputados enfrenten señalamientos de Washington.",
+      "sentiment": "negative",
+      "reach": 85077,
+      "url": "http://x.com/Sonny_Figueroa/status/2135863070807171508",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": true
+    },
+    {
+      "id": "voice-43",
+      "date": "2026-12-23",
+      "platform": "YouTube/Videos",
+      "role": "Medio de comunicación",
+      "source": "PrensaLibreOficial",
+      "author": "@PrensaLibreOficial",
+      "text": "Cobertura en YouTube (699k seg.) y web sobre consecuencias electorales para 2027 y advertencia de Washington de que la lista puede crecer.",
+      "sentiment": "neutral",
+      "reach": 699000,
+      "url": "http://www.youtube.com/watch?v=DmWgvTjG3Yw",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD",
+        "PRES"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-44",
+      "date": "2026-12-23",
+      "platform": "X (Twitter)",
+      "role": "Periodista / Analista",
+      "source": "hshetemul",
+      "author": "@hshetemul",
+      "text": "Periodista / Analista comentando el impacto político y reputacional del retiro de visas en la conversación digital de Guatemala.",
+      "sentiment": "neutral",
+      "reach": 21499,
+      "url": "http://x.com/hshetemul/status/2135812356605161966",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-45",
+      "date": "2026-12-23",
+      "platform": "X (Twitter)",
+      "role": "Periodista / Analista",
+      "source": "marvindelcid",
+      "author": "@marvindelcid",
+      "text": "Cobertura investigativa crítica en X vinculando el retiro de visas con redes de narcotráfico y riesgo de captura institucional en 2027.",
+      "sentiment": "negative",
+      "reach": 36596,
+      "url": "http://x.com/marvindelcid/status/2135861199896268855",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": true
+    },
+    {
+      "id": "voice-46",
+      "date": "2026-12-24",
+      "platform": "TikTok",
+      "role": "Creador digital / Ciudadanía",
+      "source": "aguasconlasaguas4",
+      "author": "@aguasconlasaguas4",
+      "text": "Creador digital / Ciudadanía en TikTok resumiendo el listado de 20 señalados y recogiendo reacciones ciudadanas sobre las elecciones de 2027.",
+      "sentiment": "neutral",
+      "reach": 191,
+      "url": "https://www.tiktok.com/@aguasconlasaguas4/video/7722860977967992082",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-47",
+      "date": "2026-12-23",
+      "platform": "TikTok",
+      "role": "Creador digital / Ciudadanía",
+      "source": "elzorroinfomatico",
+      "author": "@elzorroinfomatico",
+      "text": "Creador digital / Ciudadanía en TikTok resumiendo el listado de 20 señalados y recogiendo reacciones ciudadanas sobre las elecciones de 2027.",
+      "sentiment": "neutral",
+      "reach": 2753,
+      "url": "https://www.tiktok.com/@elzorroinfomatico/video/7722606594441186567",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-48",
+      "date": "2026-12-24",
+      "platform": "TikTok",
+      "role": "Creador digital / Ciudadanía",
+      "source": "gerardo.portillo60",
+      "author": "@gerardo.portillo60",
+      "text": "Creador digital / Ciudadanía en TikTok resumiendo el listado de 20 señalados y recogiendo reacciones ciudadanas sobre las elecciones de 2027.",
+      "sentiment": "neutral",
+      "reach": 41719,
+      "url": "https://www.tiktok.com/@gerardo.portillo60/video/7723065386593242382",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-49",
+      "date": "2026-12-23",
+      "platform": "X (Twitter)",
+      "role": "Periodista / Analista",
+      "source": "VoxPopuliGuate",
+      "author": "@VoxPopuliGuate",
+      "text": "Medio investigativo en X enfatizando antecedentes y conexiones políticas de los señalados dentro del Congreso y partidos.",
+      "sentiment": "negative",
+      "reach": 44575,
+      "url": "http://x.com/VoxPopuliGuate/status/2135863105611874680",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": true
+    },
+    {
+      "id": "voice-50",
+      "date": "2026-12-23",
+      "platform": "X (Twitter)",
+      "role": "Cuenta de opinión",
+      "source": "RamonHernande23",
+      "author": "@RamonHernande23",
+      "text": "Cuenta de opinión comentando el impacto político y reputacional del retiro de visas en la conversación digital de Guatemala.",
+      "sentiment": "neutral",
+      "reach": 4286,
+      "url": "http://x.com/RamonHernande23/status/2135879999815102641",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    }
+  ]
+}

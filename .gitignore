@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-share/
+share/
+scripts/build_from_*.mjs
+scripts/ingest_*.mjs
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
