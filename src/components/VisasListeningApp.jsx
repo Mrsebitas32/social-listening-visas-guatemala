@@ -34,6 +34,13 @@ import { formatInt, formatReach, normalizeListeningText } from '../listening/lis
 import Navbar, { THEME_PRESETS } from './Navbar';
 import FilterBar from './FilterBar';
 import SanctionedActorsSection from './SanctionedActorsSection';
+import BrumAiDrawer from './BrumAiDrawer';
+import {
+  buildVisasAiContext,
+  buildVisasFallbackAnswer,
+  getVisasDomainConfig,
+  VISAS_PERIOD_OPTIONS,
+} from '../utils/brumAiDomain';
 import { getChannelColor, SocialChannelIcon } from './SocialChannelIcons';
 import {
   ChannelPolarityMatrix,
@@ -107,6 +114,7 @@ export default function VisasListeningApp() {
   const [dark, setDark] = useState(false);
   const [themePreset, setThemePreset] = useState('brum');
   const [presentationMode, setPresentationMode] = useState(false);
+  const [brumAiOpen, setBrumAiOpen] = useState(false);
 
   // Global 100% reactive filters
   const [periodMode, setPeriodMode] = useState('event23'); // 'event23' | '7d' | '30d' | 'custom'
@@ -319,6 +327,21 @@ export default function VisasListeningApp() {
     }, 60);
   };
 
+  const visasAiContext = useMemo(
+    () =>
+      buildVisasAiContext({
+        data,
+        view,
+        activeTab,
+        periodMode,
+        selectedPlatform,
+        selectedLens,
+      }),
+    [data, view, activeTab, periodMode, selectedPlatform, selectedLens]
+  );
+
+  const visasDomainConfig = useMemo(() => getVisasDomainConfig(activeTab), [activeTab]);
+
   if (loading || !data || !view) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-[#F7F4F9] text-sm font-bold text-[#662B81]">
@@ -348,6 +371,7 @@ export default function VisasListeningApp() {
         setThemePreset={setThemePreset}
         presentationMode={presentationMode}
         setPresentationMode={setPresentationMode}
+        onOpenAi={() => setBrumAiOpen(true)}
         cutLabel="26 dic 2026"
       />
 
@@ -1125,6 +1149,17 @@ export default function VisasListeningApp() {
       <footer className="mt-8 border-t border-slate-200/80 bg-white/80 py-4 text-center text-[11px] text-slate-500 dark:border-slate-800 dark:bg-slate-950/70 dark:text-slate-400">
         <strong>Brum · Comunicación Política y Digital</strong> · Estudio de Escucha Digital e Inteligencia Reputacional · Guatemala · Corte verificado al 26 de diciembre de 2026
       </footer>
+
+      <BrumAiDrawer
+        context={visasAiContext}
+        domainConfig={visasDomainConfig}
+        periodOptions={VISAS_PERIOD_OPTIONS}
+        activePeriod={periodMode}
+        onChangePeriod={setPeriodMode}
+        fallbackBuilder={buildVisasFallbackAnswer}
+        open={brumAiOpen}
+        setOpen={setBrumAiOpen}
+      />
     </div>
   );
 }

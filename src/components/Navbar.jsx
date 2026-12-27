@@ -7,6 +7,7 @@ import {
   Palette,
   Presentation,
   Printer,
+  Sparkles,
   Sun,
 } from 'lucide-react';
 import brumLogo from '../assets/brum-logo.png';
@@ -60,6 +61,7 @@ export default function Navbar({
   setThemePreset,
   presentationMode,
   setPresentationMode,
+  onOpenAi,
   cutLabel = '26 dic 2026',
 }) {
   const activePreset = THEME_PRESETS.find((t) => t.id === themePreset) || THEME_PRESETS[0];
@@ -126,6 +128,19 @@ export default function Navbar({
 
         {/* Right Controls — Palette + Corte + PDF + Presentación + Dark/Light */}
         <div className="order-2 flex shrink-0 items-center gap-1.5 lg:order-3">
+          {!presentationMode && onOpenAi && (
+            <button
+              type="button"
+              onClick={onOpenAi}
+              aria-label="Abrir BRUM AI"
+              title="Abrir asistente estratégico BRUM AI (Infografías, PDF y análisis en vivo)"
+              className="no-print inline-flex h-9 items-center gap-1.5 whitespace-nowrap rounded-full bg-gradient-to-r from-[#008991] to-[#00B4D8] px-3 text-xs font-extrabold text-white shadow-md shadow-cyan-950/30 ring-1 ring-white/30 transition hover:scale-[1.03] cursor-pointer"
+            >
+              <Sparkles className="h-3.5 w-3.5 text-[#F2BB39]" />
+              <span>BRUM AI</span>
+            </button>
+          )}
+
           {!presentationMode && setThemePreset && (
             <button
               type="button"
