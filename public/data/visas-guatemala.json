@@ -2,18 +2,18 @@
   "meta": {
     "status": "verified",
     "title": "Guatemala · Narcopolítica y Restricciones de Visas",
-    "subtitle": "Estudio de Escucha Digital e Inteligencia Reputacional · Corte al 26 de diciembre de 2026 (cobertura completa con Facebook e Instagram)",
+    "subtitle": "Estudio de Escucha Digital e Inteligencia Reputacional · Corte cerrado al 26 de diciembre de 2026 (cobertura completa con Facebook e Instagram)",
     "periodFrom": "2026-11-27",
     "periodTo": "2026-12-26",
     "eventDate": "2026-12-23",
-    "generatedAt": "2026-12-26T20:22:00-05:00",
+    "generatedAt": "2026-12-27T10:30:57-05:00",
     "methodologySummary": "Monitoreo integral multiplataforma de fuentes públicas (Prensa nacional e internacional, Facebook, Instagram, X, TikTok, YouTube/Videos, blogs y portales web) con auditoría cualitativa de sentimiento dual e ironía."
   },
   "dailyTimeline": [
     {
       "date": "2026-12-23",
       "dateLabel": "23 dic",
-      "mentions": 469,
+      "mentions": 470,
       "reach": 5234075,
       "color": "#E11D48",
       "driverTag": "Pico 16,5x sobre base",
@@ -28,84 +28,84 @@
       "color": "#662B81",
       "driverTag": "Facebook 1,22M · Alegría 468k",
       "headline": "Descargos políticos, ola navideña en TikTok y réplica masiva en Facebook/Instagram",
-      "summary": "Nery Ramos advierte sobre presión política, Carlos Pineda pide pruebas y la UNE dice desconocer motivos, mientras Carolina Orellana anuncia gestiones legales y Edmond Mulet señala el peso del narcotráfico. Facebook aporta 1,22M de alcance en el segundo día."
+      "summary": "Nery Ramos advierte sobre presión política, Carlos Pineda pide pruebas y la UNE dice desconocer motivos, mientras Edmond Mulet señala el peso del narcotráfico. Facebook aporta 1,22M de alcance e Instagram 51 menciones en el segundo día."
     },
     {
       "date": "2026-12-25",
       "dateLabel": "25 dic",
-      "mentions": 66,
-      "reach": 198790,
+      "mentions": 68,
+      "reach": 201361,
       "color": "#0092A4",
       "driverTag": "Efecto feriado · Presión TSE",
       "headline": "Pausa navideña con debate jurídico duro en X, Instagram y Facebook",
-      "summary": "El volumen cede por Navidad pero mantiene pulso crítico en X (50% negativo el día), Instagram (13 menc.) y Facebook (7 menc.): usuarios exigen aplicar el Art. 113 constitucional, Luis Aguirre pide razones y JJ Paredes niega vínculos."
+      "summary": "El volumen cede por Navidad pero mantiene pulso crítico en X (50% negativo el día), Instagram (13 menc.) y Facebook (8 menc.): usuarios exigen aplicar el Art. 113 constitucional, Luis Aguirre pide razones y JJ Paredes niega vínculos."
     },
     {
       "date": "2026-12-26",
       "dateLabel": "26 dic",
-      "mentions": 42,
-      "reach": 720322,
+      "mentions": 108,
+      "reach": 1812022,
       "color": "#D97706",
-      "driverTag": "Rebote 720k · Ruptura en UNE",
-      "headline": "Salida de Mario Méndez de la fórmula UNE y descargo de Pineda reactivan el alcance",
-      "summary": "La cobertura en Facebook (602k alc.) e Instagram (14 menc.) dispara un rebote de 720k de alcance tras el retiro de Mario Méndez de la fórmula presidencial de la UNE, las declaraciones de Carlos Pineda en TV Azteca GT (\"12 años sin visa\") y el análisis bilateral de Prensa Libre."
+      "driverTag": "Rebote 1,81M · Ruptura en UNE",
+      "headline": "Retiro de Mario Méndez en la UNE, descargo de Pineda y respaldo a Nery Ramos reactivan la crisis",
+      "summary": "Al cierre completo del 26 dic, Facebook (1,04M alc. · 25 menc.), Instagram (308k alc. · 23 menc.), X (269k alc. · 22 menc.) y TikTok (153k alc. · 14 menc.) disparan un rebote de 1,81M tras el retiro de Mario Méndez de la fórmula presidencial de la UNE (luego matizado por el partido), la declaración de Carlos Pineda (\"12 años sin visa\" y que no apelará), y las reacciones al respaldo de Todd Robinson a Nery Ramos."
     }
   ],
   "mediaVsStreet": {
     "media": {
       "title": "Agenda Periodística (Prensa, Web y Blogs)",
-      "metrics": "294 menciones (32,6%) · 1,79 M de alcance",
-      "toneBadge": "95,6% tono neutro",
+      "metrics": "304 menciones (31,3%) · 1,82 M de alcance",
+      "toneBadge": "94,7% tono neutro",
       "bullets": [
-        "Cobertura institucional y cautelosa: replica el comunicado oficial y precisa que la restricción de visas no equivale automáticamente a condena judicial.",
-        "Foco en el listado de 20 perfiles (4 presidenciables, 8 diputados, 8 alcaldes) y el sismo político del 26 dic por la salida de Mario Méndez de la fórmula UNE.",
+        "Cobertura institucional y cautelosa: replica el comunicado oficial y precisa que la restricción de visas no equivale automáticamente a inhabilitación o condena judicial.",
+        "Foco en el listado de 20 perfiles (4 presidenciables, 8 diputados, 8 alcaldes) y el sismo político del 26 dic por la salida de Mario Méndez de la fórmula UNE y el desmentido partidario.",
         "Análisis electoral técnico: criterios de inscripción del TSE para 2027, cooperación antidrogas bilateral y advertencia de nuevas rondas."
       ]
     },
     "street": {
       "title": "Conversación Social (Facebook, Instagram, X, TikTok y Video)",
-      "metrics": "609 menciones (67,4%) · 6,94 M de alcance",
-      "toneBadge": "80,4% del tono crítico",
+      "metrics": "668 menciones (68,7%) · 8,00 M de alcance",
+      "toneBadge": "85,3% del tono crítico",
       "bullets": [
-        "Facebook lidera el alcance de toda la coyuntura (3,66 M · 41,9% del total) a través de páginas masivas (Prensa Libre, Telediario, Emisoras Unidas, TV Azteca GT, República) y amplifica el golpe político a la UNE y Pineda.",
-        "Instagram salta al #2 en volumen (153 menc. · 16,9%), consolidándose como vitrina de descargos, críticas a Pineda y Aguirre y debate electoral 2027.",
-        "TikTok (1,48 M alc.) mantiene la sátira navideña (\"regalo de Navidad\") y el debate sobre Neto Bran, mientras X (26,2% negativo) concentra el escrutinio más duro contra los señalados."
+        "Facebook lidera el alcance de toda la coyuntura (4,10 M · 41,7% del total) a través de páginas masivas (Prensa Libre, Telediario, Emisoras Unidas, TV Azteca GT, República) y amplifica el golpe político a la UNE y Pineda.",
+        "Instagram salta al #3 en volumen (162 menc. · 16,7%), consolidándose junto a Facebook como vitrina de descargos, reacciones al respaldo de Todd Robinson a Nery Ramos y debate 2027.",
+        "TikTok (1,63 M alc.) sostiene la sátira navideña y explicaciones legales, mientras X (29,2% negativo) concentra el escrutinio más duro contra los señalados."
       ]
     },
-    "takeaway": "Con Facebook e Instagram integrados, las redes sociales pasan a dominar el 67,4% del volumen y el 79,5% del alcance (6,94 M): la noticia salió del circuito periodístico tradicional y ya instaló un filtro reputacional masivo rumbo a 2027."
+    "takeaway": "Con Facebook e Instagram activos al cierre del 26 dic, las redes sociales dominan el 68,7% del volumen (668 menc.) y el 81,5% del alcance (8,00 M): la noticia salió del circuito periodístico tradicional y ya instaló un filtro reputacional masivo rumbo a 2027."
   },
   "fiveQuestions": [
     {
       "num": "01",
       "question": "¿Qué sentimiento está generando la decisión de EE. UU.?",
       "verdict": "Predomina respaldo/confianza y celebración viral, con enojo dirigido a los políticos",
-      "metric": "92,9% neutro · 6,2% negativo · 0,9% positivo (tono automático)",
+      "metric": "88,7% neutro · 9,8% negativo · 1,5% positivo (tono automático)",
       "accent": "#0092A4",
-      "answer": "El tono automático parece neutro por el peso informativo de medios en prensa, Facebook e Instagram, pero la huella emocional revela la lectura real: Confianza (598k alc.) y Alegría/Celebración (574k alc.) lideran el alcance, mientras Enojo (33 menc.) y Rechazo (21 menc.) apuntan contra la clase política señalada, no contra la medida."
+      "answer": "El tono automático parece mayoritariamente neutro por el peso informativo de medios en prensa, Facebook e Instagram, pero la huella emocional revela la lectura real: Confianza (599k alc.) y Alegría/Celebración (574k alc.) lideran el alcance, mientras Enojo (39 menc.) y Rechazo (28 menc.) apuntan contra la clase política señalada, no contra la medida."
     },
     {
       "num": "02",
       "question": "¿Qué dicen los ciudadanos guatemaltecos sobre el retiro de visas?",
       "verdict": "Celebración irónica, presión al TSE y cuestionamiento a los descargos políticos",
-      "metric": "67,4% del volumen (609 menc.) y 79,5% del alcance (6,94 M) viven en redes",
+      "metric": "68,7% del volumen (668 menc.) y 81,5% del alcance (8,00 M) viven en redes",
       "accent": "#662B81",
-      "answer": "Facebook (3,66 M alc.) e Instagram (153 menc.) masificaron la reacción: críticas a los descargos de Carlos Pineda (\"12 años sin visa\") y Luis Aguirre, expectativa por la fractura en la fórmula de la UNE (retiro de Mario Méndez), sátira navideña en TikTok y presión al TSE bajo el Art. 113."
+      "answer": "Facebook (4,10 M alc.) e Instagram (162 menc.) masificaron la reacción: críticas a los descargos de Carlos Pineda (\"12 años sin visa\") y Luis Aguirre, debate por la fractura en la fórmula de la UNE (salida de Mario Méndez), lectura dividida sobre el respaldo de Todd Robinson a Nery Ramos y presión al TSE bajo el Art. 113."
     },
     {
       "num": "03",
       "question": "¿Se interpreta como lucha anticorrupción o como injerencia extranjera?",
-      "verdict": "El marco narcopolítica/anticorrupción supera ampliamente al de injerencia (3,9x)",
-      "metric": "53,3% narcopolítica (481) y 17,6% anticorrupción (159) vs. 13,7% injerencia (124)",
+      "verdict": "El marco narcopolítica/anticorrupción supera ampliamente al de injerencia (4,6x)",
+      "metric": "52,2% narcopolítica (507) y 24,1% anticorrupción (234) vs. 11,4% injerencia (111)",
       "accent": "#059669",
-      "answer": "La narrativa de presión política o injerencia (impulsada por Nery Ramos y críticas puntuales) concentra solo el 13,7% de la conversación (893k alc.). Más de la mitad del ecosistema (53,3%, 5,64 M de alcance) encuadra el caso directamente en narcopolítica y lucha contra la impunidad."
+      "answer": "La narrativa de presión política o injerencia (impulsada por Nery Ramos y críticas puntuales) concentra solo el 11,4% de la conversación (865k alc.). Más de la mitad del ecosistema (52,2%, 5,85 M de alcance) encuadra el caso directamente en narcopolítica y un 24,1% (2,87 M alc.) en lucha anticorrupción."
     },
     {
       "num": "04",
       "question": "¿Qué conversación genera sobre narcotráfico y financiamiento electoral?",
       "verdict": "Sismo directo en el tablero 2027: primera baja en fórmula presidencial (UNE)",
-      "metric": "57,5% Elecciones 2027 (519) · 28,7% Financiamiento ilícito (259)",
+      "metric": "64,6% Elecciones 2027 (628) · 28,9% Financiamiento ilícito (281)",
       "accent": "#D97706",
-      "answer": "El 26 dic el debate dio un salto político concreto: medios en Facebook e Instagram reportaron el retiro de Mario Méndez de la fórmula presidencial de la UNE, disparando 720k de alcance adicional y reabriendo la discusión sobre quién financia campañas y si los 4 presidenciables podrán inscribirse."
+      "answer": "Al cierre del 26 dic el debate dio un salto político concreto: medios en Facebook, Instagram, X y prensa reportaron el retiro de Mario Méndez de la fórmula presidencial de la UNE, disparando 1,81 M de alcance en el día y reabriendo la discusión sobre financiamiento ilícito y si los 4 presidenciables podrán inscribirse."
     },
     {
       "num": "05",
@@ -113,55 +113,55 @@
       "verdict": "Mega-páginas de medios en Facebook/Instagram lideran el alcance junto a X y TikTok",
       "metric": "Top alcances: Prensa Libre FB (3,88M), Telediario FB (3,60M), Emisoras Unidas FB (2,75M)",
       "accent": "#E11D48",
-      "answer": "La integración de Facebook e Instagram muestra que la amplificación masiva corre por páginas de prensa nacional (Prensa Libre, Telediario, Emisoras Unidas, TV Azteca GT, República, Radio Punto, Frecuencia502, Rudyvision Quiché) junto a actores políticos (Edmond Mulet) y cuentas críticas en X y TikTok."
+      "answer": "La cobertura completa muestra que la amplificación masiva corre por páginas de prensa nacional en Facebook e Instagram (Prensa Libre, Telediario, Emisoras Unidas, TV Azteca GT, República, Radio Punto, Frecuencia502, Rudyvision Quiché, impacto24_7) junto a actores políticos (Edmond Mulet) y periodistas en X y TikTok."
     }
   ],
   "kpis": {
-    "totalMentions": 903,
-    "eventWindowMentions": 903,
-    "baselineMentions": 739,
-    "total30dMentions": 1642,
-    "totalReach": 8727470,
-    "eventWindowReach": 8727470,
-    "total30dReach": 13211477,
-    "socialMentions": 609,
-    "socialSharePct": 67.4,
-    "socialReach": 6937851,
-    "pressMentions": 294,
-    "pressSharePct": 32.6,
-    "pressReach": 1789619,
-    "positive": 8,
-    "negative": 56,
-    "neutral": 839,
-    "positivePct": 0.9,
-    "negativePct": 6.2,
-    "neutralPct": 92.9,
-    "guatemalaSharePct": 34.3,
-    "usSharePct": 8.1,
+    "totalMentions": 972,
+    "eventWindowMentions": 972,
+    "baselineMentions": 740,
+    "total30dMentions": 1712,
+    "totalReach": 9821741,
+    "eventWindowReach": 9821741,
+    "total30dReach": 14307548,
+    "socialMentions": 668,
+    "socialSharePct": 68.7,
+    "socialReach": 8004969,
+    "pressMentions": 304,
+    "pressSharePct": 31.3,
+    "pressReach": 1816772,
+    "positive": 15,
+    "negative": 95,
+    "neutral": 862,
+    "positivePct": 1.5,
+    "negativePct": 9.8,
+    "neutralPct": 88.7,
+    "guatemalaSharePct": 33.7,
+    "usSharePct": 8.5,
     "internationalSharePct": 21.7,
-    "unknownOriginSharePct": 44,
-    "ironyFlaggedCount": 16
+    "unknownOriginSharePct": 44.5,
+    "ironyFlaggedCount": 3
   },
   "dualSentiment": {
     "towardUsMeasure": {
-      "supportPct": 17.6,
-      "criticismPct": 13.7,
-      "neutralOrInfoPct": 68.7,
-      "supportCount": 159,
-      "criticismCount": 124,
-      "neutralCount": 620,
-      "basis": "Lectura comparada en coyuntura completa con Facebook e Instagram (23–26 dic · 903 menc.): marco anticorrupción/tolerancia cero (159 menc., 17,6% · 1,92M alc.) frente a marco de injerencia/presión política (124 menc., 13,7% · 893k alc.)."
+      "supportPct": 24.1,
+      "criticismPct": 11.4,
+      "neutralOrInfoPct": 64.5,
+      "supportCount": 234,
+      "criticismCount": 111,
+      "neutralCount": 627,
+      "basis": "Lectura comparada en coyuntura completa con Facebook e Instagram (23–26 dic · 972 menc.): marco anticorrupción/tolerancia cero (234 menc., 24.1% · 2,87M alc.) frente a marco de injerencia/presión política (111 menc., 11.4% · 865k alc.)."
     },
     "towardGuatemalanPoliticians": {
-      "rejectionPct": 53.3,
-      "defensePct": 10.1,
-      "neutralOrInfoPct": 36.6,
-      "rejectionCount": 481,
-      "defenseCount": 91,
-      "neutralCount": 331,
-      "basis": "Asociación directa con narcopolítica/corrupción (481 menc., 53,3% · 5,64M alc.) frente a descargos o exigencias de pruebas individuales (91 menc., 10,1% · 781k alc.)."
+      "rejectionPct": 52.2,
+      "defensePct": 9.2,
+      "neutralOrInfoPct": 38.7,
+      "rejectionCount": 507,
+      "defenseCount": 89,
+      "neutralCount": 376,
+      "basis": "Asociación directa con narcopolítica/corrupción (507 menc., 52.2% · 5,85M alc.) frente a descargos o exigencias de pruebas individuales (89 menc., 9.2% · 614k alc.)."
     },
-    "ironyNote": "El etiquetado automático subestima el humor político: gran parte de las menciones negativas en X y de las publicaciones de Alegría en TikTok (469 mil de alcance) son sátira navideña dirigida contra los políticos sancionados, no rechazo a la decisión de Washington."
+    "ironyNote": "El etiquetado automático subestima el humor político: gran parte de las menciones negativas en X y de las publicaciones de Alegría en TikTok (574 mil de alcance acumulado) son sátira navideña dirigida contra los políticos sancionados, no rechazo a la decisión de Washington."
   },
   "emotions": [
     {
@@ -169,18 +169,27 @@
       "label": "Enojo",
       "emoji": "😠",
       "polarity": "negative",
-      "mentions": 33,
-      "reach": 179479,
-      "pct": 19.2
+      "mentions": 39,
+      "reach": 206759,
+      "pct": 19.6
     },
     {
       "key": "surprise",
       "label": "Sorpresa",
       "emoji": "😮",
       "polarity": "neutral",
+      "mentions": 31,
+      "reach": 544781,
+      "pct": 15.6
+    },
+    {
+      "key": "disgust",
+      "label": "Rechazo",
+      "emoji": "🤢",
+      "polarity": "negative",
       "mentions": 28,
-      "reach": 523533,
-      "pct": 16.3
+      "reach": 147515,
+      "pct": 14.1
     },
     {
       "key": "joy",
@@ -189,61 +198,52 @@
       "polarity": "positive",
       "mentions": 24,
       "reach": 573623,
-      "pct": 14
-    },
-    {
-      "key": "disgust",
-      "label": "Rechazo",
-      "emoji": "🤢",
-      "polarity": "negative",
-      "mentions": 21,
-      "reach": 110372,
-      "pct": 12.2
+      "pct": 12.1
     },
     {
       "key": "fear",
       "label": "Preocupación",
       "emoji": "😨",
       "polarity": "negative",
-      "mentions": 21,
-      "reach": 272465,
-      "pct": 12.2
+      "mentions": 23,
+      "reach": 272892,
+      "pct": 11.6
     },
     {
       "key": "distrust",
       "label": "Desconfianza",
       "emoji": "🤨",
       "polarity": "negative",
-      "mentions": 17,
-      "reach": 56589,
-      "pct": 9.9
+      "mentions": 22,
+      "reach": 83292,
+      "pct": 11.1
     },
     {
       "key": "trust",
       "label": "Confianza",
       "emoji": "🤝",
       "polarity": "positive",
-      "mentions": 12,
-      "reach": 597720,
-      "pct": 7
+      "mentions": 13,
+      "reach": 598678,
+      "pct": 6.5
     },
     {
       "key": "anticipation",
       "label": "Expectativa",
       "emoji": "🤩",
       "polarity": "neutral",
-      "mentions": 11,
-      "reach": 61104,
-      "pct": 6.4
+      "mentions": 12,
+      "reach": 72204,
+      "pct": 6
     },
     {
       "key": "irony",
       "label": "Ironía",
       "emoji": "😏",
       "polarity": "neutral",
-      "mentions": 4,
-      "reach": 2121,
-      "pct": 2.3
+      "mentions": 6,
+      "reach": 8424,
+      "pct": 3
     },
     {
       "key": "sadness",
@@ -252,29 +252,29 @@
       "polarity": "negative",
       "mentions": 1,
       "reach": 150,
-      "pct": 0.6
+      "pct": 0.5
     }
   ],
   "lensCounts": {
     "ALL": {
-      "mentions": 903,
-      "reach": 8727470
+      "mentions": 972,
+      "reach": 9821741
     },
     "EEUU": {
-      "mentions": 663,
-      "reach": 7602190
+      "mentions": 775,
+      "reach": 9050228
     },
     "NARCO": {
-      "mentions": 274,
-      "reach": 3123377
+      "mentions": 440,
+      "reach": 4480922
     },
     "PRES": {
-      "mentions": 562,
-      "reach": 6482770
+      "mentions": 609,
+      "reach": 7276074
     },
     "CIUD": {
-      "mentions": 612,
-      "reach": 6938021
+      "mentions": 668,
+      "reach": 8004969
     }
   },
   "dailySeries": [
@@ -282,10 +282,10 @@
       "date": "2026-11-27",
       "mentions": 18,
       "reach": 62128,
-      "positive": 0,
+      "positive": 1,
       "negative": 1,
       "shortDate": "27 nov",
-      "neutral": 17
+      "neutral": 16
     },
     {
       "date": "2026-11-28",
@@ -319,9 +319,9 @@
       "mentions": 25,
       "reach": 244305,
       "positive": 0,
-      "negative": 4,
+      "negative": 5,
       "shortDate": "1 dic",
-      "neutral": 21
+      "neutral": 20
     },
     {
       "date": "2026-12-02",
@@ -372,19 +372,19 @@
       "date": "2026-12-07",
       "mentions": 37,
       "reach": 161563,
-      "positive": 0,
+      "positive": 1,
       "negative": 3,
       "shortDate": "7 dic",
-      "neutral": 34
+      "neutral": 33
     },
     {
       "date": "2026-12-08",
       "mentions": 36,
       "reach": 186900,
-      "positive": 0,
+      "positive": 1,
       "negative": 1,
       "shortDate": "8 dic",
-      "neutral": 35
+      "neutral": 34
     },
     {
       "date": "2026-12-09",
@@ -397,12 +397,12 @@
     },
     {
       "date": "2026-12-10",
-      "mentions": 38,
-      "reach": 182928,
+      "mentions": 39,
+      "reach": 184728,
       "positive": 0,
       "negative": 2,
       "shortDate": "10 dic",
-      "neutral": 36
+      "neutral": 37
     },
     {
       "date": "2026-12-11",
@@ -436,36 +436,36 @@
       "mentions": 26,
       "reach": 81086,
       "positive": 1,
-      "negative": 4,
+      "negative": 5,
       "shortDate": "14 dic",
-      "neutral": 21
+      "neutral": 20
     },
     {
       "date": "2026-12-15",
       "mentions": 20,
       "reach": 179913,
-      "positive": 2,
+      "positive": 3,
       "negative": 2,
       "shortDate": "15 dic",
-      "neutral": 16
+      "neutral": 15
     },
     {
       "date": "2026-12-16",
       "mentions": 23,
       "reach": 127321,
-      "positive": 0,
+      "positive": 1,
       "negative": 1,
       "shortDate": "16 dic",
-      "neutral": 22
+      "neutral": 21
     },
     {
       "date": "2026-12-17",
       "mentions": 50,
       "reach": 93174,
       "positive": 0,
-      "negative": 1,
+      "negative": 3,
       "shortDate": "17 dic",
-      "neutral": 49
+      "neutral": 47
     },
     {
       "date": "2026-12-18",
@@ -514,39 +514,39 @@
     },
     {
       "date": "2026-12-23",
-      "mentions": 469,
+      "mentions": 470,
       "reach": 5234075,
-      "positive": 2,
-      "negative": 29,
+      "positive": 6,
+      "negative": 42,
       "shortDate": "23 dic",
-      "neutral": 438
+      "neutral": 422
     },
     {
       "date": "2026-12-24",
       "mentions": 326,
       "reach": 2574283,
-      "positive": 6,
-      "negative": 15,
+      "positive": 7,
+      "negative": 20,
       "shortDate": "24 dic",
-      "neutral": 305
+      "neutral": 299
     },
     {
       "date": "2026-12-25",
-      "mentions": 66,
-      "reach": 198790,
+      "mentions": 68,
+      "reach": 201361,
       "positive": 0,
-      "negative": 10,
+      "negative": 13,
       "shortDate": "25 dic",
-      "neutral": 56
+      "neutral": 55
     },
     {
       "date": "2026-12-26",
-      "mentions": 42,
-      "reach": 720322,
-      "positive": 0,
-      "negative": 2,
+      "mentions": 108,
+      "reach": 1812022,
+      "positive": 2,
+      "negative": 20,
       "shortDate": "26 dic",
-      "neutral": 40
+      "neutral": 86
     }
   ],
   "platformDaily": {
@@ -814,12 +814,12 @@
       },
       {
         "date": "2026-12-26",
-        "mentions": 9,
-        "reach": 11376,
+        "mentions": 18,
+        "reach": 33529,
         "positive": 0,
-        "negative": 0,
+        "negative": 3,
         "shortDate": "26 dic",
-        "neutral": 9
+        "neutral": 15
       }
     ],
     "Facebook": [
@@ -1077,21 +1077,21 @@
       },
       {
         "date": "2026-12-25",
-        "mentions": 7,
-        "reach": 66556,
+        "mentions": 8,
+        "reach": 69107,
         "positive": 0,
         "negative": 2,
         "shortDate": "25 dic",
-        "neutral": 5
+        "neutral": 6
       },
       {
         "date": "2026-12-26",
-        "mentions": 9,
-        "reach": 602185,
-        "positive": 0,
-        "negative": 1,
+        "mentions": 25,
+        "reach": 1038780,
+        "positive": 1,
+        "negative": 2,
         "shortDate": "26 dic",
-        "neutral": 8
+        "neutral": 22
       }
     ],
     "Instagram": [
@@ -1358,12 +1358,12 @@
       },
       {
         "date": "2026-12-26",
-        "mentions": 14,
-        "reach": 6640,
+        "mentions": 23,
+        "reach": 308400,
         "positive": 1,
         "negative": 2,
         "shortDate": "26 dic",
-        "neutral": 11
+        "neutral": 20
       }
     ],
     "X (Twitter)": [
@@ -1630,12 +1630,12 @@
       },
       {
         "date": "2026-12-26",
-        "mentions": 7,
-        "reach": 95853,
+        "mentions": 22,
+        "reach": 269024,
         "positive": 0,
-        "negative": 2,
+        "negative": 10,
         "shortDate": "26 dic",
-        "neutral": 5
+        "neutral": 12
       }
     ],
     "TikTok": [
@@ -1902,12 +1902,12 @@
       },
       {
         "date": "2026-12-26",
-        "mentions": 1,
-        "reach": 231,
+        "mentions": 14,
+        "reach": 153062,
         "positive": 0,
-        "negative": 0,
+        "negative": 3,
         "shortDate": "26 dic",
-        "neutral": 1
+        "neutral": 11
       }
     ],
     "YouTube/Videos": [
@@ -2174,12 +2174,12 @@
       },
       {
         "date": "2026-12-26",
-        "mentions": 1,
-        "reach": 4026,
+        "mentions": 3,
+        "reach": 4066,
         "positive": 0,
         "negative": 0,
         "shortDate": "26 dic",
-        "neutral": 1
+        "neutral": 3
       }
     ],
     "Blogs/Web": [
@@ -2446,12 +2446,12 @@
       },
       {
         "date": "2026-12-26",
-        "mentions": 1,
-        "reach": 150,
+        "mentions": 2,
+        "reach": 5150,
         "positive": 0,
         "negative": 0,
         "shortDate": "26 dic",
-        "neutral": 1
+        "neutral": 2
       }
     ],
     "Otras redes": [
@@ -2733,10 +2733,10 @@
         "date": "2026-11-27",
         "mentions": 18,
         "reach": 62128,
-        "positive": 0,
+        "positive": 1,
         "negative": 1,
         "shortDate": "27 nov",
-        "neutral": 17
+        "neutral": 16
       },
       {
         "date": "2026-11-28",
@@ -2770,9 +2770,9 @@
         "mentions": 25,
         "reach": 244305,
         "positive": 0,
-        "negative": 4,
+        "negative": 5,
         "shortDate": "1 dic",
-        "neutral": 21
+        "neutral": 20
       },
       {
         "date": "2026-12-02",
@@ -2823,19 +2823,19 @@
         "date": "2026-12-07",
         "mentions": 37,
         "reach": 161563,
-        "positive": 0,
+        "positive": 1,
         "negative": 3,
         "shortDate": "7 dic",
-        "neutral": 34
+        "neutral": 33
       },
       {
         "date": "2026-12-08",
         "mentions": 36,
         "reach": 186900,
-        "positive": 0,
+        "positive": 1,
         "negative": 1,
         "shortDate": "8 dic",
-        "neutral": 35
+        "neutral": 34
       },
       {
         "date": "2026-12-09",
@@ -2848,12 +2848,12 @@
       },
       {
         "date": "2026-12-10",
-        "mentions": 38,
-        "reach": 182928,
+        "mentions": 39,
+        "reach": 184728,
         "positive": 0,
         "negative": 2,
         "shortDate": "10 dic",
-        "neutral": 36
+        "neutral": 37
       },
       {
         "date": "2026-12-11",
@@ -2887,36 +2887,36 @@
         "mentions": 26,
         "reach": 81086,
         "positive": 1,
-        "negative": 4,
+        "negative": 5,
         "shortDate": "14 dic",
-        "neutral": 21
+        "neutral": 20
       },
       {
         "date": "2026-12-15",
         "mentions": 20,
         "reach": 179913,
-        "positive": 2,
+        "positive": 3,
         "negative": 2,
         "shortDate": "15 dic",
-        "neutral": 16
+        "neutral": 15
       },
       {
         "date": "2026-12-16",
         "mentions": 23,
         "reach": 127321,
-        "positive": 0,
+        "positive": 1,
         "negative": 1,
         "shortDate": "16 dic",
-        "neutral": 22
+        "neutral": 21
       },
       {
         "date": "2026-12-17",
         "mentions": 50,
         "reach": 93174,
         "positive": 0,
-        "negative": 1,
+        "negative": 3,
         "shortDate": "17 dic",
-        "neutral": 49
+        "neutral": 47
       },
       {
         "date": "2026-12-18",
@@ -2965,39 +2965,39 @@
       },
       {
         "date": "2026-12-23",
-        "mentions": 469,
+        "mentions": 470,
         "reach": 5234075,
-        "positive": 2,
-        "negative": 29,
+        "positive": 6,
+        "negative": 42,
         "shortDate": "23 dic",
-        "neutral": 438
+        "neutral": 422
       },
       {
         "date": "2026-12-24",
         "mentions": 326,
         "reach": 2574283,
-        "positive": 6,
-        "negative": 15,
+        "positive": 7,
+        "negative": 20,
         "shortDate": "24 dic",
-        "neutral": 305
+        "neutral": 299
       },
       {
         "date": "2026-12-25",
-        "mentions": 66,
-        "reach": 198790,
+        "mentions": 68,
+        "reach": 201361,
         "positive": 0,
-        "negative": 10,
+        "negative": 13,
         "shortDate": "25 dic",
-        "neutral": 56
+        "neutral": 55
       },
       {
         "date": "2026-12-26",
-        "mentions": 42,
-        "reach": 720322,
-        "positive": 0,
-        "negative": 2,
+        "mentions": 108,
+        "reach": 1812022,
+        "positive": 2,
+        "negative": 20,
         "shortDate": "26 dic",
-        "neutral": 40
+        "neutral": 86
       }
     ],
     "EEUU": [
@@ -3039,12 +3039,12 @@
       },
       {
         "date": "2026-12-01",
-        "mentions": 6,
-        "reach": 62141,
+        "mentions": 7,
+        "reach": 62205,
         "positive": 0,
         "negative": 2,
         "shortDate": "1 dic",
-        "neutral": 4
+        "neutral": 5
       },
       {
         "date": "2026-12-02",
@@ -3084,30 +3084,30 @@
       },
       {
         "date": "2026-12-06",
-        "mentions": 5,
-        "reach": 22007,
+        "mentions": 7,
+        "reach": 51061,
         "positive": 0,
         "negative": 0,
         "shortDate": "6 dic",
-        "neutral": 5
+        "neutral": 7
       },
       {
         "date": "2026-12-07",
-        "mentions": 14,
-        "reach": 92665,
+        "mentions": 16,
+        "reach": 116712,
         "positive": 1,
         "negative": 1,
         "shortDate": "7 dic",
-        "neutral": 12
+        "neutral": 14
       },
       {
         "date": "2026-12-08",
-        "mentions": 5,
-        "reach": 56072,
+        "mentions": 9,
+        "reach": 112569,
         "positive": 0,
         "negative": 0,
         "shortDate": "8 dic",
-        "neutral": 5
+        "neutral": 9
       },
       {
         "date": "2026-12-09",
@@ -3120,30 +3120,30 @@
       },
       {
         "date": "2026-12-10",
-        "mentions": 11,
-        "reach": 116215,
+        "mentions": 15,
+        "reach": 122939,
         "positive": 0,
         "negative": 1,
         "shortDate": "10 dic",
-        "neutral": 10
+        "neutral": 14
       },
       {
         "date": "2026-12-11",
-        "mentions": 7,
-        "reach": 20729,
+        "mentions": 10,
+        "reach": 21156,
         "positive": 1,
         "negative": 0,
         "shortDate": "11 dic",
-        "neutral": 6
+        "neutral": 9
       },
       {
         "date": "2026-12-12",
-        "mentions": 4,
-        "reach": 2364,
+        "mentions": 5,
+        "reach": 8664,
         "positive": 0,
         "negative": 0,
         "shortDate": "12 dic",
-        "neutral": 4
+        "neutral": 5
       },
       {
         "date": "2026-12-13",
@@ -3192,12 +3192,12 @@
       },
       {
         "date": "2026-12-18",
-        "mentions": 5,
-        "reach": 3719,
+        "mentions": 6,
+        "reach": 3741,
         "positive": 0,
         "negative": 2,
         "shortDate": "18 dic",
-        "neutral": 3
+        "neutral": 4
       },
       {
         "date": "2026-12-19",
@@ -3210,77 +3210,77 @@
       },
       {
         "date": "2026-12-20",
-        "mentions": 7,
-        "reach": 10763,
+        "mentions": 9,
+        "reach": 26492,
         "positive": 0,
         "negative": 0,
         "shortDate": "20 dic",
-        "neutral": 7
+        "neutral": 9
       },
       {
         "date": "2026-12-21",
-        "mentions": 10,
-        "reach": 9150,
+        "mentions": 11,
+        "reach": 51766,
         "positive": 0,
         "negative": 0,
         "shortDate": "21 dic",
-        "neutral": 10
+        "neutral": 11
       },
       {
         "date": "2026-12-22",
-        "mentions": 19,
-        "reach": 29298,
+        "mentions": 20,
+        "reach": 34914,
         "positive": 0,
         "negative": 0,
         "shortDate": "22 dic",
-        "neutral": 19
+        "neutral": 20
       },
       {
         "date": "2026-12-23",
-        "mentions": 362,
-        "reach": 4488475,
+        "mentions": 404,
+        "reach": 4816470,
         "positive": 4,
-        "negative": 19,
+        "negative": 29,
         "shortDate": "23 dic",
-        "neutral": 339
+        "neutral": 371
       },
       {
         "date": "2026-12-24",
-        "mentions": 228,
-        "reach": 2274265,
-        "positive": 2,
-        "negative": 11,
+        "mentions": 252,
+        "reach": 2435067,
+        "positive": 5,
+        "negative": 14,
         "shortDate": "24 dic",
-        "neutral": 215
+        "neutral": 233
       },
       {
         "date": "2026-12-25",
-        "mentions": 39,
-        "reach": 144821,
+        "mentions": 44,
+        "reach": 153573,
         "positive": 0,
-        "negative": 6,
+        "negative": 7,
         "shortDate": "25 dic",
-        "neutral": 33
+        "neutral": 37
       },
       {
         "date": "2026-12-26",
-        "mentions": 34,
-        "reach": 694629,
-        "positive": 0,
-        "negative": 3,
+        "mentions": 75,
+        "reach": 1645118,
+        "positive": 1,
+        "negative": 10,
         "shortDate": "26 dic",
-        "neutral": 31
+        "neutral": 64
       }
     ],
     "NARCO": [
       {
         "date": "2026-11-27",
-        "mentions": 3,
-        "reach": 45235,
+        "mentions": 6,
+        "reach": 56560,
         "positive": 0,
         "negative": 0,
         "shortDate": "27 nov",
-        "neutral": 3
+        "neutral": 6
       },
       {
         "date": "2026-11-28",
@@ -3302,111 +3302,111 @@
       },
       {
         "date": "2026-11-30",
-        "mentions": 7,
-        "reach": 194465,
+        "mentions": 11,
+        "reach": 210920,
         "positive": 0,
-        "negative": 0,
+        "negative": 1,
         "shortDate": "30 nov",
-        "neutral": 7
+        "neutral": 10
       },
       {
         "date": "2026-12-01",
-        "mentions": 7,
-        "reach": 109743,
+        "mentions": 14,
+        "reach": 127420,
         "positive": 0,
-        "negative": 2,
+        "negative": 3,
         "shortDate": "1 dic",
-        "neutral": 5
+        "neutral": 11
       },
       {
         "date": "2026-12-02",
-        "mentions": 6,
-        "reach": 11844,
+        "mentions": 7,
+        "reach": 12360,
         "positive": 0,
         "negative": 2,
         "shortDate": "2 dic",
-        "neutral": 4
-      },
-      {
-        "date": "2026-12-03",
-        "mentions": 2,
-        "reach": 14300,
-        "positive": 0,
-        "negative": 0,
-        "shortDate": "3 dic",
-        "neutral": 2
-      },
-      {
-        "date": "2026-12-04",
-        "mentions": 7,
-        "reach": 27064,
-        "positive": 0,
-        "negative": 1,
-        "shortDate": "4 dic",
-        "neutral": 6
-      },
-      {
-        "date": "2026-12-05",
-        "mentions": 3,
-        "reach": 2094,
-        "positive": 0,
-        "negative": 1,
-        "shortDate": "5 dic",
-        "neutral": 2
-      },
-      {
-        "date": "2026-12-06",
-        "mentions": 2,
-        "reach": 823,
-        "positive": 0,
-        "negative": 0,
-        "shortDate": "6 dic",
-        "neutral": 2
-      },
-      {
-        "date": "2026-12-07",
-        "mentions": 7,
-        "reach": 26985,
-        "positive": 0,
-        "negative": 0,
-        "shortDate": "7 dic",
-        "neutral": 7
-      },
-      {
-        "date": "2026-12-08",
-        "mentions": 5,
-        "reach": 16945,
-        "positive": 0,
-        "negative": 0,
-        "shortDate": "8 dic",
         "neutral": 5
       },
       {
+        "date": "2026-12-03",
+        "mentions": 3,
+        "reach": 14310,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "3 dic",
+        "neutral": 3
+      },
+      {
+        "date": "2026-12-04",
+        "mentions": 11,
+        "reach": 36582,
+        "positive": 0,
+        "negative": 3,
+        "shortDate": "4 dic",
+        "neutral": 8
+      },
+      {
+        "date": "2026-12-05",
+        "mentions": 4,
+        "reach": 11957,
+        "positive": 0,
+        "negative": 1,
+        "shortDate": "5 dic",
+        "neutral": 3
+      },
+      {
+        "date": "2026-12-06",
+        "mentions": 3,
+        "reach": 11395,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "6 dic",
+        "neutral": 3
+      },
+      {
+        "date": "2026-12-07",
+        "mentions": 8,
+        "reach": 32601,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "7 dic",
+        "neutral": 8
+      },
+      {
+        "date": "2026-12-08",
+        "mentions": 9,
+        "reach": 72573,
+        "positive": 0,
+        "negative": 1,
+        "shortDate": "8 dic",
+        "neutral": 8
+      },
+      {
         "date": "2026-12-09",
-        "mentions": 7,
-        "reach": 8603,
+        "mentions": 11,
+        "reach": 83037,
         "positive": 0,
         "negative": 1,
         "shortDate": "9 dic",
-        "neutral": 6
+        "neutral": 10
       },
       {
         "date": "2026-12-10",
-        "mentions": 17,
-        "reach": 134512,
+        "mentions": 18,
+        "reach": 144375,
         "positive": 0,
         "negative": 2,
         "shortDate": "10 dic",
-        "neutral": 15
+        "neutral": 16
       },
       {
         "date": "2026-12-11",
-        "mentions": 4,
-        "reach": 8913,
+        "mentions": 7,
+        "reach": 20624,
         "positive": 0,
         "negative": 0,
         "shortDate": "11 dic",
-        "neutral": 4
+        "neutral": 7
       },
       {
         "date": "2026-12-12",
@@ -3419,57 +3419,57 @@
       },
       {
         "date": "2026-12-13",
-        "mentions": 2,
-        "reach": 448631,
+        "mentions": 3,
+        "reach": 472651,
         "positive": 0,
         "negative": 0,
         "shortDate": "13 dic",
-        "neutral": 2
+        "neutral": 3
       },
       {
         "date": "2026-12-14",
-        "mentions": 3,
-        "reach": 59577,
+        "mentions": 7,
+        "reach": 61379,
         "positive": 0,
-        "negative": 1,
+        "negative": 3,
         "shortDate": "14 dic",
-        "neutral": 2
+        "neutral": 4
       },
       {
         "date": "2026-12-15",
-        "mentions": 4,
-        "reach": 4181,
+        "mentions": 5,
+        "reach": 4194,
         "positive": 0,
-        "negative": 0,
+        "negative": 1,
         "shortDate": "15 dic",
         "neutral": 4
       },
       {
         "date": "2026-12-16",
-        "mentions": 3,
-        "reach": 31450,
+        "mentions": 6,
+        "reach": 84806,
         "positive": 0,
         "negative": 0,
         "shortDate": "16 dic",
-        "neutral": 3
+        "neutral": 6
       },
       {
         "date": "2026-12-17",
-        "mentions": 12,
-        "reach": 36208,
+        "mentions": 18,
+        "reach": 51331,
         "positive": 0,
-        "negative": 0,
+        "negative": 3,
         "shortDate": "17 dic",
-        "neutral": 12
+        "neutral": 15
       },
       {
         "date": "2026-12-18",
-        "mentions": 8,
-        "reach": 34942,
+        "mentions": 9,
+        "reach": 35016,
         "positive": 0,
         "negative": 2,
         "shortDate": "18 dic",
-        "neutral": 6
+        "neutral": 7
       },
       {
         "date": "2026-12-19",
@@ -3482,66 +3482,66 @@
       },
       {
         "date": "2026-12-20",
-        "mentions": 0,
-        "reach": 0,
+        "mentions": 2,
+        "reach": 10013,
         "positive": 0,
         "negative": 0,
         "shortDate": "20 dic",
-        "neutral": 0
-      },
-      {
-        "date": "2026-12-21",
-        "mentions": 2,
-        "reach": 515,
-        "positive": 0,
-        "negative": 0,
-        "shortDate": "21 dic",
         "neutral": 2
       },
       {
+        "date": "2026-12-21",
+        "mentions": 3,
+        "reach": 980,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "21 dic",
+        "neutral": 3
+      },
+      {
         "date": "2026-12-22",
-        "mentions": 7,
-        "reach": 14720,
+        "mentions": 8,
+        "reach": 15484,
         "positive": 0,
         "negative": 0,
         "shortDate": "22 dic",
-        "neutral": 7
+        "neutral": 8
       },
       {
         "date": "2026-12-23",
-        "mentions": 182,
-        "reach": 2636805,
-        "positive": 1,
-        "negative": 10,
+        "mentions": 257,
+        "reach": 3520603,
+        "positive": 4,
+        "negative": 30,
         "shortDate": "23 dic",
-        "neutral": 171
+        "neutral": 223
       },
       {
         "date": "2026-12-24",
-        "mentions": 68,
-        "reach": 402452,
-        "positive": 0,
-        "negative": 6,
+        "mentions": 127,
+        "reach": 688678,
+        "positive": 1,
+        "negative": 11,
         "shortDate": "24 dic",
-        "neutral": 62
+        "neutral": 115
       },
       {
         "date": "2026-12-25",
-        "mentions": 15,
-        "reach": 65771,
+        "mentions": 26,
+        "reach": 122017,
         "positive": 0,
-        "negative": 3,
+        "negative": 5,
         "shortDate": "25 dic",
-        "neutral": 12
+        "neutral": 21
       },
       {
         "date": "2026-12-26",
-        "mentions": 9,
-        "reach": 18349,
+        "mentions": 30,
+        "reach": 149624,
         "positive": 0,
-        "negative": 3,
+        "negative": 6,
         "shortDate": "26 dic",
-        "neutral": 6
+        "neutral": 24
       }
     ],
     "PRES": [
@@ -3808,12 +3808,12 @@
       },
       {
         "date": "2026-12-26",
-        "mentions": 28,
-        "reach": 625485,
-        "positive": 0,
-        "negative": 5,
+        "mentions": 75,
+        "reach": 1418789,
+        "positive": 1,
+        "negative": 15,
         "shortDate": "26 dic",
-        "neutral": 23
+        "neutral": 59
       }
     ],
     "CIUD": [
@@ -4071,21 +4071,21 @@
       },
       {
         "date": "2026-12-25",
-        "mentions": 47,
-        "reach": 138976,
+        "mentions": 48,
+        "reach": 141527,
         "positive": 0,
         "negative": 13,
         "shortDate": "25 dic",
-        "neutral": 34
+        "neutral": 35
       },
       {
         "date": "2026-12-26",
-        "mentions": 33,
-        "reach": 708946,
-        "positive": 1,
-        "negative": 5,
+        "mentions": 88,
+        "reach": 1773343,
+        "positive": 2,
+        "negative": 17,
         "shortDate": "26 dic",
-        "neutral": 27
+        "neutral": 69
       }
     ]
   },
@@ -4093,90 +4093,90 @@
     {
       "platform": "Noticias",
       "key": "Noticias",
-      "mentions": 256,
-      "sharePct": 28.3,
-      "reach": 1729873,
+      "mentions": 265,
+      "sharePct": 27.3,
+      "reach": 1752026,
       "positive": 2,
-      "negative": 11,
-      "neutral": 243,
+      "negative": 14,
+      "neutral": 249,
       "posRate": 0.8,
-      "negRate": 4.3,
-      "role": "Agenda informativa nacional e internacional; cobertura 94,9% neutra."
-    },
-    {
-      "platform": "Instagram",
-      "key": "Instagram",
-      "mentions": 153,
-      "sharePct": 16.9,
-      "reach": 205765,
-      "positive": 4,
-      "negative": 13,
-      "neutral": 136,
-      "posRate": 2.6,
-      "negRate": 8.5,
-      "role": "Segunda fuente por volumen; fuerte despliegue visual de medios, descargos y debate electoral 2027."
+      "negRate": 5.3,
+      "role": "Agenda informativa nacional e internacional; cobertura 94,0% neutra."
     },
     {
       "platform": "Facebook",
       "key": "Facebook",
-      "mentions": 147,
-      "sharePct": 16.3,
-      "reach": 3659255,
-      "positive": 2,
+      "mentions": 164,
+      "sharePct": 16.9,
+      "reach": 4098401,
+      "positive": 3,
+      "negative": 14,
+      "neutral": 147,
+      "posRate": 1.8,
+      "negRate": 8.5,
+      "role": "Líder absoluto en alcance (4,10 M · 41,7% del total); epicentro de medios masivos guatemaltecos y reacciones políticas."
+    },
+    {
+      "platform": "Instagram",
+      "key": "Instagram",
+      "mentions": 162,
+      "sharePct": 16.7,
+      "reach": 507525,
+      "positive": 4,
       "negative": 13,
-      "neutral": 132,
-      "posRate": 1.4,
-      "negRate": 8.8,
-      "role": "Líder absoluto en alcance (3,66 M · 41,9% del total); epicentro de medios masivos guatemaltecos y reacciones políticas."
+      "neutral": 145,
+      "posRate": 2.5,
+      "negRate": 8,
+      "role": "Tercera fuente por volumen (162 menc.); despliegue visual de medios, descargos y debate electoral 2027."
     },
     {
       "platform": "X (Twitter)",
       "key": "X (Twitter)",
-      "mentions": 122,
-      "sharePct": 13.5,
-      "reach": 1345715,
+      "mentions": 137,
+      "sharePct": 14.1,
+      "reach": 1518886,
       "positive": 1,
-      "negative": 32,
-      "neutral": 89,
-      "posRate": 0.8,
-      "negRate": 26.2,
-      "role": "Red de mayor dureza crítica (26,2% negativo); periodistas, juristas y presión directa al TSE."
+      "negative": 40,
+      "neutral": 96,
+      "posRate": 0.7,
+      "negRate": 29.2,
+      "role": "Red de mayor dureza crítica (29,2% negativo); periodistas, juristas y presión directa al TSE."
     },
     {
       "platform": "TikTok",
       "key": "TikTok",
-      "mentions": 110,
-      "sharePct": 12.2,
-      "reach": 1481186,
+      "mentions": 123,
+      "sharePct": 12.7,
+      "reach": 1634017,
       "positive": 5,
-      "negative": 8,
-      "neutral": 97,
-      "posRate": 4.5,
-      "negRate": 7.3,
-      "role": "Viralidad orgánica y sátira navideña (1,48 M de alcance); mayor tasa de tono positivo/celebratorio."
+      "negative": 11,
+      "neutral": 107,
+      "posRate": 4.1,
+      "negRate": 8.9,
+      "role": "Viralidad orgánica y sátira navideña (1,63 M de alcance); mayor tasa de tono positivo/celebratorio."
     },
     {
       "platform": "YouTube/Videos",
       "key": "YouTube/Videos",
-      "mentions": 63,
-      "sharePct": 7,
-      "reach": 199548,
+      "mentions": 65,
+      "sharePct": 6.7,
+      "reach": 199588,
       "positive": 0,
       "negative": 2,
-      "neutral": 61,
+      "neutral": 63,
       "posRate": 0,
-      "negRate": 3.2,
+      "negRate": 3.1,
       "role": "Noticieros, cápsulas de análisis electoral y declaraciones completas de los señalados."
     },
     {
       "platform": "Blogs/Web",
       "key": "Blogs/Web",
-      "mentions": 38,
-      "sharePct": 4.2,
-      "reach": 59746,
+      "mentions": 39,
+      "sharePct": 4,
+      "reach": 64746,
       "positive": 0,
       "negative": 0,
-      "neutral": 38,
+      "neutral": 39,
       "posRate": 0,
       "negRate": 0,
       "role": "Portales independientes, columnas de opinión y agregadores de noticias regionales."
@@ -4185,7 +4185,7 @@
       "platform": "Otras redes",
       "key": "Otras redes",
       "mentions": 17,
-      "sharePct": 1.9,
+      "sharePct": 1.7,
       "reach": 46552,
       "positive": 0,
       "negative": 1,
@@ -4199,53 +4199,53 @@
     {
       "scope": "Sin geolocalización confirmada (incluye gran parte de FB, IG y TikTok GT)",
       "short": "Sin geoloc.",
-      "mentions": 397,
-      "sharePct": 44,
-      "reach": 4110760,
-      "positive": 5,
-      "negative": 38,
+      "mentions": 433,
+      "sharePct": 44.5,
+      "reach": 4853512,
+      "positive": 6,
+      "negative": 47,
       "color": "#94A3B8"
     },
     {
       "scope": "Guatemala (medios y cuentas geolocalizadas GT)",
       "short": "Guatemala",
-      "mentions": 310,
-      "sharePct": 34.3,
-      "reach": 3224156,
+      "mentions": 328,
+      "sharePct": 33.7,
+      "reach": 3551587,
       "positive": 6,
-      "negative": 36,
+      "negative": 40,
       "color": "#662B81"
     },
     {
       "scope": "Otros países internacionales (MX, ES, CL, CO, SV, etc.)",
       "short": "LatAm / Global",
-      "mentions": 123,
-      "sharePct": 13.6,
-      "reach": 905541,
+      "mentions": 128,
+      "sharePct": 13.2,
+      "reach": 905712,
       "positive": 0,
-      "negative": 5,
+      "negative": 3,
       "color": "#0092A4"
     },
     {
       "scope": "Estados Unidos (US)",
       "short": "Estados Unidos",
-      "mentions": 73,
-      "sharePct": 8.1,
-      "reach": 487013,
+      "mentions": 83,
+      "sharePct": 8.5,
+      "reach": 510930,
       "positive": 3,
-      "negative": 3,
+      "negative": 5,
       "color": "#F2BB39"
     }
   ],
   "narratives": [
     {
       "id": "elecciones2027",
-      "mentions": 519,
-      "sharePct": 57.5,
-      "reach": 4620311,
-      "positive": 8,
-      "negative": 39,
-      "neutral": 472,
+      "mentions": 628,
+      "sharePct": 64.6,
+      "reach": 6604381,
+      "positive": 10,
+      "negative": 53,
+      "neutral": 565,
       "lenses": [
         "ALL",
         "PRES",
@@ -4259,12 +4259,12 @@
     },
     {
       "id": "narcopolitica",
-      "mentions": 481,
-      "sharePct": 53.3,
-      "reach": 5635570,
+      "mentions": 507,
+      "sharePct": 52.2,
+      "reach": 5850916,
       "positive": 5,
-      "negative": 50,
-      "neutral": 426,
+      "negative": 55,
+      "neutral": 447,
       "lenses": [
         "ALL",
         "NARCO",
@@ -4278,12 +4278,12 @@
     },
     {
       "id": "financiamiento",
-      "mentions": 259,
-      "sharePct": 28.7,
-      "reach": 2809309,
+      "mentions": 281,
+      "sharePct": 28.9,
+      "reach": 2930409,
       "positive": 3,
-      "negative": 25,
-      "neutral": 231,
+      "negative": 28,
+      "neutral": 250,
       "lenses": [
         "ALL",
         "NARCO",
@@ -4296,12 +4296,12 @@
     },
     {
       "id": "anticorrupcion",
-      "mentions": 159,
-      "sharePct": 17.6,
-      "reach": 1919077,
-      "positive": 2,
-      "negative": 19,
-      "neutral": 138,
+      "mentions": 234,
+      "sharePct": 24.1,
+      "reach": 2865247,
+      "positive": 5,
+      "negative": 34,
+      "neutral": 195,
       "lenses": [
         "ALL",
         "EEUU",
@@ -4314,12 +4314,12 @@
     },
     {
       "id": "injerencia",
-      "mentions": 124,
-      "sharePct": 13.7,
-      "reach": 892597,
+      "mentions": 111,
+      "sharePct": 11.4,
+      "reach": 865054,
       "positive": 0,
-      "negative": 8,
-      "neutral": 116,
+      "negative": 9,
+      "neutral": 102,
       "lenses": [
         "ALL",
         "EEUU",
@@ -4332,12 +4332,12 @@
     },
     {
       "id": "pruebas",
-      "mentions": 91,
-      "sharePct": 10.1,
-      "reach": 781373,
+      "mentions": 89,
+      "sharePct": 9.2,
+      "reach": 613551,
       "positive": 0,
-      "negative": 5,
-      "neutral": 86,
+      "negative": 6,
+      "neutral": 83,
       "lenses": [
         "ALL",
         "PRES",
@@ -4351,67 +4351,81 @@
   ],
   "actorStats": {
     "sandra-torres": {
-      "mentions": 446,
-      "reach": 5381562,
-      "positive": 2,
-      "negative": 36,
-      "neutral": 408
+      "mentions": 477,
+      "reach": 5684892,
+      "positive": 3,
+      "negative": 43,
+      "neutral": 431
     },
     "carlos-pineda": {
-      "mentions": 420,
-      "reach": 5464206,
+      "mentions": 433,
+      "reach": 5981381,
       "positive": 2,
-      "negative": 39,
-      "neutral": 379
+      "negative": 41,
+      "neutral": 390
     },
     "nery-ramos": {
-      "mentions": 409,
-      "reach": 5083054,
-      "positive": 1,
-      "negative": 32,
-      "neutral": 376
+      "mentions": 416,
+      "reach": 5087803,
+      "positive": 2,
+      "negative": 33,
+      "neutral": 381
     },
     "roberto-arzu": {
-      "mentions": 354,
-      "reach": 4601094,
+      "mentions": 357,
+      "reach": 4601394,
       "positive": 1,
       "negative": 25,
-      "neutral": 328
+      "neutral": 331
     },
     "luis-fernando-aguirre": {
-      "mentions": 187,
-      "reach": 2298355,
+      "mentions": 188,
+      "reach": 2298568,
       "positive": 1,
       "negative": 13,
-      "neutral": 173
+      "neutral": 174
     },
     "esduin-javier": {
-      "mentions": 179,
-      "reach": 2613538,
+      "mentions": 180,
+      "reach": 2614450,
       "positive": 1,
       "negative": 11,
-      "neutral": 167
+      "neutral": 168
     },
     "jose-ines-castillo": {
-      "mentions": 154,
-      "reach": 1773890,
+      "mentions": 170,
+      "reach": 1869459,
       "positive": 1,
-      "negative": 12,
-      "neutral": 141
+      "negative": 14,
+      "neutral": 155
+    },
+    "juan-jose-paredes": {
+      "mentions": 129,
+      "reach": 1678785,
+      "positive": 1,
+      "negative": 10,
+      "neutral": 118
     },
     "edilma-navarijo": {
-      "mentions": 6,
-      "reach": 28670,
-      "positive": 0,
-      "negative": 1,
-      "neutral": 5
+      "mentions": 129,
+      "reach": 1489271,
+      "positive": 1,
+      "negative": 11,
+      "neutral": 117
+    },
+    "sofia-hernandez": {
+      "mentions": 120,
+      "reach": 1565056,
+      "positive": 3,
+      "negative": 10,
+      "neutral": 107
     },
     "karen-ovalle": {
-      "mentions": 3,
-      "reach": 15373,
-      "positive": 0,
-      "negative": 0,
-      "neutral": 3
+      "mentions": 120,
+      "reach": 1470688,
+      "positive": 1,
+      "negative": 9,
+      "neutral": 110
     },
     "carolina-orellana": {
       "mentions": 117,
@@ -4421,32 +4435,39 @@
       "neutral": 107
     },
     "roderico-ramos": {
-      "mentions": 4,
-      "reach": 21266,
-      "positive": 0,
-      "negative": 0,
-      "neutral": 4
-    },
-    "juan-jose-paredes": {
-      "mentions": 127,
-      "reach": 1662248,
+      "mentions": 114,
+      "reach": 1398471,
       "positive": 1,
       "negative": 9,
-      "neutral": 117
+      "neutral": 104
+    },
+    "sergio-arana": {
+      "mentions": 109,
+      "reach": 1374178,
+      "positive": 1,
+      "negative": 9,
+      "neutral": 99
     },
     "rudy-pereira": {
-      "mentions": 115,
-      "reach": 1408280,
+      "mentions": 108,
+      "reach": 1387367,
       "positive": 1,
       "negative": 9,
-      "neutral": 105
+      "neutral": 98
+    },
+    "carlos-marroquin": {
+      "mentions": 107,
+      "reach": 1377558,
+      "positive": 1,
+      "negative": 9,
+      "neutral": 97
     },
     "leopoldo-salazar": {
-      "mentions": 104,
-      "reach": 1327112,
+      "mentions": 105,
+      "reach": 1329726,
       "positive": 1,
       "negative": 9,
-      "neutral": 94
+      "neutral": 95
     },
     "filomeno-hernandez": {
       "mentions": 105,
@@ -4456,39 +4477,18 @@
       "neutral": 95
     },
     "isel-suniga": {
-      "mentions": 5,
-      "reach": 31314,
-      "positive": 0,
-      "negative": 0,
-      "neutral": 5
-    },
-    "sergio-arana": {
-      "mentions": 5,
-      "reach": 49237,
-      "positive": 0,
-      "negative": 0,
-      "neutral": 5
-    },
-    "carlos-marroquin": {
-      "mentions": 2,
-      "reach": 1540,
-      "positive": 0,
-      "negative": 0,
-      "neutral": 2
+      "mentions": 103,
+      "reach": 1380962,
+      "positive": 1,
+      "negative": 9,
+      "neutral": 93
     },
     "miguel-jordan": {
-      "mentions": 4,
-      "reach": 21128,
-      "positive": 0,
-      "negative": 0,
-      "neutral": 4
-    },
-    "sofia-hernandez": {
-      "mentions": 18,
-      "reach": 233414,
+      "mentions": 102,
+      "reach": 1303766,
       "positive": 1,
-      "negative": 1,
-      "neutral": 16
+      "negative": 9,
+      "neutral": 92
     }
   },
   "mediaEcosystem": {
@@ -4647,6 +4647,45 @@
         "profileUrl": "https://www.facebook.com/238268799547266"
       },
       {
+        "name": "Noticiero Hoy Mismo",
+        "platform": "Facebook",
+        "role": "Noticiero regional (Honduras)",
+        "origin": "Internacional",
+        "followers": 2579714,
+        "reach": 2579714,
+        "influenceScore": 5,
+        "sentiment": "neutral",
+        "date": "2026-12-24",
+        "url": "https://www.facebook.com/482474363924981/posts/1715739970598408",
+        "profileUrl": "https://www.facebook.com/164695520210021"
+      },
+      {
+        "name": "EFEnoticias",
+        "platform": "X (Twitter)",
+        "role": "Agencia internacional",
+        "origin": "Internacional",
+        "followers": 2231047,
+        "reach": 2231047,
+        "influenceScore": 5,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "https://x.com/EFEnoticias/status/2135852267723014514",
+        "profileUrl": "https://twitter.com/EFEnoticias"
+      },
+      {
+        "name": "elsalvador.com",
+        "platform": "Facebook",
+        "role": "Medio regional (El Salvador)",
+        "origin": "Internacional",
+        "followers": 1673890,
+        "reach": 1673890,
+        "influenceScore": 1,
+        "sentiment": "neutral",
+        "date": "2026-12-24",
+        "url": "https://www.facebook.com/619427646896346/posts/1704799608359139",
+        "profileUrl": "https://www.facebook.com/138327596203822"
+      },
+      {
         "name": "tvaztecaguateoficial",
         "platform": "TikTok",
         "role": "Medio de comunicación",
@@ -4660,6 +4699,32 @@
         "profileUrl": "https://www.tiktok.com/@tvaztecaguateoficial"
       },
       {
+        "name": "EmisorasUnidas",
+        "platform": "X (Twitter)",
+        "role": "Radio y medio nacional",
+        "origin": "Guatemala",
+        "followers": 1510089,
+        "reach": 1510089,
+        "influenceScore": 1,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "https://x.com/EmisorasUnidas/status/2135904533234782363",
+        "profileUrl": "https://twitter.com/EmisorasUnidas"
+      },
+      {
+        "name": "Nuestro Diario",
+        "platform": "Facebook",
+        "role": "Prensa popular nacional",
+        "origin": "Guatemala",
+        "followers": 1509227,
+        "reach": 1509227,
+        "influenceScore": 1,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "https://www.facebook.com/597744855720145/posts/1637427281751892",
+        "profileUrl": "https://www.facebook.com/767248353433047"
+      },
+      {
         "name": "UHN_Plus",
         "platform": "X (Twitter)",
         "role": "Medio digital internacional",
@@ -4670,13 +4735,13 @@
         "sentiment": "negative",
         "date": "2026-12-23",
         "url": "https://x.com/UHN_Plus/status/2135928460396687644",
-        "profileUrl": "https://x.com/UHN_Plus"
+        "profileUrl": "https://twitter.com/UHN_Plus"
       },
       {
         "name": "Radio Punto",
         "platform": "Facebook",
         "role": "Radio informativa",
-        "origin": "Guatemala",
+        "origin": "Internacional",
         "followers": 1080920,
         "reach": 1080920,
         "influenceScore": 1,
@@ -4684,6 +4749,19 @@
         "date": "2026-12-23",
         "url": "https://www.facebook.com/559117309583660/posts/1610431844452196",
         "profileUrl": "https://www.facebook.com/368473271762"
+      },
+      {
+        "name": "NuestroDiario",
+        "platform": "X (Twitter)",
+        "role": "Prensa popular nacional",
+        "origin": "Guatemala",
+        "followers": 910505,
+        "reach": 910505,
+        "influenceScore": 10,
+        "sentiment": "neutral",
+        "date": "2026-12-23",
+        "url": "https://x.com/NuestroDiario/status/2135907059229184174",
+        "profileUrl": "https://twitter.com/NuestroDiario"
       },
       {
         "name": "elpais_america",
@@ -4696,7 +4774,33 @@
         "sentiment": "neutral",
         "date": "2026-12-23",
         "url": "https://x.com/elpais_america/status/2135899316413923400",
-        "profileUrl": "https://x.com/elpais_america"
+        "profileUrl": "https://twitter.com/elpais_america"
+      },
+      {
+        "name": "Periodista Juan Víctor Castillo",
+        "platform": "Facebook",
+        "role": "Periodista nacional",
+        "origin": "Guatemala",
+        "followers": 597945,
+        "reach": 597945,
+        "influenceScore": 10,
+        "sentiment": "positive",
+        "date": "2026-12-23",
+        "url": "https://www.facebook.com/reel/1113275898416052",
+        "profileUrl": "https://www.facebook.com/191382190715167"
+      },
+      {
+        "name": "AztecaNoticiaGT",
+        "platform": "X (Twitter)",
+        "role": "Televisión nacional",
+        "origin": "Guatemala",
+        "followers": 540115,
+        "reach": 540115,
+        "influenceScore": 10,
+        "sentiment": "neutral",
+        "date": "2026-12-26",
+        "url": "https://x.com/AztecaNoticiaGT/status/2136921901398471051",
+        "profileUrl": "https://twitter.com/AztecaNoticiaGT"
       },
       {
         "name": "Frecuencia502",
@@ -4712,7 +4816,7 @@
         "profileUrl": "https://www.facebook.com/100435163082849"
       },
       {
-        "name": "Rudyvision Noticias Quiché",
+        "name": "Rudyvision Noticias Quiche",
         "platform": "Facebook",
         "role": "Medio departamental",
         "origin": "Guatemala",
@@ -4738,82 +4842,30 @@
         "profileUrl": "https://www.instagram.com/emisorasunidas"
       },
       {
-        "name": "República",
+        "name": "Xela News",
         "platform": "Facebook",
-        "role": "Medio nacional (primicia UNE)",
+        "role": "Medio departamental (Quetzaltenango)",
         "origin": "Guatemala",
-        "followers": 296836,
-        "reach": 296836,
-        "influenceScore": 6,
-        "sentiment": "neutral",
-        "date": "2026-12-26",
-        "url": "https://www.facebook.com/645773310924911/posts/1669639865204912",
-        "profileUrl": "https://www.facebook.com/281554395331686"
-      },
-      {
-        "name": "Noti Imperial",
-        "platform": "Facebook",
-        "role": "Medio digital",
-        "origin": "Guatemala",
-        "followers": 289835,
-        "reach": 289835,
-        "influenceScore": 6,
-        "sentiment": "neutral",
-        "date": "2026-12-24",
-        "url": "https://www.facebook.com/1105834691103850/posts/1802529071434405",
-        "profileUrl": "https://www.facebook.com/521055614955679"
-      },
-      {
-        "name": "Edmond Mulet",
-        "platform": "Facebook",
-        "role": "Líder político / Expresidenciable",
-        "origin": "Guatemala",
-        "followers": 164831,
-        "reach": 164831,
-        "influenceScore": 5,
-        "sentiment": "neutral",
-        "date": "2026-12-23",
-        "url": "https://www.facebook.com/reel/2104014670252290",
-        "profileUrl": "https://www.facebook.com/274120089379114"
-      },
-      {
-        "name": "Merary Soriano GT",
-        "platform": "Facebook",
-        "role": "Creadora / Comentario político",
-        "origin": "Guatemala",
-        "followers": 95867,
-        "reach": 95867,
-        "influenceScore": 10,
-        "sentiment": "neutral",
-        "date": "2026-12-23",
-        "url": "https://www.facebook.com/1025739745585291/posts/1703359834489942",
-        "profileUrl": "https://www.facebook.com/291238051689645"
-      },
-      {
-        "name": "republicaguate",
-        "platform": "Instagram",
-        "role": "Medio nacional",
-        "origin": "Guatemala",
-        "followers": 58414,
-        "reach": 58414,
-        "influenceScore": 10,
-        "sentiment": "neutral",
-        "date": "2026-12-23",
-        "url": "https://www.instagram.com/p/DhTtjctIOSX",
-        "profileUrl": "https://www.instagram.com/republicaguate"
-      },
-      {
-        "name": "ManfredoGuate",
-        "platform": "X (Twitter)",
-        "role": "Analista / Opinión pública",
-        "origin": "Guatemala",
-        "followers": 45059,
-        "reach": 45059,
+        "followers": 435727,
+        "reach": 435727,
         "influenceScore": 7,
         "sentiment": "neutral",
-        "date": "2026-12-23",
-        "url": "https://x.com/ManfredoGuate/status/2135801970665427320",
-        "profileUrl": "https://x.com/ManfredoGuate"
+        "date": "2026-12-24",
+        "url": "https://www.facebook.com/799247092207993/posts/1813659827433376",
+        "profileUrl": "https://www.facebook.com/624451837737515"
+      },
+      {
+        "name": "impacto24_7",
+        "platform": "Instagram",
+        "role": "Medio informativo regional",
+        "origin": "Internacional",
+        "followers": 422729,
+        "reach": 422729,
+        "influenceScore": 7,
+        "sentiment": "neutral",
+        "date": "2026-12-26",
+        "url": "https://www.instagram.com/reel/DhbLJhOhu6R",
+        "profileUrl": "https://www.instagram.com/impacto24_7"
       }
     ]
   },
@@ -4980,9 +5032,9 @@
   },
   "insights": {
     "concerns": [
-      "Efecto dominó en alianzas 2027: el 26 dic se confirmó la primera fractura visible con el retiro de Mario Méndez de la fórmula presidencial de la UNE tras la restricción a Sandra Torres.",
-      "Masificación territorial vía Facebook (3,66 M alc.) e Instagram (153 menc.): el caso ya salió del nicho de X y alcanzó a las audiencias masivas departamentales (incluyendo Quiché y Petén).",
-      "Desgaste acelerado de los descargos políticos: tanto la frase de Carlos Pineda (\"12 años sin visa\") como la solicitud de pruebas de Luis Aguirre recibieron críticas abiertas en redes."
+      "Efecto dominó en alianzas 2027: el 26 dic cerró con 1,81 M de alcance y la primera fractura visible tras el retiro de Mario Méndez de la fórmula presidencial de la UNE (luego matizado por el partido) debido a la restricción a Sandra Torres.",
+      "Masificación territorial vía Facebook (4,10 M alc. · 164 menc.) e Instagram (508k alc. · 162 menc.): el caso ya salió del nicho de X y alcanzó a audiencias masivas departamentales (incluyendo Quiché, Quetzaltenango y Petén).",
+      "Desgaste acelerado de los descargos políticos: tanto la frase de Carlos Pineda (\"12 años sin visa\" y que no apelará) como la solicitud de pruebas de Luis Aguirre y el debate por el respaldo de Todd Robinson a Nery Ramos polarizan redes."
     ],
     "openQuestions": [
       "¿Quién reemplazará a Mario Méndez en la fórmula de la UNE y habrá nuevas renuncias en los partidos con diputados y alcaldes señalados?",
@@ -4990,14 +5042,293 @@
       "¿Cuándo anunciará Washington la segunda ronda de restricciones y qué nuevos perfiles o financistas incluiría?"
     ],
     "monitoringPriorities": [
-      "Seguir la evolución diaria en Facebook e Instagram entre el 28 y 31 de diciembre cuando reactiven programas de análisis, columnistas y bancadas tras Navidad.",
-      "Medir el costo reputacional en los 4 presidenciables (Carlos Pineda lidera alcance con 5,46 M, Sandra Torres lidera menciones con 446, Nery Ramos 409 y Roberto Arzú 354).",
+      "Seguir la evolución diaria en Facebook e Instagram entre el 28 y 31 de diciembre cuando reactiven programas de análisis, columnistas y bancadas tras Navidad (asamblea UNE prevista para el 3 de enero).",
+      "Medir el costo reputacional en los 4 presidenciables: Carlos Pineda lidera alcance (5,98 M · 433 menc.), Sandra Torres lidera volumen (477 menc. · 5,68 M alc.), Nery Ramos (416 menc. · 5,09 M alc.) y Roberto Arzú (357 menc. · 4,60 M alc.).",
       "Vigilar reacciones departamentales de los 8 alcaldes señalados y posibles pronunciamientos de fiscales, TSE y Departamento de Estado."
     ]
   },
   "mentionsSample": [
     {
       "id": "voice-1",
+      "date": "2026-12-26",
+      "platform": "Facebook",
+      "role": "Medio nacional líder",
+      "source": "Prensa Libre",
+      "author": "@Prensa Libre",
+      "text": "Análisis bilateral en Facebook (3,88M seg.) vinculando las restricciones de visas con prioridades de seguridad, lucha antinarcóticos y cooperación institucional rumbo a 2027.",
+      "sentiment": "neutral",
+      "reach": 3883810,
+      "url": "https://www.facebook.com/636076411881600/posts/1626852096137355",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "PRES",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-2",
+      "date": "2026-12-23",
+      "platform": "Facebook",
+      "role": "Noticiero televisivo",
+      "source": "Telediario",
+      "author": "@Telediario",
+      "text": "Cobertura masiva en Facebook (3,60M seg.) informando la revocación y denegación de visas a 20 actores políticos guatemaltecos.",
+      "sentiment": "neutral",
+      "reach": 3603741,
+      "url": "https://www.facebook.com/631816295642069/posts/1632815422208813",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-3",
+      "date": "2026-12-26",
+      "platform": "Facebook",
+      "role": "Televisión nacional",
+      "source": "TV Azteca Guatemala",
+      "author": "@TV Azteca Guatemala",
+      "text": "Reel viral del 26 dic en Facebook (2,64M seg.) con declaraciones de Carlos Pineda afirmando llevar \"12 años sin visa\" y desestimando la polémica.",
+      "sentiment": "neutral",
+      "reach": 2636040,
+      "url": "https://www.facebook.com/reel/1703200721254855",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "pruebas"
+      ],
+      "lenses": [
+        "ALL",
+        "PRES",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-4",
+      "date": "2026-12-23",
+      "platform": "Facebook",
+      "role": "Radio y medio nacional",
+      "source": "Emisoras Unidas",
+      "author": "@Emisoras Unidas",
+      "text": "Seguimiento en Facebook (2,75M seg.) a los señalamientos del Departamento de Estado y reacciones partidarias en Guatemala.",
+      "sentiment": "neutral",
+      "reach": 2752377,
+      "url": "https://www.facebook.com/762984488519913/posts/1766757734809245",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-5",
+      "date": "2026-12-26",
+      "platform": "Facebook",
+      "role": "Medio nacional (primicia UNE)",
+      "source": "República",
+      "author": "@República",
+      "text": "Primicia del 26 dic en Facebook y X sobre el retiro de Mario Méndez de la fórmula presidencial de la UNE tras la restricción de visa a Sandra Torres.",
+      "sentiment": "neutral",
+      "reach": 296836,
+      "url": "https://www.facebook.com/645773310924911/posts/1669639865204912",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027"
+      ],
+      "lenses": [
+        "ALL",
+        "PRES",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-6",
+      "date": "2026-12-23",
+      "platform": "Instagram",
+      "role": "Medio nacional",
+      "source": "emisorasunidas",
+      "author": "@emisorasunidas",
+      "text": "Cobertura gráfica en Instagram (498k seg.) detallando el comunicado estadounidense y el listado de presidenciables y congresistas.",
+      "sentiment": "positive",
+      "reach": 497914,
+      "url": "https://www.instagram.com/p/DhTTAH-CQKK",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "anticorrupcion"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-7",
+      "date": "2026-12-26",
+      "platform": "Instagram",
+      "role": "Medio informativo regional",
+      "source": "impacto24_7",
+      "author": "@impacto24_7",
+      "text": "Reel del 26 dic en Instagram (423k seg.) vinculando las restricciones regionales de visas con alertas sobre financiamiento ilícito y geopolítica.",
+      "sentiment": "neutral",
+      "reach": 422729,
+      "url": "https://www.instagram.com/reel/DhbLJhOhu6R",
+      "origin": "Internacional / Regional",
+      "narratives": [
+        "financiamiento",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "NARCO",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-8",
+      "date": "2026-12-26",
+      "platform": "X (Twitter)",
+      "role": "Televisión nacional",
+      "source": "AztecaNoticiaGT",
+      "author": "@AztecaNoticiaGT",
+      "text": "Cobertura en X (540k seg.) el 26 dic difundiendo la postura de Carlos Pineda tras la inclusión de su nombre en las restricciones.",
+      "sentiment": "neutral",
+      "reach": 540115,
+      "url": "https://x.com/AztecaNoticiaGT/status/2136921901398471051",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "pruebas"
+      ],
+      "lenses": [
+        "ALL",
+        "PRES",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-9",
+      "date": "2026-12-23",
+      "platform": "Facebook",
+      "role": "Líder político / Expresidenciable",
+      "source": "Edmond Mulet",
+      "author": "@Edmond Mulet",
+      "text": "Video en Facebook (165k seg.) señalando que las restricciones estadounidenses exponen el peso de la narcopolítica en la contienda guatemalteca.",
+      "sentiment": "neutral",
+      "reach": 164831,
+      "url": "https://www.facebook.com/reel/2104014670252290",
+      "origin": "Guatemala",
+      "narratives": [
+        "narcopolitica",
+        "elecciones2027"
+      ],
+      "lenses": [
+        "ALL",
+        "NARCO",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-10",
+      "date": "2026-12-23",
+      "platform": "Facebook",
+      "role": "Radio informativa",
+      "source": "Radio Punto",
+      "author": "@Radio Punto",
+      "text": "Publicación crítica en Facebook (1,08M seg.) amplificando el impacto de las restricciones por narcoterrorismo y corrupción política.",
+      "sentiment": "negative",
+      "reach": 1080920,
+      "url": "https://www.facebook.com/559117309583660/posts/1610431844452196",
+      "origin": "Guatemala",
+      "narratives": [
+        "narcopolitica",
+        "elecciones2027"
+      ],
+      "lenses": [
+        "ALL",
+        "EEUU",
+        "NARCO",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-11",
+      "date": "2026-12-23",
+      "platform": "Facebook",
+      "role": "Periodista de investigación",
+      "source": "Sonny Figueroa",
+      "author": "@Sonny Figueroa",
+      "text": "Análisis investigativo en Facebook (151k seg.) exponiendo los perfiles de diputados y presidenciables incluidos en el anuncio de Washington.",
+      "sentiment": "negative",
+      "reach": 151149,
+      "url": "https://www.facebook.com/120806606717536/posts/1896587839139395",
+      "origin": "Guatemala",
+      "narratives": [
+        "narcopolitica",
+        "elecciones2027"
+      ],
+      "lenses": [
+        "ALL",
+        "NARCO",
+        "PRES",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-12",
+      "date": "2026-12-23",
+      "platform": "Instagram",
+      "role": "Medio nacional",
+      "source": "republicaguate",
+      "author": "@republicaguate",
+      "text": "Desglose visual en Instagram (58k seg.) resumiendo los cuatro presidenciables y dieciséis actores legislativos y locales señalados.",
+      "sentiment": "neutral",
+      "reach": 58414,
+      "url": "https://www.instagram.com/p/DhTtjctIOSX",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "PRES",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-13",
       "date": "2026-12-23",
       "platform": "TikTok",
       "role": "Medio de comunicación",
@@ -5020,7 +5351,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-2",
+      "id": "voice-14",
       "date": "2026-12-23",
       "platform": "X (Twitter)",
       "role": "Medio de comunicación",
@@ -5043,7 +5374,7 @@
       "ironyFlag": true
     },
     {
-      "id": "voice-3",
+      "id": "voice-15",
       "date": "2026-12-23",
       "platform": "X (Twitter)",
       "role": "Periodista / Analista",
@@ -5066,7 +5397,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-4",
+      "id": "voice-16",
       "date": "2026-12-23",
       "platform": "TikTok",
       "role": "Actor político",
@@ -5089,7 +5420,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-5",
+      "id": "voice-17",
       "date": "2026-12-23",
       "platform": "TikTok",
       "role": "Medio de comunicación",
@@ -5112,7 +5443,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-6",
+      "id": "voice-18",
       "date": "2026-12-23",
       "platform": "TikTok",
       "role": "Medio de comunicación",
@@ -5136,7 +5467,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-7",
+      "id": "voice-19",
       "date": "2026-12-23",
       "platform": "TikTok",
       "role": "Creador digital / Ciudadanía",
@@ -5159,7 +5490,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-8",
+      "id": "voice-20",
       "date": "2026-12-23",
       "platform": "X (Twitter)",
       "role": "Medio de comunicación",
@@ -5182,7 +5513,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-9",
+      "id": "voice-21",
       "date": "2026-12-23",
       "platform": "X (Twitter)",
       "role": "Cuenta de opinión",
@@ -5205,7 +5536,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-10",
+      "id": "voice-22",
       "date": "2026-12-24",
       "platform": "X (Twitter)",
       "role": "Cuenta de opinión",
@@ -5228,7 +5559,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-11",
+      "id": "voice-23",
       "date": "2026-12-23",
       "platform": "TikTok",
       "role": "Medio de comunicación",
@@ -5251,7 +5582,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-12",
+      "id": "voice-24",
       "date": "2026-12-23",
       "platform": "TikTok",
       "role": "Medio de comunicación",
@@ -5274,7 +5605,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-13",
+      "id": "voice-25",
       "date": "2026-12-23",
       "platform": "X (Twitter)",
       "role": "Cuenta de opinión",
@@ -5297,7 +5628,7 @@
       "ironyFlag": true
     },
     {
-      "id": "voice-14",
+      "id": "voice-26",
       "date": "2026-12-23",
       "platform": "X (Twitter)",
       "role": "Medio de comunicación",
@@ -5320,7 +5651,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-15",
+      "id": "voice-27",
       "date": "2026-12-24",
       "platform": "TikTok",
       "role": "Creador digital / Ciudadanía",
@@ -5343,7 +5674,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-16",
+      "id": "voice-28",
       "date": "2026-12-23",
       "platform": "TikTok",
       "role": "Creador digital / Ciudadanía",
@@ -5366,7 +5697,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-17",
+      "id": "voice-29",
       "date": "2026-12-23",
       "platform": "YouTube/Videos",
       "role": "Cuenta de opinión",
@@ -5389,7 +5720,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-18",
+      "id": "voice-30",
       "date": "2026-12-23",
       "platform": "TikTok",
       "role": "Creador digital / Ciudadanía",
@@ -5412,7 +5743,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-19",
+      "id": "voice-31",
       "date": "2026-12-23",
       "platform": "X (Twitter)",
       "role": "Medio de comunicación",
@@ -5435,7 +5766,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-20",
+      "id": "voice-32",
       "date": "2026-12-24",
       "platform": "TikTok",
       "role": "Medio de comunicación",
@@ -5458,7 +5789,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-21",
+      "id": "voice-33",
       "date": "2026-12-24",
       "platform": "TikTok",
       "role": "Creador digital / Ciudadanía",
@@ -5481,7 +5812,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-22",
+      "id": "voice-34",
       "date": "2026-12-24",
       "platform": "TikTok",
       "role": "Creador digital / Ciudadanía",
@@ -5504,7 +5835,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-23",
+      "id": "voice-35",
       "date": "2026-12-23",
       "platform": "X (Twitter)",
       "role": "Medio de comunicación",
@@ -5527,7 +5858,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-24",
+      "id": "voice-36",
       "date": "2026-12-24",
       "platform": "X (Twitter)",
       "role": "Medio de comunicación",
@@ -5550,7 +5881,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-25",
+      "id": "voice-37",
       "date": "2026-12-23",
       "platform": "TikTok",
       "role": "Periodista / Analista",
@@ -5573,7 +5904,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-26",
+      "id": "voice-38",
       "date": "2026-12-23",
       "platform": "TikTok",
       "role": "Actor político",
@@ -5596,7 +5927,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-27",
+      "id": "voice-39",
       "date": "2026-12-23",
       "platform": "YouTube/Videos",
       "role": "Medio de comunicación",
@@ -5619,7 +5950,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-28",
+      "id": "voice-40",
       "date": "2026-12-23",
       "platform": "X (Twitter)",
       "role": "Medio de comunicación",
@@ -5642,7 +5973,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-29",
+      "id": "voice-41",
       "date": "2026-12-24",
       "platform": "X (Twitter)",
       "role": "Medio de comunicación",
@@ -5666,7 +5997,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-30",
+      "id": "voice-42",
       "date": "2026-12-23",
       "platform": "TikTok",
       "role": "Actor político",
@@ -5689,7 +6020,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-31",
+      "id": "voice-43",
       "date": "2026-12-23",
       "platform": "TikTok",
       "role": "Creador digital / Ciudadanía",
@@ -5712,7 +6043,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-32",
+      "id": "voice-44",
       "date": "2026-12-23",
       "platform": "TikTok",
       "role": "Creador digital / Ciudadanía",
@@ -5735,7 +6066,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-33",
+      "id": "voice-45",
       "date": "2026-12-25",
       "platform": "X (Twitter)",
       "role": "Cuenta de opinión",
@@ -5758,7 +6089,7 @@
       "ironyFlag": true
     },
     {
-      "id": "voice-34",
+      "id": "voice-46",
       "date": "2026-12-24",
       "platform": "X (Twitter)",
       "role": "Medio de comunicación",
@@ -5781,7 +6112,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-35",
+      "id": "voice-47",
       "date": "2026-12-23",
       "platform": "TikTok",
       "role": "Creador digital / Ciudadanía",
@@ -5804,7 +6135,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-36",
+      "id": "voice-48",
       "date": "2026-12-23",
       "platform": "YouTube/Videos",
       "role": "Cuenta de opinión",
@@ -5827,7 +6158,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-37",
+      "id": "voice-49",
       "date": "2026-12-23",
       "platform": "YouTube/Videos",
       "role": "Cuenta de opinión",
@@ -5850,7 +6181,7 @@
       "ironyFlag": false
     },
     {
-      "id": "voice-38",
+      "id": "voice-50",
       "date": "2026-12-23",
       "platform": "TikTok",
       "role": "Creador digital / Ciudadanía",
@@ -5860,283 +6191,6 @@
       "sentiment": "neutral",
       "reach": 2504,
       "url": "https://www.tiktok.com/@razoncautiva/video/7722580356838280469",
-      "origin": "Internacional / Regional",
-      "narratives": [
-        "elecciones2027",
-        "narcopolitica"
-      ],
-      "lenses": [
-        "ALL",
-        "EEUU",
-        "CIUD"
-      ],
-      "ironyFlag": false
-    },
-    {
-      "id": "voice-39",
-      "date": "2026-12-24",
-      "platform": "X (Twitter)",
-      "role": "Medio de comunicación",
-      "source": "RadioPuntoGT",
-      "author": "@RadioPuntoGT",
-      "text": "Radio informativa nacional en X amplificando entrevistas, reacciones partidarias y análisis de analistas locales.",
-      "sentiment": "neutral",
-      "reach": 238619,
-      "url": "http://x.com/RadioPuntoGT/status/2136112811805638809",
-      "origin": "Guatemala",
-      "narratives": [
-        "elecciones2027",
-        "narcopolitica"
-      ],
-      "lenses": [
-        "ALL",
-        "EEUU",
-        "CIUD"
-      ],
-      "ironyFlag": false
-    },
-    {
-      "id": "voice-40",
-      "date": "2026-12-24",
-      "platform": "X (Twitter)",
-      "role": "Cuenta de opinión",
-      "source": "ElNuevoPais2026",
-      "author": "@ElNuevoPais2026",
-      "text": "Cuenta de opinión comentando el impacto político y reputacional del retiro de visas en la conversación digital de Guatemala.",
-      "sentiment": "neutral",
-      "reach": 237582,
-      "url": "http://x.com/ElNuevoPais2026/status/2136092664139227384",
-      "origin": "Internacional / Regional",
-      "narratives": [
-        "elecciones2027",
-        "narcopolitica"
-      ],
-      "lenses": [
-        "ALL",
-        "EEUU",
-        "CIUD"
-      ],
-      "ironyFlag": false
-    },
-    {
-      "id": "voice-41",
-      "date": "2026-12-25",
-      "platform": "X (Twitter)",
-      "role": "Periodista / Analista",
-      "source": "RMendezRuiz",
-      "author": "@RMendezRuiz",
-      "text": "Análisis político en X (44k seg.) discutiendo escenarios legales, antejuicios y posibles consecuencias posteriores al retiro de visas.",
-      "sentiment": "neutral",
-      "reach": 44758,
-      "url": "http://x.com/RMendezRuiz/status/2136691669365932057",
-      "origin": "Guatemala",
-      "narratives": [
-        "elecciones2027",
-        "narcopolitica"
-      ],
-      "lenses": [
-        "ALL",
-        "EEUU",
-        "CIUD"
-      ],
-      "ironyFlag": false
-    },
-    {
-      "id": "voice-42",
-      "date": "2026-12-23",
-      "platform": "X (Twitter)",
-      "role": "Periodista / Analista",
-      "source": "Sonny_Figueroa",
-      "author": "@Sonny_Figueroa",
-      "text": "Periodismo de investigación en X destacando la gravedad de que cuatro presidenciables y ocho diputados enfrenten señalamientos de Washington.",
-      "sentiment": "negative",
-      "reach": 85077,
-      "url": "http://x.com/Sonny_Figueroa/status/2135863070807171508",
-      "origin": "Guatemala",
-      "narratives": [
-        "elecciones2027",
-        "narcopolitica"
-      ],
-      "lenses": [
-        "ALL",
-        "EEUU",
-        "CIUD"
-      ],
-      "ironyFlag": true
-    },
-    {
-      "id": "voice-43",
-      "date": "2026-12-23",
-      "platform": "YouTube/Videos",
-      "role": "Medio de comunicación",
-      "source": "PrensaLibreOficial",
-      "author": "@PrensaLibreOficial",
-      "text": "Cobertura en YouTube (699k seg.) y web sobre consecuencias electorales para 2027 y advertencia de Washington de que la lista puede crecer.",
-      "sentiment": "neutral",
-      "reach": 699000,
-      "url": "http://www.youtube.com/watch?v=DmWgvTjG3Yw",
-      "origin": "Guatemala",
-      "narratives": [
-        "elecciones2027",
-        "narcopolitica"
-      ],
-      "lenses": [
-        "ALL",
-        "EEUU",
-        "CIUD",
-        "PRES"
-      ],
-      "ironyFlag": false
-    },
-    {
-      "id": "voice-44",
-      "date": "2026-12-23",
-      "platform": "X (Twitter)",
-      "role": "Periodista / Analista",
-      "source": "hshetemul",
-      "author": "@hshetemul",
-      "text": "Periodista / Analista comentando el impacto político y reputacional del retiro de visas en la conversación digital de Guatemala.",
-      "sentiment": "neutral",
-      "reach": 21499,
-      "url": "http://x.com/hshetemul/status/2135812356605161966",
-      "origin": "Guatemala",
-      "narratives": [
-        "elecciones2027",
-        "narcopolitica"
-      ],
-      "lenses": [
-        "ALL",
-        "EEUU",
-        "CIUD"
-      ],
-      "ironyFlag": false
-    },
-    {
-      "id": "voice-45",
-      "date": "2026-12-23",
-      "platform": "X (Twitter)",
-      "role": "Periodista / Analista",
-      "source": "marvindelcid",
-      "author": "@marvindelcid",
-      "text": "Cobertura investigativa crítica en X vinculando el retiro de visas con redes de narcotráfico y riesgo de captura institucional en 2027.",
-      "sentiment": "negative",
-      "reach": 36596,
-      "url": "http://x.com/marvindelcid/status/2135861199896268855",
-      "origin": "Guatemala",
-      "narratives": [
-        "elecciones2027",
-        "narcopolitica"
-      ],
-      "lenses": [
-        "ALL",
-        "EEUU",
-        "CIUD"
-      ],
-      "ironyFlag": true
-    },
-    {
-      "id": "voice-46",
-      "date": "2026-12-24",
-      "platform": "TikTok",
-      "role": "Creador digital / Ciudadanía",
-      "source": "aguasconlasaguas4",
-      "author": "@aguasconlasaguas4",
-      "text": "Creador digital / Ciudadanía en TikTok resumiendo el listado de 20 señalados y recogiendo reacciones ciudadanas sobre las elecciones de 2027.",
-      "sentiment": "neutral",
-      "reach": 191,
-      "url": "https://www.tiktok.com/@aguasconlasaguas4/video/7722860977967992082",
-      "origin": "Internacional / Regional",
-      "narratives": [
-        "elecciones2027",
-        "narcopolitica"
-      ],
-      "lenses": [
-        "ALL",
-        "EEUU",
-        "CIUD"
-      ],
-      "ironyFlag": false
-    },
-    {
-      "id": "voice-47",
-      "date": "2026-12-23",
-      "platform": "TikTok",
-      "role": "Creador digital / Ciudadanía",
-      "source": "elzorroinfomatico",
-      "author": "@elzorroinfomatico",
-      "text": "Creador digital / Ciudadanía en TikTok resumiendo el listado de 20 señalados y recogiendo reacciones ciudadanas sobre las elecciones de 2027.",
-      "sentiment": "neutral",
-      "reach": 2753,
-      "url": "https://www.tiktok.com/@elzorroinfomatico/video/7722606594441186567",
-      "origin": "Internacional / Regional",
-      "narratives": [
-        "elecciones2027",
-        "narcopolitica"
-      ],
-      "lenses": [
-        "ALL",
-        "EEUU",
-        "CIUD"
-      ],
-      "ironyFlag": false
-    },
-    {
-      "id": "voice-48",
-      "date": "2026-12-24",
-      "platform": "TikTok",
-      "role": "Creador digital / Ciudadanía",
-      "source": "gerardo.portillo60",
-      "author": "@gerardo.portillo60",
-      "text": "Creador digital / Ciudadanía en TikTok resumiendo el listado de 20 señalados y recogiendo reacciones ciudadanas sobre las elecciones de 2027.",
-      "sentiment": "neutral",
-      "reach": 41719,
-      "url": "https://www.tiktok.com/@gerardo.portillo60/video/7723065386593242382",
-      "origin": "Internacional / Regional",
-      "narratives": [
-        "elecciones2027",
-        "narcopolitica"
-      ],
-      "lenses": [
-        "ALL",
-        "EEUU",
-        "CIUD"
-      ],
-      "ironyFlag": false
-    },
-    {
-      "id": "voice-49",
-      "date": "2026-12-23",
-      "platform": "X (Twitter)",
-      "role": "Periodista / Analista",
-      "source": "VoxPopuliGuate",
-      "author": "@VoxPopuliGuate",
-      "text": "Medio investigativo en X enfatizando antecedentes y conexiones políticas de los señalados dentro del Congreso y partidos.",
-      "sentiment": "negative",
-      "reach": 44575,
-      "url": "http://x.com/VoxPopuliGuate/status/2135863105611874680",
-      "origin": "Guatemala",
-      "narratives": [
-        "elecciones2027",
-        "narcopolitica"
-      ],
-      "lenses": [
-        "ALL",
-        "EEUU",
-        "CIUD"
-      ],
-      "ironyFlag": true
-    },
-    {
-      "id": "voice-50",
-      "date": "2026-12-23",
-      "platform": "X (Twitter)",
-      "role": "Cuenta de opinión",
-      "source": "RamonHernande23",
-      "author": "@RamonHernande23",
-      "text": "Cuenta de opinión comentando el impacto político y reputacional del retiro de visas en la conversación digital de Guatemala.",
-      "sentiment": "neutral",
-      "reach": 4286,
-      "url": "http://x.com/RamonHernande23/status/2135879999815102641",
       "origin": "Internacional / Regional",
       "narratives": [
         "elecciones2027",
