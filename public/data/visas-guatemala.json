@@ -256,11 +256,26 @@
     }
   ],
   "lensCounts": {
-    "ALL": 903,
-    "EEUU": 663,
-    "NARCO": 274,
-    "PRES": 562,
-    "CIUD": 612
+    "ALL": {
+      "mentions": 903,
+      "reach": 8727470
+    },
+    "EEUU": {
+      "mentions": 663,
+      "reach": 7602190
+    },
+    "NARCO": {
+      "mentions": 274,
+      "reach": 3123377
+    },
+    "PRES": {
+      "mentions": 562,
+      "reach": 6482770
+    },
+    "CIUD": {
+      "mentions": 612,
+      "reach": 6938021
+    }
   },
   "dailySeries": [
     {

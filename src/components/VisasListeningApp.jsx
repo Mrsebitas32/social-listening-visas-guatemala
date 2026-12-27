@@ -181,16 +181,17 @@ export default function VisasListeningApp() {
     const neutral = Math.max(0, mentions - positive - negative);
     const pct = (n) => (mentions > 0 ? Number(((n / mentions) * 100).toFixed(1)) : 0);
 
+    const SOCIAL_PLATFORMS = ['Facebook', 'Instagram', 'X (Twitter)', 'TikTok', 'YouTube/Videos', 'Otras redes'];
     const basePlatforms = data.platforms || [];
     const activePlatforms =
       selectedPlatform !== 'ALL'
         ? basePlatforms.filter((p) => p.platform === selectedPlatform)
         : selectedLens === 'CIUD'
-        ? basePlatforms.filter((p) => ['X (Twitter)', 'TikTok', 'YouTube/Videos', 'Otras redes'].includes(p.platform))
+        ? basePlatforms.filter((p) => SOCIAL_PLATFORMS.includes(p.platform))
         : basePlatforms;
 
     const socialTotal = activePlatforms
-      .filter((p) => ['X (Twitter)', 'TikTok', 'YouTube/Videos', 'Otras redes'].includes(p.platform))
+      .filter((p) => SOCIAL_PLATFORMS.includes(p.platform))
       .reduce((s, p) => s + (p.mentions || 0), 0);
     const pressTotal = activePlatforms
       .filter((p) => ['Noticias', 'Blogs/Web'].includes(p.platform))
@@ -241,16 +242,20 @@ export default function VisasListeningApp() {
       return true;
     });
 
-    const lensStats = { ...(data.lensCounts || {}) };
-    if (!isCoyunturaOnly && selectedPlatform === 'ALL') {
-      lensStats.ALL = {
-        mentions: all30
-          .filter((d) => d.date >= rangeStart && d.date <= rangeEnd)
-          .reduce((s, d) => s + d.mentions, 0),
-        reach: all30
-          .filter((d) => d.date >= rangeStart && d.date <= rangeEnd)
-          .reduce((s, d) => s + d.reach, 0),
-      };
+    const lensStats = {};
+    for (const lensKey of ['ALL', 'EEUU', 'NARCO', 'PRES', 'CIUD']) {
+      const series = data.lensDaily?.[lensKey] || (lensKey === 'ALL' ? all30 : []);
+      const filteredLensDays = series.filter((d) => d.date >= rangeStart && d.date <= rangeEnd);
+      if (filteredLensDays.length > 0) {
+        lensStats[lensKey] = {
+          mentions: filteredLensDays.reduce((s, d) => s + (d.mentions || 0), 0),
+          reach: filteredLensDays.reduce((s, d) => s + (d.reach || 0), 0),
+        };
+      } else {
+        const raw = data.lensCounts?.[lensKey];
+        lensStats[lensKey] =
+          raw && typeof raw === 'object' ? raw : { mentions: Number(raw) || 0, reach: 0 };
+      }
     }
 
     return {
@@ -422,7 +427,7 @@ export default function VisasListeningApp() {
                 value={formatInt(view.mentions)}
                 sub={
                   periodMode === 'event23' && selectedPlatform === 'ALL' && selectedLens === 'ALL'
-                    ? `45,1% del mes (${formatInt(data.kpis.total30dMentions)} en 30d)`
+                    ? `${((view.mentions / (data.kpis.total30dMentions || 1)) * 100).toFixed(1).replace('.', ',')}% del mes (${formatInt(data.kpis.total30dMentions)} en 30d)`
                     : `${view.dayCount} días activos en filtro`
                 }
                 accent={activePresetObj.accent}
@@ -433,7 +438,7 @@ export default function VisasListeningApp() {
                 value={formatReach(view.reach)}
                 sub={
                   periodMode === 'event23' && selectedPlatform === 'ALL' && selectedLens === 'ALL'
-                    ? `54,8% del alcance mensual (${formatReach(data.kpis.total30dReach)})`
+                    ? `${((view.reach / (data.kpis.total30dReach || 1)) * 100).toFixed(1).replace('.', ',')}% del alcance mensual (${formatReach(data.kpis.total30dReach)})`
                     : `Promedio ${formatReach(view.mentions ? view.reach / view.mentions : 0)} / mención`
                 }
                 accent="#0092A4"
@@ -442,7 +447,7 @@ export default function VisasListeningApp() {
               <KpiCard
                 label="Redes vs. Prensa"
                 value={`${view.socialSharePct}% / ${view.pressSharePct}%`}
-                sub="Redes superan a medios en volumen y alcance"
+                sub="Facebook, IG, X y TikTok lideran volumen y alcance"
                 accent="#D97706"
                 icon={Flame}
               />
@@ -456,7 +461,7 @@ export default function VisasListeningApp() {
               <KpiCard
                 label="Origen Guatemala"
                 value={`${data.kpis.guatemalaSharePct}%`}
-                sub={`EE. UU. ${data.kpis.usSharePct}% · Otros 19,9% · Sin geoloc. 32,1%`}
+                sub={`EE. UU. ${data.kpis.usSharePct}% · Otros ${Math.max(0, Number((data.kpis.internationalSharePct - data.kpis.usSharePct).toFixed(1)))}% · Sin geoloc. ${data.kpis.unknownOriginSharePct}%`}
                 accent="#4F46E5"
                 icon={Newspaper}
               />
