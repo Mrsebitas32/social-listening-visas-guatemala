@@ -1,4 +1,4 @@
-import { formatInt, formatReach } from '../listening/listeningUtils';
+import { formatInt, formatReach } from '../listening/listeningUtils.js';
 
 const PERIOD_LABELS = {
   event23: 'Coyuntura (23–26 dic 2026)',
@@ -21,8 +21,15 @@ export const VISAS_PERIOD_OPTIONS = [
   { id: '30d', label: '30d' },
 ];
 
+const asArr = (v) => (Array.isArray(v) ? v : []);
+
 export function buildVisasAiContext({ data, view, activeTab, periodMode, selectedPlatform, selectedLens }) {
   if (!data || !view) return null;
+
+  const flatVoices = Array.isArray(view.citizenVoices)
+    ? view.citizenVoices
+    : Object.values(view.citizenVoices || {}).flatMap((v) => (Array.isArray(v) ? v : []));
+  const quoteSource = flatVoices.length > 0 ? flatVoices : asArr(view.explorerItems);
 
   const actors = Object.entries(data.actorStats || {})
     .map(([slug, st]) => ({
@@ -71,28 +78,28 @@ export function buildVisasAiContext({ data, view, activeTab, periodMode, selecte
       total_30d_mentions: data.kpis?.total30dMentions,
       total_30d_reach: data.kpis?.total30dReach,
     },
-    daily_series: (view.daily || []).slice(-12).map((d) => ({
+    daily_series: asArr(view.daily).slice(-12).map((d) => ({
       date: d.date,
       mentions: d.mentions,
       reach: d.reach,
       positive: d.positive,
       negative: d.negative,
     })),
-    platforms: (view.activePlatforms || []).slice(0, 8).map((p) => ({
+    platforms: asArr(view.activePlatforms).slice(0, 8).map((p) => ({
       platform: p.platform,
       mentions: p.mentions,
       reach: p.reach,
       share_pct: p.sharePct,
       negative_rate_pct: p.negativeRatePct,
     })),
-    narratives: (view.narratives || []).slice(0, 6).map((n) => ({
+    narratives: asArr(view.narratives).slice(0, 6).map((n) => ({
       id: n.id,
       label: n.label || n.name || n.id,
       mentions: n.mentions,
       reach: n.reach,
       share_pct: n.sharePct,
     })),
-    emotions: (data.emotions || []).slice(0, 10).map((e) => ({
+    emotions: asArr(data.emotions).slice(0, 10).map((e) => ({
       label: e.label,
       mentions: e.mentions,
       reach: e.reach,
@@ -105,7 +112,7 @@ export function buildVisasAiContext({ data, view, activeTab, periodMode, selecte
       international_pct: data.kpis?.internationalSharePct,
       unknown_pct: data.kpis?.unknownOriginSharePct,
     },
-    top_authors: (view.topAuthors || []).slice(0, 10).map((a) => ({
+    top_authors: asArr(view.topAuthors).slice(0, 10).map((a) => ({
       name: a.name,
       platform: a.platform,
       role: a.role,
@@ -113,16 +120,16 @@ export function buildVisasAiContext({ data, view, activeTab, periodMode, selecte
       followers: a.followers,
     })),
     media_vs_street: data.mediaVsStreet || null,
-    executive_answers: (data.executiveAnswers || []).map((x) => ({
+    executive_answers: asArr(data.executiveAnswers).map((x) => ({
       q: x.question,
       headline: x.headline,
       summary: x.summary,
     })),
-    key_quotes: (view.citizenVoices || []).slice(0, 8).map((m) => ({
+    key_quotes: quoteSource.slice(0, 8).map((m) => ({
       platform: m.platform,
       author: m.author,
       sentiment: m.sentiment,
-      excerpt: String(m.text || '').slice(0, 140),
+      excerpt: String(m.text || m.quote || m.excerpt || '').slice(0, 140),
     })),
   };
 }
