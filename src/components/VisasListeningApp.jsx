@@ -766,19 +766,19 @@ export default function VisasListeningApp() {
                 </div>
               </div>
 
-              {/* Clean Meta coverage scope note */}
-              <div className="mt-4 flex items-start gap-3 rounded-2xl border border-slate-200/80 bg-slate-50 px-4 py-3 text-xs dark:border-slate-800 dark:bg-slate-800/60">
+              {/* Active Multiplatform Coverage Badge */}
+              <div className="mt-4 flex items-start gap-3 rounded-2xl border border-emerald-200/80 bg-emerald-50/60 px-4 py-3 text-xs dark:border-emerald-900/50 dark:bg-emerald-950/25">
                 <div className="flex shrink-0 items-center gap-1.5 pt-0.5">
-                  <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-blue-50 dark:bg-blue-950/40">
+                  <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-blue-50 ring-1 ring-blue-200/70 dark:bg-blue-950/40 dark:ring-blue-900/50">
                     <SocialChannelIcon platform="Facebook" className="h-4 w-4" />
                   </span>
-                  <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-pink-50 dark:bg-pink-950/40">
+                  <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-pink-50 ring-1 ring-pink-200/70 dark:bg-pink-950/40 dark:ring-pink-900/50">
                     <SocialChannelIcon platform="Instagram" className="h-4 w-4" />
                   </span>
                 </div>
-                <p className="leading-relaxed text-slate-600 dark:text-slate-300">
-                  <strong className="text-slate-900 dark:text-white">Alcance de cobertura:</strong>{' '}
-                  Este primer corte analiza <strong>fuentes digitales abiertas</strong> (Prensa, X, TikTok, YouTube/Videos, Blogs y Web). Los entornos de <strong>Facebook e Instagram</strong> requieren integración autorizada de canales Meta y pueden sumarse en una segunda fase de monitoreo.
+                <p className="leading-relaxed text-slate-700 dark:text-slate-200">
+                  <strong className="text-emerald-800 dark:text-emerald-300">Cobertura multiplataforma activa (incluye Facebook e Instagram):</strong>{' '}
+                  {data.meta?.methodologySummary}
                 </p>
               </div>
             </section>

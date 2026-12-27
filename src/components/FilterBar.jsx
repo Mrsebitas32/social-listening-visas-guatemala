@@ -25,6 +25,8 @@ const PERIODS = [
 const PLATFORM_BUTTONS = [
   { id: 'ALL', label: 'Todas' },
   { id: 'Noticias', label: 'Noticias' },
+  { id: 'Facebook', label: 'Facebook' },
+  { id: 'Instagram', label: 'Instagram' },
   { id: 'X (Twitter)', label: 'X (Twitter)' },
   { id: 'TikTok', label: 'TikTok' },
   { id: 'YouTube/Videos', label: 'YouTube / Videos' },
@@ -55,7 +57,7 @@ export default function FilterBar({
   setCustomStart,
   customEnd,
   setCustomEnd,
-  minDate = '2026-11-26',
+  minDate = '2026-11-27',
   maxDate = '2026-12-26',
   activeRangeStart,
   activeRangeEnd,
