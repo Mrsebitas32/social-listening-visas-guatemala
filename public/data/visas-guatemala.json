@@ -2,39 +2,39 @@
   "meta": {
     "status": "verified",
     "title": "Guatemala · Narcopolítica y Restricciones de Visas",
-    "subtitle": "Estudio de Escucha Digital e Inteligencia Reputacional · Corte cerrado al 31 de diciembre de 2026 (cobertura completa con Facebook e Instagram)",
-    "periodFrom": "2026-12-02",
-    "periodTo": "2026-12-31",
+    "subtitle": "Estudio de Escucha Digital e Inteligencia Reputacional · Corte cerrado al 1 de enero de 2027 (cobertura completa con Facebook e Instagram)",
+    "periodFrom": "2026-12-03",
+    "periodTo": "2027-01-01",
     "eventDate": "2026-12-23",
-    "generatedAt": "2027-01-01T09:10:00-05:00",
+    "generatedAt": "2027-01-02T14:45:00-05:00",
     "methodologySummary": "Monitoreo integral multiplataforma de fuentes públicas (Prensa nacional e internacional, Facebook, Instagram, X, TikTok, YouTube/Videos, blogs y portales web) con auditoría cualitativa de sentimiento dual e ironía."
   },
   "dailyTimeline": [
     {
       "date": "2026-12-23",
       "dateLabel": "23 dic",
-      "mentions": 478,
-      "reach": 5444746,
+      "mentions": 479,
+      "reach": 5625783,
       "color": "#E11D48",
-      "driverTag": "Pico 15,4x sobre base",
+      "driverTag": "Pico 15,8x sobre base",
       "headline": "Estallido multiplataforma del comunicado y los 20 nombres",
-      "summary": "Washington anuncia revocación/denegación de visas por narcoterrorismo y financiamiento ilícito. Facebook (1,77 M alc. · 79 menc.) e Instagram (75 menc.) amplifican masivamente la lista junto a Prensa (138), X (62) y TikTok (61), llevando el día a 5,44 M de alcance."
+      "summary": "Washington anuncia revocación/denegación de visas por narcoterrorismo y financiamiento ilícito. Facebook (1,77 M alc. · 80 menc.) e Instagram (75 menc.) amplifican masivamente la lista junto a Prensa (138), X (62) y TikTok (61), llevando el día a 5,63 M de alcance."
     },
     {
       "date": "2026-12-24",
       "dateLabel": "24 dic",
-      "mentions": 334,
-      "reach": 2592255,
+      "mentions": 336,
+      "reach": 2667465,
       "color": "#662B81",
-      "driverTag": "Facebook 1,22M · Alegría 468k",
+      "driverTag": "Facebook 1,24M · Alegría 470k",
       "headline": "Descargos políticos, ola navideña en TikTok y réplica masiva en Facebook/Instagram",
-      "summary": "Nery Ramos advierte sobre presión política, Carlos Pineda pide pruebas y la UNE dice desconocer motivos, mientras Edmond Mulet señala el peso del narcotráfico. Facebook aporta 1,22 M de alcance e Instagram 51 menciones en el segundo día."
+      "summary": "Nery Ramos advierte sobre presión política, Carlos Pineda pide pruebas y la UNE dice desconocer motivos, mientras Edmond Mulet señala el peso del narcotráfico. Facebook aporta 1,24 M de alcance e Instagram 51 menciones en el segundo día."
     },
     {
       "date": "2026-12-25",
       "dateLabel": "25 dic",
       "mentions": 71,
-      "reach": 202785,
+      "reach": 206686,
       "color": "#0092A4",
       "driverTag": "Efecto feriado · Presión TSE",
       "headline": "Pausa navideña con debate jurídico duro en X, Instagram y Facebook",
@@ -43,12 +43,12 @@
     {
       "date": "2026-12-26",
       "dateLabel": "26 dic",
-      "mentions": 119,
-      "reach": 2156814,
+      "mentions": 120,
+      "reach": 2160850,
       "color": "#D97706",
       "driverTag": "Rebote 2,16M · Ruptura en UNE",
       "headline": "Retiro de Mario Méndez en la UNE, descargo de Pineda y respaldo a Nery Ramos reactivan la crisis",
-      "summary": "Al cierre consolidado del 26 dic, Facebook (1,20 M alc. · 32 menc.), Instagram (308k alc. · 23 menc.), X (269k alc. · 22 menc.) y TikTok (334k alc. · 16 menc.) disparan un rebote de 2,16 M tras el retiro de Mario Méndez de la fórmula presidencial de la UNE, la declaración de Carlos Pineda (\"12 años sin visa\") y el respaldo de Todd Robinson a Nery Ramos."
+      "summary": "Al cierre consolidado del 26 dic, Facebook (1,20 M alc. · 32 menc.), Instagram (308k alc. · 23 menc.), X (269k alc. · 22 menc.) y TikTok (338k alc. · 16 menc.) disparan un rebote de 2,16 M tras el retiro de Mario Méndez de la fórmula presidencial de la UNE, la declaración de Carlos Pineda (\"12 años sin visa\") y el respaldo de Todd Robinson a Nery Ramos."
     },
     {
       "date": "2026-12-27",
@@ -58,13 +58,13 @@
       "color": "#059669",
       "driverTag": "Domingo post-crisis · 630k alc.",
       "headline": "Respaldo de Todd Robinson a Nery Ramos, reto viral de mostrar visas y ecos de la UNE",
-      "summary": "El domingo cierra con 66 menciones y 628 mil de alcance liderado por Noticias (431k alc. · 37 menc.) y Facebook (94k alc. · 6 menc.). Destacan el respaldo del exembajador Todd Robinson a Nery Ramos, el reto en TikTok e Instagram para que políticos muestren su visa vigente (citando a Neto Bran) y la salida de Mario Méndez de la UNE."
+      "summary": "El domingo cierra con 67 menciones y 630 mil de alcance liderado por Noticias (433k alc. · 38 menc.) y Facebook (94k alc. · 6 menc.). Destacan el respaldo del exembajador Todd Robinson a Nery Ramos, el reto en TikTok e Instagram para que políticos muestren su visa vigente (citando a Neto Bran) y la salida de Mario Méndez de la UNE."
     },
     {
       "date": "2026-12-28",
       "dateLabel": "28 dic",
       "mentions": 107,
-      "reach": 431070,
+      "reach": 431235,
       "color": "#4F46E5",
       "driverTag": "Retorno laboral · TikTok 25 menc.",
       "headline": "Sátira y disputa electoral en TikTok/Web: caso UNE, Pineda-Servir, Hugo Peña/Salazar y controversia Robinson",
@@ -73,145 +73,155 @@
     {
       "date": "2026-12-29",
       "dateLabel": "29 dic",
-      "mentions": 80,
-      "reach": 173520,
+      "mentions": 82,
+      "reach": 173896,
       "color": "#0284C7",
-      "driverTag": "Cierre 29 dic · 174k alc.",
+      "driverTag": "Consolidado 29 dic · 174k alc.",
       "headline": "Persiste el debate electoral sobre Pineda/Servir, respaldo de Zury Ríos y nuevas alertas migratorias",
-      "summary": "El martes consolida 79 menciones y 153 mil de alcance (Facebook 102k alc., Noticias 36k alc. · 46 menc., YouTube 6k alc., TikTok 5k alc.). La conversación mantiene foco en Carlos Pineda (entrega previa de ~240 aspirantes de Servir y compromiso anti-narco), el respaldo de Zury Ríos en Instagram a las acciones antidrogas de EE. UU., el sondeo ciudadano sobre votar por candidatos sin visa y la cobertura de Canal Antigua sobre 15 revocaciones vinculadas a caravanas migrantes."
+      "summary": "El martes consolida 82 menciones y 174 mil de alcance (Facebook 102k alc., Noticias 36k alc. · 47 menc., YouTube 11k alc., TikTok 5k alc.). La conversación mantiene foco en Carlos Pineda (entrega previa de ~240 aspirantes de Servir y compromiso anti-narco), el respaldo de Zury Ríos en Instagram a las acciones antidrogas de EE. UU., el sondeo ciudadano sobre votar por candidatos sin visa y la cobertura de Canal Antigua sobre 15 revocaciones vinculadas a caravanas migrantes."
     },
     {
       "date": "2026-12-30",
       "dateLabel": "30 dic",
-      "mentions": 44,
-      "reach": 335361,
+      "mentions": 45,
+      "reach": 335511,
       "color": "#7C3AED",
-      "driverTag": "Consolidado 30 dic · 335k alc.",
+      "driverTag": "Consolidado 30 dic · 336k alc.",
       "headline": "Debate sobre credibilidad electoral sin visa, caso Arzú y ecos del partido Elefante",
-      "summary": "Con datos consolidados, el miércoles 30 cierra con 44 menciones y 335 mil de alcance (YouTube/Videos 230k alc., Noticias 44k alc., Facebook 38k alc., X 9k alc., TikTok 6k alc.). Destacan el reporte en Facebook sobre Carlos Pineda (\"más de 12 años sin visa\"), videos en TikTok cuestionando la viabilidad de candidatos sin visa y analizando el caso Roberto Arzú, además de notas sobre conexiones del partido Elefante con sancionados."
+      "summary": "Con datos consolidados, el miércoles 30 cierra con 45 menciones y 336 mil de alcance (YouTube/Videos 230k alc., Noticias 44k alc., Facebook 38k alc., X 9k alc., TikTok 6k alc.). Destacan el reporte en Facebook sobre Carlos Pineda (\"más de 12 años sin visa\"), videos en TikTok cuestionando la viabilidad de candidatos sin visa y analizando el caso Roberto Arzú, además de notas sobre conexiones del partido Elefante con sancionados."
     },
     {
       "date": "2026-12-31",
       "dateLabel": "31 dic",
-      "mentions": 32,
-      "reach": 36413,
+      "mentions": 43,
+      "reach": 49620,
       "color": "#0EA5E9",
-      "driverTag": "Cierre de año · 32 menc.",
-      "headline": "Cierre de año con réplica de la ruptura en UNE y el expediente Servir en redes",
-      "summary": "El 31 de diciembre cierra con 32 menciones y 36 mil de alcance (X 16k alc., Noticias 12k alc., TikTok 3k alc., YouTube 2k alc., Blogs/Web 2k alc., Facebook e Instagram activos). En la conversación guatemalteca destacan las publicaciones en Instagram sobre el retiro de Mario Méndez Montenegro de la fórmula de Sandra Torres/UNE (citando a José Inés Castillo), el debate en Facebook sobre los ~240 aspirantes de Servir remitidos por Carlos Pineda y mensajes partidarios de cierre de año contra el financiamiento ilícito."
+      "driverTag": "Consolidado fin de año · 43 menc.",
+      "headline": "Cierre de año con réplica de El Metropolitano, Metroredes, ruptura en UNE y expediente Servir",
+      "summary": "Al cierre consolidado, el 31 de diciembre registra 43 menciones y 50 mil de alcance (X 16k alc., Noticias 15k alc. · 11 menc., YouTube 9k alc., TikTok 5k alc., Blogs/Web 4k alc. · 15 menc., Facebook e Instagram activos). Destacan las notas de El Metropolitano y Metroredes sobre el impacto electoral en los 20 señalados, publicaciones en Instagram sobre la salida de Mario Méndez de la fórmula UNE, el debate en Facebook sobre los ~240 aspirantes de Servir y series en TikTok sobre narcopolítica."
+    },
+    {
+      "date": "2027-01-01",
+      "dateLabel": "1 ene",
+      "mentions": 27,
+      "reach": 152134,
+      "color": "#10B981",
+      "driverTag": "Arranque 2027 · 27 menc. · 152k alc.",
+      "headline": "Inicio de año con eco departamental (Santa Rosa, Petén, Mixco) y escrutinio a financiamiento 2027",
+      "summary": "El 1 de enero cierra con 27 menciones y 152 mil de alcance liderado por YouTube/Videos (71k alc.), X (44k alc.), TikTok (16k alc. · 8 menc.), Noticias (14k alc. · 7 menc.) y Facebook (7k alc. · 3 menc.). Medios departamentales (La Prensa de Santa Rosa, Diario Libre GT sobre Petén, Metroredes sobre tablero fragmentado) y cuentas en TikTok (reporte.mixco, narconexiones, LatamEnCorto) sostienen el foco en los 4 presidenciables, financiamiento ilícito y críticas a Neto Bran/CREO."
     }
   ],
   "mediaVsStreet": {
     "media": {
       "title": "Agenda Periodística (Prensa, Web y Blogs)",
-      "metrics": "500 menciones (37.5%) · 2.69 M de alcance",
-      "toneBadge": "95.8% tono neutro",
+      "metrics": "522 menciones (37.9%) · 2.71 M de alcance",
+      "toneBadge": "96% tono neutro",
       "bullets": [
         "Cobertura institucional y cautelosa: replica el comunicado oficial y precisa que la restricción de visas no equivale automáticamente a inhabilitación o condena judicial.",
-        "Profundización editorial (28–31 dic): Prensa Libre rastrea vínculos cercanos de los 20 políticos; La Hora aborda la cooperación institucional y alianzas 2027, y medios locales examinan conexiones del partido Elefante.",
+        "Profundización editorial y departamental (28 dic–1 ene): Prensa Libre rastrea vínculos cercanos, La Hora aborda cooperación institucional, y medios locales (El Metropolitano, Metroredes) proyectan un tablero presidencial 2027 fragmentado.",
         "Análisis electoral y jurídico: criterios del TSE (Art. 113), impacto en la fórmula UNE tras la salida de Mario Méndez y debate sobre los filtros de Servir en el caso Pineda."
       ]
     },
     "street": {
       "title": "Conversación Social (Facebook, Instagram, X, TikTok y Video)",
-      "metrics": "832 menciones (62.5%) · 9.32 M de alcance",
+      "metrics": "855 menciones (62.1%) · 9.73 M de alcance",
       "toneBadge": "88% del tono crítico",
       "bullets": [
-        "Facebook lidera el alcance de toda la coyuntura (4,55 M · 37,9% del total) a través de páginas masivas (Prensa Libre, Telediario, Emisoras Unidas, TV Azteca GT, Última Hora GT, La Hora, La Hora Time).",
-        "TikTok (2,00 M alc.) e Instagram (180 menc.) sostienen la réplica ciudadana hasta el 31 dic: sátira a la UNE por la salida de Mario Méndez, escrutinio sobre Roberto Arzú, filtros de Servir y el debate \"¿votaría por un candidato sin visa?\".",
-        "X (31,2% negativo) concentra el escrutinio jurídico y de fiscalización más duro contra los señalados y el TSE."
+        "Facebook lidera el alcance de toda la coyuntura (4,57 M · 36,8% del total) a través de páginas masivas y prensa departamental (Prensa Libre, Telediario, Emisoras Unidas, TV Azteca GT, La Prensa de Santa Rosa, Diario Libre GT).",
+        "TikTok (2,27 M alc.) e Instagram (180 menc.) sostienen la réplica ciudadana en el arranque de 2027: sátira UNE, escrutinio a Nery Ramos y Neto Bran/CREO, filtros de Servir y series sobre financiamiento ilícito.",
+        "X (30,6% negativo) concentra el escrutinio jurídico y de fiscalización más duro contra los señalados y el TSE."
       ]
     },
-    "takeaway": "Al cierre del 31 de diciembre, con Facebook e Instagram activos, las redes sociales dominan el 62.5% del volumen (832 menc.) y el 77.6% del alcance (9.32 M): la crisis cerró el año en fase de disputa partidaria y fiscalización electoral rumbo a 2027."
+    "takeaway": "Al cierre del 1 de enero de 2027, con Facebook e Instagram activos, las redes sociales dominan el 62.1% del volumen (855 menc.) y el 78.2% del alcance (9.73 M): la crisis entra en 2027 en fase de disputa partidaria, eco departamental y fiscalización electoral."
   },
   "fiveQuestions": [
     {
       "num": "01",
       "question": "¿Qué sentimiento está generando la decisión de EE. UU.?",
       "verdict": "Predomina respaldo/confianza y celebración viral, con enojo dirigido a los políticos",
-      "metric": "87.9% neutro · 10% negativo · 2.1% positivo (tono automático)",
+      "metric": "87.9% neutro · 10% negativo · 2% positivo (tono automático)",
       "accent": "#0092A4",
-      "answer": "El tono automático parece mayoritariamente neutro por el peso informativo de prensa, Facebook e Instagram, pero la huella emocional revela la lectura real: Sorpresa (651k alc.), Confianza (624k alc.) y Alegría/Celebración (580k alc.) lideran el alcance, mientras Enojo (58 menc.) y Rechazo (43 menc.) apuntan contra la clase política señalada y la polarización partidaria."
+      "answer": "El tono automático parece mayoritariamente neutro por el peso informativo de prensa, Facebook e Instagram, pero la huella emocional revela la lectura real: Sorpresa (687k alc.), Confianza (624k alc.) y Alegría/Celebración (589k alc.) lideran el alcance, mientras Enojo (61 menc.) y Rechazo (45 menc.) apuntan contra la clase política señalada y la polarización partidaria."
     },
     {
       "num": "02",
       "question": "¿Qué dicen los ciudadanos guatemaltecos sobre el retiro de visas?",
-      "verdict": "Sátira a la UNE, escrutinio a fórmulas 2027 y duda sobre credibilidad sin visa",
-      "metric": "62.5% del volumen (832 menc.) y 77.6% del alcance (9.32 M) viven en redes",
+      "verdict": "Sátira a la UNE, escrutinio a fórmulas 2027, eco departamental y duda sobre credibilidad sin visa",
+      "metric": "62.1% del volumen (855 menc.) y 78.2% del alcance (9.73 M) viven en redes",
       "accent": "#662B81",
-      "answer": "Facebook (4,55 M alc.), TikTok (2,00 M alc.) e Instagram (180 menc.) masificaron la reacción: al cierre del 31 dic destacan la réplica sobre el retiro de Mario Méndez de la UNE, los cuestionamientos en TikTok/IG sobre la credibilidad electoral de candidatos sin visa (incluyendo Nery Ramos, Carlos Pineda y el caso Roberto Arzú), el reto viral de mostrar visa vigente y críticas a Hugo Peña por Polo Salazar."
+      "answer": "Facebook (4,57 M alc.), TikTok (2,27 M alc.) e Instagram (180 menc.) masificaron la reacción: al cierre del 1 de enero destacan la réplica sobre el retiro de Mario Méndez de la UNE, cuestionamientos en TikTok (reporte.mixco, narconexiones, LatamEnCorto) a presidenciables sin visa, críticas a Neto Bran/CREO y notas departamentales sobre Petén y Santa Rosa."
     },
     {
       "num": "03",
       "question": "¿Se interpreta como lucha anticorrupción o como injerencia extranjera?",
-      "verdict": "El marco narcopolítica/anticorrupción supera ampliamente al de injerencia (4,0x)",
-      "metric": "46.6% narcopolítica (621) y 20.8% anticorrupción (277) vs. 11.6% injerencia (154)",
+      "verdict": "El marco narcopolítica/anticorrupción supera ampliamente al de injerencia (3,9x)",
+      "metric": "46% narcopolítica (633) y 21.8% anticorrupción (300) vs. 11.8% injerencia (162)",
       "accent": "#059669",
-      "answer": "La narrativa de presión política o injerencia (impulsada por Nery Ramos y los ataques en redes contra Todd Robinson) concentra el 11.6% de la conversación (1,13 M alc.). Casi la mitad del ecosistema (46.6%, 6,83 M de alcance) encuadra el caso directamente en narcopolítica y un 20.8% (3,07 M alc.) en lucha anticorrupción."
+      "answer": "La narrativa de presión política o injerencia (impulsada por Nery Ramos y los ataques en redes contra Todd Robinson) concentra el 11.8% de la conversación (1,16 M alc.). Casi la mitad del ecosistema (46%, 7,02 M de alcance) encuadra el caso directamente en narcopolítica y un 21.8% (3,24 M alc.) en lucha anticorrupción."
     },
     {
       "num": "04",
       "question": "¿Qué conversación genera sobre narcotráfico y financiamiento electoral?",
-      "verdict": "Sismo directo en el tablero 2027: ruptura en la UNE y debate sobre filtros de partidos",
-      "metric": "58.7% Elecciones 2027 (782) · 26% Financiamiento ilícito (346)",
+      "verdict": "Sismo directo en el tablero 2027: ruptura en la UNE, fragmentación y debate sobre filtros",
+      "metric": "60.1% Elecciones 2027 (827) · 26.1% Financiamiento ilícito (360)",
       "accent": "#D97706",
-      "answer": "El cierre del 31 dic consolidó el costo político en alianzas y depuración partidaria: tras el retiro de Mario Méndez Montenegro de la fórmula presidencial de la UNE, la conversación sigue cuestionando inconsistencias en otros partidos (Polo Salazar en la lista de Hugo Peña, la entrega previa de ~240 aspirantes de Servir por Carlos Pineda, el escrutinio sobre Roberto Arzú y los vínculos del partido Elefante) y exige al TSE aplicar criterios de idoneidad."
+      "answer": "El corte del 1 de enero consolida el costo político en alianzas y depuración partidaria: tras el retiro de Mario Méndez Montenegro de la fórmula presidencial de la UNE, la conversación cuestiona inconsistencias en partidos (Polo Salazar en la lista de Hugo Peña, los ~240 aspirantes de Servir remitidos por Carlos Pineda, el escrutinio sobre Roberto Arzú, vínculos del partido Elefante y advertencias de Metroredes sobre un escenario 2027 fragmentado)."
     },
     {
       "num": "05",
       "question": "¿Qué medios, periodistas y actores están impulsando la conversación?",
-      "verdict": "Mega-páginas de medios en Facebook/Instagram lideran el alcance junto a TikTok y X",
+      "verdict": "Mega-páginas de medios en Facebook/Instagram lideran el alcance junto a TikTok, X y prensa regional",
       "metric": "Top alcances: Prensa Libre FB (3,88M), Telediario FB (3,60M), Emisoras Unidas FB (2,75M)",
       "accent": "#E11D48",
-      "answer": "La cobertura completa muestra que la amplificación masiva corre por páginas de prensa nacional en Facebook e Instagram (Prensa Libre, Telediario, Emisoras Unidas, TV Azteca GT, Última Hora GT, La Hora, La Hora Time, República, Radio Punto, Publinews GT, Frecuencia502, impacto24_7) junto a medios de análisis (Libertópolis, Canal Antigua), actores políticos (Edmond Mulet, Zury Ríos) y creadores en TikTok y X."
+      "answer": "La cobertura completa muestra que la amplificación masiva corre por páginas de prensa nacional en Facebook e Instagram (Prensa Libre, Telediario, Emisoras Unidas, TV Azteca GT, Última Hora GT, La Hora, La Hora Time, República, Radio Punto, Publinews GT) junto a medios de análisis y locales (Libertópolis, Canal Antigua, Metroredes, El Metropolitano, La Prensa de Santa Rosa), actores políticos (Edmond Mulet, Zury Ríos) y creadores en TikTok y X."
     }
   ],
   "kpis": {
-    "totalMentions": 1332,
-    "eventWindowMentions": 1332,
-    "baselineMentions": 658,
-    "total30dMentions": 1990,
-    "totalReach": 12002555,
-    "eventWindowReach": 12002555,
-    "total30dReach": 15543358,
-    "socialMentions": 832,
-    "socialSharePct": 62.5,
-    "socialReach": 9316532,
-    "pressMentions": 500,
-    "pressSharePct": 37.5,
-    "pressReach": 2686023,
+    "totalMentions": 1377,
+    "eventWindowMentions": 1377,
+    "baselineMentions": 638,
+    "total30dMentions": 2015,
+    "totalReach": 12432771,
+    "eventWindowReach": 12432771,
+    "total30dReach": 15965343,
+    "socialMentions": 855,
+    "socialSharePct": 62.1,
+    "socialReach": 9727209,
+    "pressMentions": 522,
+    "pressSharePct": 37.9,
+    "pressReach": 2705562,
     "positive": 28,
-    "negative": 133,
-    "neutral": 1171,
-    "positivePct": 2.1,
+    "negative": 138,
+    "neutral": 1211,
+    "positivePct": 2,
     "negativePct": 10,
     "neutralPct": 87.9,
-    "guatemalaSharePct": 31.6,
-    "usSharePct": 8.2,
-    "internationalSharePct": 21.5,
-    "unknownOriginSharePct": 46.9,
+    "guatemalaSharePct": 31.7,
+    "usSharePct": 8.4,
+    "internationalSharePct": 21.4,
+    "unknownOriginSharePct": 47,
     "ironyFlaggedCount": 7
   },
   "dualSentiment": {
     "towardUsMeasure": {
-      "supportPct": 20.8,
-      "criticismPct": 11.6,
-      "neutralOrInfoPct": 67.6,
-      "supportCount": 277,
-      "criticismCount": 154,
-      "neutralCount": 901,
-      "basis": "Lectura comparada en coyuntura completa con Facebook e Instagram (23–31 dic · 1332 menc.): marco anticorrupción/tolerancia cero (277 menc., 20.8% · 3,07M alc.) frente a marco de injerencia/presión política (154 menc., 11.6% · 1,13M alc.)."
+      "supportPct": 21.8,
+      "criticismPct": 11.8,
+      "neutralOrInfoPct": 66.4,
+      "supportCount": 300,
+      "criticismCount": 162,
+      "neutralCount": 915,
+      "basis": "Lectura comparada en coyuntura completa con Facebook e Instagram (23 dic–1 ene · 1377 menc.): marco anticorrupción/tolerancia cero (300 menc., 21.8% · 3,24M alc.) frente a marco de injerencia/presión política (162 menc., 11.8% · 1,16M alc.)."
     },
     "towardGuatemalanPoliticians": {
-      "rejectionPct": 46.6,
-      "defensePct": 8.5,
-      "neutralOrInfoPct": 44.9,
-      "rejectionCount": 621,
+      "rejectionPct": 46,
+      "defensePct": 8.2,
+      "neutralOrInfoPct": 45.8,
+      "rejectionCount": 633,
       "defenseCount": 113,
-      "neutralCount": 598,
-      "basis": "Asociación directa con narcopolítica/corrupción (621 menc., 46.6% · 6,83M alc.) frente a descargos o exigencias de pruebas individuales (113 menc., 8.5% · 589k alc.)."
+      "neutralCount": 631,
+      "basis": "Asociación directa con narcopolítica/corrupción (633 menc., 46% · 7,02M alc.) frente a descargos o exigencias de pruebas individuales (113 menc., 8.2% · 578k alc.)."
     },
-    "ironyNote": "El etiquetado automático subestima el humor político: gran parte de las menciones negativas en X y TikTok (2,00 M alc.) son sátira navideña, parodias post-renuncia en la UNE y retos virales (\"muestren su visa\" / \"¿votarían por alguien sin visa?\") contra los señalados, no rechazo a la decisión de Washington."
+    "ironyNote": "El etiquetado automático subestima el humor político: gran parte de las menciones negativas en X y TikTok (2,27 M alc.) son sátira navideña, parodias post-renuncia en la UNE y retos virales (\"muestren su visa\" / \"¿votarían por alguien sin visa?\") contra los señalados, no rechazo a la decisión de Washington."
   },
   "emotions": [
     {
@@ -219,8 +229,8 @@
       "label": "Enojo",
       "emoji": "😠",
       "polarity": "negative",
-      "mentions": 58,
-      "reach": 314470,
+      "mentions": 61,
+      "reach": 329507,
       "pct": 19.8
     },
     {
@@ -228,63 +238,63 @@
       "label": "Sorpresa",
       "emoji": "😮",
       "polarity": "neutral",
-      "mentions": 45,
-      "reach": 651353,
-      "pct": 15.4
+      "mentions": 46,
+      "reach": 686744,
+      "pct": 14.9
     },
     {
       "key": "disgust",
       "label": "Rechazo",
       "emoji": "🤢",
       "polarity": "negative",
-      "mentions": 43,
-      "reach": 174221,
-      "pct": 14.7
+      "mentions": 45,
+      "reach": 175374,
+      "pct": 14.6
     },
     {
       "key": "joy",
       "label": "Alegría",
       "emoji": "😄",
       "polarity": "positive",
-      "mentions": 34,
-      "reach": 580203,
-      "pct": 11.6
+      "mentions": 35,
+      "reach": 589477,
+      "pct": 11.4
     },
     {
       "key": "distrust",
       "label": "Desconfianza",
       "emoji": "🤨",
       "polarity": "negative",
-      "mentions": 31,
-      "reach": 175817,
-      "pct": 10.6
-    },
-    {
-      "key": "fear",
-      "label": "Preocupación",
-      "emoji": "😨",
-      "polarity": "negative",
-      "mentions": 26,
-      "reach": 289650,
-      "pct": 8.9
+      "mentions": 33,
+      "reach": 192676,
+      "pct": 10.7
     },
     {
       "key": "anticipation",
       "label": "Expectativa",
       "emoji": "🤩",
       "polarity": "neutral",
-      "mentions": 26,
-      "reach": 94486,
-      "pct": 8.9
+      "mentions": 29,
+      "reach": 107153,
+      "pct": 9.4
+    },
+    {
+      "key": "fear",
+      "label": "Preocupación",
+      "emoji": "😨",
+      "polarity": "negative",
+      "mentions": 28,
+      "reach": 304465,
+      "pct": 9.1
     },
     {
       "key": "trust",
       "label": "Confianza",
       "emoji": "🤝",
       "polarity": "positive",
-      "mentions": 21,
-      "reach": 623921,
-      "pct": 7.2
+      "mentions": 22,
+      "reach": 624302,
+      "pct": 7.1
     },
     {
       "key": "irony",
@@ -293,7 +303,7 @@
       "polarity": "negative",
       "mentions": 7,
       "reach": 8424,
-      "pct": 2.4
+      "pct": 2.3
     },
     {
       "key": "sadness",
@@ -302,41 +312,32 @@
       "polarity": "negative",
       "mentions": 2,
       "reach": 300,
-      "pct": 0.7
+      "pct": 0.6
     }
   ],
   "lensCounts": {
     "ALL": {
-      "mentions": 1332,
-      "reach": 12002555
+      "mentions": 1377,
+      "reach": 12432771
     },
     "EEUU": {
-      "mentions": 974,
-      "reach": 10639427
+      "mentions": 991,
+      "reach": 10851359
     },
     "NARCO": {
-      "mentions": 621,
-      "reach": 6832069
+      "mentions": 633,
+      "reach": 7017049
     },
     "PRES": {
-      "mentions": 697,
-      "reach": 7896771
+      "mentions": 709,
+      "reach": 8018119
     },
     "CIUD": {
-      "mentions": 832,
-      "reach": 9316532
+      "mentions": 855,
+      "reach": 9727209
     }
   },
   "dailySeries": [
-    {
-      "date": "2026-12-02",
-      "mentions": 20,
-      "reach": 17901,
-      "positive": 0,
-      "negative": 2,
-      "shortDate": "2 dic",
-      "neutral": 18
-    },
     {
       "date": "2026-12-03",
       "mentions": 11,
@@ -367,7 +368,7 @@
     {
       "date": "2026-12-06",
       "mentions": 65,
-      "reach": 228652,
+      "reach": 228653,
       "positive": 1,
       "negative": 2,
       "shortDate": "6 dic",
@@ -385,7 +386,7 @@
     {
       "date": "2026-12-08",
       "mentions": 49,
-      "reach": 189382,
+      "reach": 189795,
       "positive": 1,
       "negative": 1,
       "shortDate": "8 dic",
@@ -403,7 +404,7 @@
     {
       "date": "2026-12-10",
       "mentions": 39,
-      "reach": 185009,
+      "reach": 188000,
       "positive": 0,
       "negative": 2,
       "shortDate": "10 dic",
@@ -412,7 +413,7 @@
     {
       "date": "2026-12-11",
       "mentions": 27,
-      "reach": 33613,
+      "reach": 33916,
       "positive": 1,
       "negative": 0,
       "shortDate": "11 dic",
@@ -448,7 +449,7 @@
     {
       "date": "2026-12-15",
       "mentions": 20,
-      "reach": 179913,
+      "reach": 179930,
       "positive": 3,
       "negative": 2,
       "shortDate": "15 dic",
@@ -493,7 +494,7 @@
     {
       "date": "2026-12-20",
       "mentions": 24,
-      "reach": 117693,
+      "reach": 117703,
       "positive": 0,
       "negative": 2,
       "shortDate": "20 dic",
@@ -502,7 +503,7 @@
     {
       "date": "2026-12-21",
       "mentions": 43,
-      "reach": 289038,
+      "reach": 294973,
       "positive": 2,
       "negative": 0,
       "shortDate": "21 dic",
@@ -519,26 +520,26 @@
     },
     {
       "date": "2026-12-23",
-      "mentions": 478,
-      "reach": 5444746,
+      "mentions": 479,
+      "reach": 5625783,
       "positive": 6,
       "negative": 43,
       "shortDate": "23 dic",
-      "neutral": 429
+      "neutral": 430
     },
     {
       "date": "2026-12-24",
-      "mentions": 334,
-      "reach": 2592255,
+      "mentions": 336,
+      "reach": 2667465,
       "positive": 7,
-      "negative": 20,
+      "negative": 21,
       "shortDate": "24 dic",
-      "neutral": 307
+      "neutral": 308
     },
     {
       "date": "2026-12-25",
       "mentions": 71,
-      "reach": 202785,
+      "reach": 206686,
       "positive": 1,
       "negative": 13,
       "shortDate": "25 dic",
@@ -546,12 +547,12 @@
     },
     {
       "date": "2026-12-26",
-      "mentions": 119,
-      "reach": 2156814,
+      "mentions": 120,
+      "reach": 2160850,
       "positive": 3,
       "negative": 22,
       "shortDate": "26 dic",
-      "neutral": 94
+      "neutral": 95
     },
     {
       "date": "2026-12-27",
@@ -565,7 +566,7 @@
     {
       "date": "2026-12-28",
       "mentions": 107,
-      "reach": 431070,
+      "reach": 431235,
       "positive": 3,
       "negative": 20,
       "shortDate": "28 dic",
@@ -573,43 +574,43 @@
     },
     {
       "date": "2026-12-29",
-      "mentions": 80,
-      "reach": 173520,
+      "mentions": 82,
+      "reach": 173896,
       "positive": 1,
       "negative": 6,
       "shortDate": "29 dic",
-      "neutral": 73
+      "neutral": 75
     },
     {
       "date": "2026-12-30",
-      "mentions": 44,
-      "reach": 335361,
+      "mentions": 45,
+      "reach": 335511,
       "positive": 1,
       "negative": 5,
       "shortDate": "30 dic",
-      "neutral": 38
+      "neutral": 39
     },
     {
       "date": "2026-12-31",
-      "mentions": 32,
-      "reach": 36413,
+      "mentions": 43,
+      "reach": 49620,
       "positive": 4,
       "negative": 1,
       "shortDate": "31 dic",
-      "neutral": 27
+      "neutral": 38
+    },
+    {
+      "date": "2027-01-01",
+      "mentions": 27,
+      "reach": 152134,
+      "positive": 0,
+      "negative": 4,
+      "shortDate": "1 ene",
+      "neutral": 23
     }
   ],
   "platformDaily": {
     "Noticias": [
-      {
-        "date": "2026-12-02",
-        "mentions": 4,
-        "reach": 9006,
-        "positive": 0,
-        "negative": 2,
-        "shortDate": "2 dic",
-        "neutral": 2
-      },
       {
         "date": "2026-12-03",
         "mentions": 4,
@@ -846,42 +847,42 @@
       },
       {
         "date": "2026-12-29",
-        "mentions": 46,
-        "reach": 36049,
+        "mentions": 47,
+        "reach": 36275,
         "positive": 0,
         "negative": 1,
         "shortDate": "29 dic",
-        "neutral": 45
+        "neutral": 46
       },
       {
         "date": "2026-12-30",
-        "mentions": 12,
-        "reach": 43684,
+        "mentions": 13,
+        "reach": 43834,
         "positive": 0,
         "negative": 0,
         "shortDate": "30 dic",
-        "neutral": 12
+        "neutral": 13
       },
       {
         "date": "2026-12-31",
-        "mentions": 5,
-        "reach": 12286,
+        "mentions": 11,
+        "reach": 14683,
         "positive": 0,
         "negative": 0,
         "shortDate": "31 dic",
-        "neutral": 5
+        "neutral": 11
+      },
+      {
+        "date": "2027-01-01",
+        "mentions": 7,
+        "reach": 13733,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "1 ene",
+        "neutral": 7
       }
     ],
     "Facebook": [
-      {
-        "date": "2026-12-02",
-        "mentions": 0,
-        "reach": 0,
-        "positive": 0,
-        "negative": 0,
-        "shortDate": "2 dic",
-        "neutral": 0
-      },
       {
         "date": "2026-12-03",
         "mentions": 0,
@@ -1064,19 +1065,19 @@
       },
       {
         "date": "2026-12-23",
-        "mentions": 79,
-        "reach": 1766020,
+        "mentions": 80,
+        "reach": 1766697,
         "positive": 2,
         "negative": 8,
         "shortDate": "23 dic",
-        "neutral": 69
+        "neutral": 70
       },
       {
         "date": "2026-12-24",
-        "mentions": 52,
-        "reach": 1224494,
+        "mentions": 53,
+        "reach": 1235546,
         "positive": 0,
-        "negative": 2,
+        "negative": 3,
         "shortDate": "24 dic",
         "neutral": 50
       },
@@ -1142,18 +1143,18 @@
         "negative": 0,
         "shortDate": "31 dic",
         "neutral": 1
+      },
+      {
+        "date": "2027-01-01",
+        "mentions": 3,
+        "reach": 6818,
+        "positive": 0,
+        "negative": 1,
+        "shortDate": "1 ene",
+        "neutral": 2
       }
     ],
     "Instagram": [
-      {
-        "date": "2026-12-02",
-        "mentions": 1,
-        "reach": 0,
-        "positive": 0,
-        "negative": 0,
-        "shortDate": "2 dic",
-        "neutral": 1
-      },
       {
         "date": "2026-12-03",
         "mentions": 0,
@@ -1414,18 +1415,18 @@
         "negative": 0,
         "shortDate": "31 dic",
         "neutral": 1
+      },
+      {
+        "date": "2027-01-01",
+        "mentions": 0,
+        "reach": 0,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "1 ene",
+        "neutral": 0
       }
     ],
     "TikTok": [
-      {
-        "date": "2026-12-02",
-        "mentions": 1,
-        "reach": 2152,
-        "positive": 0,
-        "negative": 0,
-        "shortDate": "2 dic",
-        "neutral": 1
-      },
       {
         "date": "2026-12-03",
         "mentions": 0,
@@ -1456,7 +1457,7 @@
       {
         "date": "2026-12-06",
         "mentions": 1,
-        "reach": 422,
+        "reach": 423,
         "positive": 0,
         "negative": 0,
         "shortDate": "6 dic",
@@ -1474,7 +1475,7 @@
       {
         "date": "2026-12-08",
         "mentions": 1,
-        "reach": 1321,
+        "reach": 1734,
         "positive": 0,
         "negative": 0,
         "shortDate": "8 dic",
@@ -1492,7 +1493,7 @@
       {
         "date": "2026-12-10",
         "mentions": 1,
-        "reach": 14742,
+        "reach": 17733,
         "positive": 0,
         "negative": 0,
         "shortDate": "10 dic",
@@ -1501,7 +1502,7 @@
       {
         "date": "2026-12-11",
         "mentions": 2,
-        "reach": 2715,
+        "reach": 3018,
         "positive": 1,
         "negative": 0,
         "shortDate": "11 dic",
@@ -1537,7 +1538,7 @@
       {
         "date": "2026-12-15",
         "mentions": 1,
-        "reach": 187,
+        "reach": 204,
         "positive": 1,
         "negative": 0,
         "shortDate": "15 dic",
@@ -1582,7 +1583,7 @@
       {
         "date": "2026-12-20",
         "mentions": 1,
-        "reach": 5893,
+        "reach": 5903,
         "positive": 0,
         "negative": 0,
         "shortDate": "20 dic",
@@ -1591,7 +1592,7 @@
       {
         "date": "2026-12-21",
         "mentions": 4,
-        "reach": 49407,
+        "reach": 55342,
         "positive": 1,
         "negative": 0,
         "shortDate": "21 dic",
@@ -1609,7 +1610,7 @@
       {
         "date": "2026-12-23",
         "mentions": 61,
-        "reach": 1257293,
+        "reach": 1437653,
         "positive": 1,
         "negative": 4,
         "shortDate": "23 dic",
@@ -1618,7 +1619,7 @@
       {
         "date": "2026-12-24",
         "mentions": 41,
-        "reach": 236652,
+        "reach": 300660,
         "positive": 4,
         "negative": 3,
         "shortDate": "24 dic",
@@ -1627,7 +1628,7 @@
       {
         "date": "2026-12-25",
         "mentions": 8,
-        "reach": 7881,
+        "reach": 11782,
         "positive": 0,
         "negative": 2,
         "shortDate": "25 dic",
@@ -1636,7 +1637,7 @@
       {
         "date": "2026-12-26",
         "mentions": 16,
-        "reach": 334287,
+        "reach": 338173,
         "positive": 0,
         "negative": 4,
         "shortDate": "26 dic",
@@ -1654,7 +1655,7 @@
       {
         "date": "2026-12-28",
         "mentions": 25,
-        "reach": 114621,
+        "reach": 114786,
         "positive": 1,
         "negative": 10,
         "shortDate": "28 dic",
@@ -1680,24 +1681,24 @@
       },
       {
         "date": "2026-12-31",
-        "mentions": 3,
-        "reach": 3269,
+        "mentions": 4,
+        "reach": 4828,
         "positive": 2,
         "negative": 0,
         "shortDate": "31 dic",
-        "neutral": 1
+        "neutral": 2
+      },
+      {
+        "date": "2027-01-01",
+        "mentions": 8,
+        "reach": 15752,
+        "positive": 0,
+        "negative": 2,
+        "shortDate": "1 ene",
+        "neutral": 6
       }
     ],
     "X (Twitter)": [
-      {
-        "date": "2026-12-02",
-        "mentions": 0,
-        "reach": 0,
-        "positive": 0,
-        "negative": 0,
-        "shortDate": "2 dic",
-        "neutral": 0
-      },
       {
         "date": "2026-12-03",
         "mentions": 1,
@@ -1958,18 +1959,18 @@
         "negative": 0,
         "shortDate": "31 dic",
         "neutral": 2
+      },
+      {
+        "date": "2027-01-01",
+        "mentions": 3,
+        "reach": 44218,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "1 ene",
+        "neutral": 3
       }
     ],
     "YouTube/Videos": [
-      {
-        "date": "2026-12-02",
-        "mentions": 9,
-        "reach": 5587,
-        "positive": 0,
-        "negative": 0,
-        "shortDate": "2 dic",
-        "neutral": 9
-      },
       {
         "date": "2026-12-03",
         "mentions": 5,
@@ -2224,24 +2225,24 @@
       },
       {
         "date": "2026-12-31",
-        "mentions": 4,
-        "reach": 2241,
+        "mentions": 6,
+        "reach": 9209,
         "positive": 0,
         "negative": 0,
         "shortDate": "31 dic",
-        "neutral": 4
+        "neutral": 6
+      },
+      {
+        "date": "2027-01-01",
+        "mentions": 3,
+        "reach": 71302,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "1 ene",
+        "neutral": 3
       }
     ],
     "Blogs/Web": [
-      {
-        "date": "2026-12-02",
-        "mentions": 4,
-        "reach": 1145,
-        "positive": 0,
-        "negative": 0,
-        "shortDate": "2 dic",
-        "neutral": 4
-      },
       {
         "date": "2026-12-03",
         "mentions": 0,
@@ -2433,12 +2434,12 @@
       },
       {
         "date": "2026-12-24",
-        "mentions": 25,
-        "reach": 18313,
+        "mentions": 26,
+        "reach": 18463,
         "positive": 0,
         "negative": 0,
         "shortDate": "24 dic",
-        "neutral": 25
+        "neutral": 26
       },
       {
         "date": "2026-12-25",
@@ -2451,12 +2452,12 @@
       },
       {
         "date": "2026-12-26",
-        "mentions": 3,
-        "reach": 5300,
+        "mentions": 4,
+        "reach": 5450,
         "positive": 0,
         "negative": 0,
         "shortDate": "26 dic",
-        "neutral": 3
+        "neutral": 4
       },
       {
         "date": "2026-12-27",
@@ -2478,12 +2479,12 @@
       },
       {
         "date": "2026-12-29",
-        "mentions": 5,
-        "reach": 750,
+        "mentions": 6,
+        "reach": 900,
         "positive": 0,
         "negative": 1,
         "shortDate": "29 dic",
-        "neutral": 4
+        "neutral": 5
       },
       {
         "date": "2026-12-30",
@@ -2496,24 +2497,24 @@
       },
       {
         "date": "2026-12-31",
-        "mentions": 13,
-        "reach": 1950,
+        "mentions": 15,
+        "reach": 4233,
         "positive": 0,
         "negative": 0,
         "shortDate": "31 dic",
-        "neutral": 13
+        "neutral": 15
+      },
+      {
+        "date": "2027-01-01",
+        "mentions": 2,
+        "reach": 300,
+        "positive": 0,
+        "negative": 0,
+        "shortDate": "1 ene",
+        "neutral": 2
       }
     ],
     "Otras redes": [
-      {
-        "date": "2026-12-02",
-        "mentions": 1,
-        "reach": 11,
-        "positive": 0,
-        "negative": 0,
-        "shortDate": "2 dic",
-        "neutral": 1
-      },
       {
         "date": "2026-12-03",
         "mentions": 1,
@@ -2774,20 +2775,20 @@
         "negative": 1,
         "shortDate": "31 dic",
         "neutral": 0
+      },
+      {
+        "date": "2027-01-01",
+        "mentions": 1,
+        "reach": 11,
+        "positive": 0,
+        "negative": 1,
+        "shortDate": "1 ene",
+        "neutral": 0
       }
     ]
   },
   "lensDaily": {
     "ALL": [
-      {
-        "date": "2026-12-02",
-        "mentions": 20,
-        "reach": 17901,
-        "positive": 0,
-        "negative": 2,
-        "shortDate": "2 dic",
-        "neutral": 18
-      },
       {
         "date": "2026-12-03",
         "mentions": 11,
@@ -2818,7 +2819,7 @@
       {
         "date": "2026-12-06",
         "mentions": 65,
-        "reach": 228652,
+        "reach": 228653,
         "positive": 1,
         "negative": 2,
         "shortDate": "6 dic",
@@ -2836,7 +2837,7 @@
       {
         "date": "2026-12-08",
         "mentions": 49,
-        "reach": 189382,
+        "reach": 189795,
         "positive": 1,
         "negative": 1,
         "shortDate": "8 dic",
@@ -2854,7 +2855,7 @@
       {
         "date": "2026-12-10",
         "mentions": 39,
-        "reach": 185009,
+        "reach": 188000,
         "positive": 0,
         "negative": 2,
         "shortDate": "10 dic",
@@ -2863,7 +2864,7 @@
       {
         "date": "2026-12-11",
         "mentions": 27,
-        "reach": 33613,
+        "reach": 33916,
         "positive": 1,
         "negative": 0,
         "shortDate": "11 dic",
@@ -2899,7 +2900,7 @@
       {
         "date": "2026-12-15",
         "mentions": 20,
-        "reach": 179913,
+        "reach": 179930,
         "positive": 3,
         "negative": 2,
         "shortDate": "15 dic",
@@ -2944,7 +2945,7 @@
       {
         "date": "2026-12-20",
         "mentions": 24,
-        "reach": 117693,
+        "reach": 117703,
         "positive": 0,
         "negative": 2,
         "shortDate": "20 dic",
@@ -2953,7 +2954,7 @@
       {
         "date": "2026-12-21",
         "mentions": 43,
-        "reach": 289038,
+        "reach": 294973,
         "positive": 2,
         "negative": 0,
         "shortDate": "21 dic",
@@ -2970,26 +2971,26 @@
       },
       {
         "date": "2026-12-23",
-        "mentions": 478,
-        "reach": 5444746,
+        "mentions": 479,
+        "reach": 5625783,
         "positive": 6,
         "negative": 43,
         "shortDate": "23 dic",
-        "neutral": 429
+        "neutral": 430
       },
       {
         "date": "2026-12-24",
-        "mentions": 334,
-        "reach": 2592255,
+        "mentions": 336,
+        "reach": 2667465,
         "positive": 7,
-        "negative": 20,
+        "negative": 21,
         "shortDate": "24 dic",
-        "neutral": 307
+        "neutral": 308
       },
       {
         "date": "2026-12-25",
         "mentions": 71,
-        "reach": 202785,
+        "reach": 206686,
         "positive": 1,
         "negative": 13,
         "shortDate": "25 dic",
@@ -2997,12 +2998,12 @@
       },
       {
         "date": "2026-12-26",
-        "mentions": 119,
-        "reach": 2156814,
+        "mentions": 120,
+        "reach": 2160850,
         "positive": 3,
         "negative": 22,
         "shortDate": "26 dic",
-        "neutral": 94
+        "neutral": 95
       },
       {
         "date": "2026-12-27",
@@ -3016,7 +3017,7 @@
       {
         "date": "2026-12-28",
         "mentions": 107,
-        "reach": 431070,
+        "reach": 431235,
         "positive": 3,
         "negative": 20,
         "shortDate": "28 dic",
@@ -3024,42 +3025,42 @@
       },
       {
         "date": "2026-12-29",
-        "mentions": 80,
-        "reach": 173520,
+        "mentions": 82,
+        "reach": 173896,
         "positive": 1,
         "negative": 6,
         "shortDate": "29 dic",
-        "neutral": 73
+        "neutral": 75
       },
       {
         "date": "2026-12-30",
-        "mentions": 44,
-        "reach": 335361,
+        "mentions": 45,
+        "reach": 335511,
         "positive": 1,
         "negative": 5,
         "shortDate": "30 dic",
-        "neutral": 38
+        "neutral": 39
       },
       {
         "date": "2026-12-31",
-        "mentions": 32,
-        "reach": 36413,
+        "mentions": 43,
+        "reach": 49620,
         "positive": 4,
         "negative": 1,
         "shortDate": "31 dic",
-        "neutral": 27
+        "neutral": 38
+      },
+      {
+        "date": "2027-01-01",
+        "mentions": 27,
+        "reach": 152134,
+        "positive": 0,
+        "negative": 4,
+        "shortDate": "1 ene",
+        "neutral": 23
       }
     ],
     "EEUU": [
-      {
-        "date": "2026-12-02",
-        "mentions": 5,
-        "reach": 11158,
-        "positive": 0,
-        "negative": 2,
-        "shortDate": "2 dic",
-        "neutral": 3
-      },
       {
         "date": "2026-12-03",
         "mentions": 4,
@@ -3090,7 +3091,7 @@
       {
         "date": "2026-12-06",
         "mentions": 7,
-        "reach": 51208,
+        "reach": 51209,
         "positive": 0,
         "negative": 0,
         "shortDate": "6 dic",
@@ -3135,7 +3136,7 @@
       {
         "date": "2026-12-11",
         "mentions": 10,
-        "reach": 21156,
+        "reach": 21432,
         "positive": 1,
         "negative": 0,
         "shortDate": "11 dic",
@@ -3216,7 +3217,7 @@
       {
         "date": "2026-12-20",
         "mentions": 9,
-        "reach": 26519,
+        "reach": 26529,
         "positive": 0,
         "negative": 0,
         "shortDate": "20 dic",
@@ -3225,7 +3226,7 @@
       {
         "date": "2026-12-21",
         "mentions": 13,
-        "reach": 66885,
+        "reach": 71362,
         "positive": 0,
         "negative": 0,
         "shortDate": "21 dic",
@@ -3242,26 +3243,26 @@
       },
       {
         "date": "2026-12-23",
-        "mentions": 414,
-        "reach": 5027362,
+        "mentions": 413,
+        "reach": 5170143,
         "positive": 4,
         "negative": 30,
         "shortDate": "23 dic",
-        "neutral": 380
+        "neutral": 379
       },
       {
         "date": "2026-12-24",
-        "mentions": 262,
-        "reach": 2470034,
+        "mentions": 263,
+        "reach": 2523603,
         "positive": 5,
         "negative": 16,
         "shortDate": "24 dic",
-        "neutral": 241
+        "neutral": 242
       },
       {
         "date": "2026-12-25",
         "mentions": 45,
-        "reach": 154697,
+        "reach": 157098,
         "positive": 1,
         "negative": 7,
         "shortDate": "25 dic",
@@ -3270,11 +3271,11 @@
       {
         "date": "2026-12-26",
         "mentions": 83,
-        "reach": 1883116,
+        "reach": 1877289,
         "positive": 2,
-        "negative": 12,
+        "negative": 11,
         "shortDate": "26 dic",
-        "neutral": 69
+        "neutral": 70
       },
       {
         "date": "2026-12-27",
@@ -3288,7 +3289,7 @@
       {
         "date": "2026-12-28",
         "mentions": 64,
-        "reach": 315964,
+        "reach": 316129,
         "positive": 2,
         "negative": 15,
         "shortDate": "28 dic",
@@ -3296,12 +3297,12 @@
       },
       {
         "date": "2026-12-29",
-        "mentions": 32,
-        "reach": 141042,
+        "mentions": 33,
+        "reach": 141268,
         "positive": 0,
         "negative": 4,
         "shortDate": "29 dic",
-        "neutral": 28
+        "neutral": 29
       },
       {
         "date": "2026-12-30",
@@ -3314,24 +3315,24 @@
       },
       {
         "date": "2026-12-31",
-        "mentions": 7,
-        "reach": 9606,
+        "mentions": 12,
+        "reach": 13824,
         "positive": 0,
         "negative": 0,
         "shortDate": "31 dic",
-        "neutral": 7
+        "neutral": 12
+      },
+      {
+        "date": "2027-01-01",
+        "mentions": 11,
+        "reach": 14399,
+        "positive": 0,
+        "negative": 2,
+        "shortDate": "1 ene",
+        "neutral": 9
       }
     ],
     "NARCO": [
-      {
-        "date": "2026-12-02",
-        "mentions": 8,
-        "reach": 13055,
-        "positive": 0,
-        "negative": 2,
-        "shortDate": "2 dic",
-        "neutral": 6
-      },
       {
         "date": "2026-12-03",
         "mentions": 4,
@@ -3352,21 +3353,21 @@
       },
       {
         "date": "2026-12-05",
-        "mentions": 6,
-        "reach": 12051,
+        "mentions": 4,
+        "reach": 11957,
         "positive": 0,
         "negative": 1,
         "shortDate": "5 dic",
-        "neutral": 5
+        "neutral": 3
       },
       {
         "date": "2026-12-06",
-        "mentions": 6,
-        "reach": 31033,
+        "mentions": 5,
+        "reach": 30883,
         "positive": 0,
         "negative": 0,
         "shortDate": "6 dic",
-        "neutral": 6
+        "neutral": 5
       },
       {
         "date": "2026-12-07",
@@ -3398,7 +3399,7 @@
       {
         "date": "2026-12-10",
         "mentions": 19,
-        "reach": 156890,
+        "reach": 159881,
         "positive": 0,
         "negative": 2,
         "shortDate": "10 dic",
@@ -3451,21 +3452,21 @@
       },
       {
         "date": "2026-12-16",
-        "mentions": 9,
-        "reach": 90548,
+        "mentions": 8,
+        "reach": 86845,
         "positive": 0,
         "negative": 0,
         "shortDate": "16 dic",
-        "neutral": 9
+        "neutral": 8
       },
       {
         "date": "2026-12-17",
-        "mentions": 21,
-        "reach": 57374,
+        "mentions": 20,
+        "reach": 57097,
         "positive": 0,
         "negative": 3,
         "shortDate": "17 dic",
-        "neutral": 18
+        "neutral": 17
       },
       {
         "date": "2026-12-18",
@@ -3496,26 +3497,26 @@
       },
       {
         "date": "2026-12-21",
-        "mentions": 8,
-        "reach": 21963,
+        "mentions": 9,
+        "reach": 22259,
         "positive": 0,
         "negative": 0,
         "shortDate": "21 dic",
-        "neutral": 8
+        "neutral": 9
       },
       {
         "date": "2026-12-22",
-        "mentions": 10,
-        "reach": 17320,
+        "mentions": 9,
+        "reach": 15634,
         "positive": 0,
         "negative": 0,
         "shortDate": "22 dic",
-        "neutral": 10
+        "neutral": 9
       },
       {
         "date": "2026-12-23",
         "mentions": 298,
-        "reach": 3849353,
+        "reach": 3966547,
         "positive": 4,
         "negative": 31,
         "shortDate": "23 dic",
@@ -3523,10 +3524,10 @@
       },
       {
         "date": "2026-12-24",
-        "mentions": 151,
-        "reach": 1626399,
+        "mentions": 152,
+        "reach": 1667659,
         "positive": 1,
-        "negative": 11,
+        "negative": 12,
         "shortDate": "24 dic",
         "neutral": 139
       },
@@ -3541,21 +3542,21 @@
       },
       {
         "date": "2026-12-26",
-        "mentions": 40,
-        "reach": 348144,
+        "mentions": 41,
+        "reach": 352180,
         "positive": 0,
         "negative": 8,
         "shortDate": "26 dic",
-        "neutral": 32
+        "neutral": 33
       },
       {
         "date": "2026-12-27",
-        "mentions": 17,
-        "reach": 154132,
+        "mentions": 16,
+        "reach": 146588,
         "positive": 1,
         "negative": 1,
         "shortDate": "27 dic",
-        "neutral": 15
+        "neutral": 14
       },
       {
         "date": "2026-12-28",
@@ -3568,12 +3569,12 @@
       },
       {
         "date": "2026-12-29",
-        "mentions": 18,
-        "reach": 106493,
+        "mentions": 19,
+        "reach": 106719,
         "positive": 0,
         "negative": 2,
         "shortDate": "29 dic",
-        "neutral": 16
+        "neutral": 17
       },
       {
         "date": "2026-12-30",
@@ -3586,24 +3587,24 @@
       },
       {
         "date": "2026-12-31",
-        "mentions": 9,
-        "reach": 13874,
+        "mentions": 12,
+        "reach": 23419,
         "positive": 1,
         "negative": 0,
         "shortDate": "31 dic",
-        "neutral": 8
+        "neutral": 11
+      },
+      {
+        "date": "2027-01-01",
+        "mentions": 7,
+        "reach": 20263,
+        "positive": 0,
+        "negative": 1,
+        "shortDate": "1 ene",
+        "neutral": 6
       }
     ],
     "PRES": [
-      {
-        "date": "2026-12-02",
-        "mentions": 3,
-        "reach": 10858,
-        "positive": 0,
-        "negative": 2,
-        "shortDate": "2 dic",
-        "neutral": 1
-      },
       {
         "date": "2026-12-03",
         "mentions": 1,
@@ -3652,7 +3653,7 @@
       {
         "date": "2026-12-08",
         "mentions": 3,
-        "reach": 8176,
+        "reach": 8589,
         "positive": 0,
         "negative": 0,
         "shortDate": "8 dic",
@@ -3679,7 +3680,7 @@
       {
         "date": "2026-12-11",
         "mentions": 2,
-        "reach": 503,
+        "reach": 530,
         "positive": 0,
         "negative": 0,
         "shortDate": "11 dic",
@@ -3787,7 +3788,7 @@
       {
         "date": "2026-12-23",
         "mentions": 347,
-        "reach": 4064164,
+        "reach": 4132674,
         "positive": 2,
         "negative": 30,
         "shortDate": "23 dic",
@@ -3795,12 +3796,12 @@
       },
       {
         "date": "2026-12-24",
-        "mentions": 169,
-        "reach": 1788876,
+        "mentions": 170,
+        "reach": 1819888,
         "positive": 1,
         "negative": 16,
         "shortDate": "24 dic",
-        "neutral": 152
+        "neutral": 153
       },
       {
         "date": "2026-12-25",
@@ -3813,12 +3814,12 @@
       },
       {
         "date": "2026-12-26",
-        "mentions": 81,
-        "reach": 1649194,
+        "mentions": 82,
+        "reach": 1649344,
         "positive": 2,
         "negative": 16,
         "shortDate": "26 dic",
-        "neutral": 63
+        "neutral": 64
       },
       {
         "date": "2026-12-27",
@@ -3840,21 +3841,21 @@
       },
       {
         "date": "2026-12-29",
-        "mentions": 13,
-        "reach": 84622,
+        "mentions": 14,
+        "reach": 84848,
         "positive": 0,
         "negative": 3,
         "shortDate": "29 dic",
-        "neutral": 10
+        "neutral": 11
       },
       {
         "date": "2026-12-30",
-        "mentions": 8,
-        "reach": 43889,
+        "mentions": 9,
+        "reach": 44039,
         "positive": 0,
         "negative": 2,
         "shortDate": "30 dic",
-        "neutral": 6
+        "neutral": 7
       },
       {
         "date": "2026-12-31",
@@ -3864,18 +3865,18 @@
         "negative": 0,
         "shortDate": "31 dic",
         "neutral": 3
+      },
+      {
+        "date": "2027-01-01",
+        "mentions": 8,
+        "reach": 21300,
+        "positive": 0,
+        "negative": 1,
+        "shortDate": "1 ene",
+        "neutral": 7
       }
     ],
     "CIUD": [
-      {
-        "date": "2026-12-02",
-        "mentions": 12,
-        "reach": 7750,
-        "positive": 0,
-        "negative": 0,
-        "shortDate": "2 dic",
-        "neutral": 12
-      },
       {
         "date": "2026-12-03",
         "mentions": 7,
@@ -3906,7 +3907,7 @@
       {
         "date": "2026-12-06",
         "mentions": 12,
-        "reach": 204356,
+        "reach": 204357,
         "positive": 0,
         "negative": 2,
         "shortDate": "6 dic",
@@ -3924,7 +3925,7 @@
       {
         "date": "2026-12-08",
         "mentions": 13,
-        "reach": 104080,
+        "reach": 104493,
         "positive": 1,
         "negative": 1,
         "shortDate": "8 dic",
@@ -3942,7 +3943,7 @@
       {
         "date": "2026-12-10",
         "mentions": 15,
-        "reach": 54508,
+        "reach": 57499,
         "positive": 0,
         "negative": 0,
         "shortDate": "10 dic",
@@ -3951,7 +3952,7 @@
       {
         "date": "2026-12-11",
         "mentions": 16,
-        "reach": 14521,
+        "reach": 14824,
         "positive": 1,
         "negative": 0,
         "shortDate": "11 dic",
@@ -3987,7 +3988,7 @@
       {
         "date": "2026-12-15",
         "mentions": 10,
-        "reach": 156109,
+        "reach": 156126,
         "positive": 3,
         "negative": 1,
         "shortDate": "15 dic",
@@ -4032,7 +4033,7 @@
       {
         "date": "2026-12-20",
         "mentions": 6,
-        "reach": 28084,
+        "reach": 28094,
         "positive": 0,
         "negative": 1,
         "shortDate": "20 dic",
@@ -4041,7 +4042,7 @@
       {
         "date": "2026-12-21",
         "mentions": 10,
-        "reach": 243961,
+        "reach": 249896,
         "positive": 2,
         "negative": 0,
         "shortDate": "21 dic",
@@ -4058,26 +4059,26 @@
       },
       {
         "date": "2026-12-23",
-        "mentions": 326,
-        "reach": 4422205,
+        "mentions": 327,
+        "reach": 4603242,
         "positive": 5,
         "negative": 38,
         "shortDate": "23 dic",
-        "neutral": 283
+        "neutral": 284
       },
       {
         "date": "2026-12-24",
-        "mentions": 207,
-        "reach": 1719666,
+        "mentions": 208,
+        "reach": 1794726,
         "positive": 6,
-        "negative": 14,
+        "negative": 15,
         "shortDate": "24 dic",
         "neutral": 187
       },
       {
         "date": "2026-12-25",
         "mentions": 48,
-        "reach": 142425,
+        "reach": 146326,
         "positive": 0,
         "negative": 13,
         "shortDate": "25 dic",
@@ -4086,7 +4087,7 @@
       {
         "date": "2026-12-26",
         "mentions": 97,
-        "reach": 2116228,
+        "reach": 2120114,
         "positive": 3,
         "negative": 19,
         "shortDate": "26 dic",
@@ -4104,7 +4105,7 @@
       {
         "date": "2026-12-28",
         "mentions": 64,
-        "reach": 282517,
+        "reach": 282682,
         "positive": 2,
         "negative": 20,
         "shortDate": "28 dic",
@@ -4130,12 +4131,21 @@
       },
       {
         "date": "2026-12-31",
-        "mentions": 14,
-        "reach": 22177,
+        "mentions": 17,
+        "reach": 30704,
         "positive": 4,
         "negative": 1,
         "shortDate": "31 dic",
-        "neutral": 9
+        "neutral": 12
+      },
+      {
+        "date": "2027-01-01",
+        "mentions": 18,
+        "reach": 138101,
+        "positive": 0,
+        "negative": 4,
+        "shortDate": "1 ene",
+        "neutral": 14
       }
     ]
   },
@@ -4143,105 +4153,105 @@
     {
       "platform": "Noticias",
       "key": "Noticias",
-      "mentions": 396,
-      "sharePct": 29.7,
-      "reach": 2587586,
+      "mentions": 411,
+      "sharePct": 29.8,
+      "reach": 2604092,
       "positive": 4,
       "negative": 15,
-      "neutral": 377,
+      "neutral": 392,
       "posRate": 1,
-      "negRate": 3.8,
-      "role": "Agenda informativa nacional e internacional; cobertura 95,2% neutra con seguimiento a vínculos de señalados, la UNE y alertas migratorias."
+      "negRate": 3.6,
+      "role": "Agenda informativa nacional e internacional; cobertura 95,4% neutra con seguimiento a vínculos de señalados, la UNE y alertas migratorias."
     },
     {
       "platform": "Facebook",
       "key": "Facebook",
-      "mentions": 193,
-      "sharePct": 14.5,
-      "reach": 4554051,
+      "mentions": 198,
+      "sharePct": 14.4,
+      "reach": 4572598,
       "positive": 5,
-      "negative": 21,
-      "neutral": 167,
-      "posRate": 2.6,
-      "negRate": 10.9,
-      "role": "Líder absoluto en alcance (4,55 M · 37,9% del total); epicentro de medios masivos guatemaltecos, caso Pineda/Servir y descargos públicos."
+      "negative": 23,
+      "neutral": 170,
+      "posRate": 2.5,
+      "negRate": 11.6,
+      "role": "Líder absoluto en alcance (4,57 M · 36,8% del total); epicentro de medios masivos guatemaltecos, prensa departamental, caso Pineda/Servir y descargos públicos."
+    },
+    {
+      "platform": "TikTok",
+      "key": "TikTok",
+      "mentions": 182,
+      "sharePct": 13.2,
+      "reach": 2266188,
+      "positive": 10,
+      "negative": 28,
+      "neutral": 144,
+      "posRate": 5.5,
+      "negRate": 15.4,
+      "role": "Segundo pico de alcance social (2,27 M) y alta reactividad ciudadano-política: sátira UNE, Polo Salazar, caso Arzú y escrutinio electoral 2027."
     },
     {
       "platform": "Instagram",
       "key": "Instagram",
       "mentions": 180,
-      "sharePct": 13.5,
+      "sharePct": 13.1,
       "reach": 511905,
       "positive": 7,
       "negative": 16,
       "neutral": 157,
       "posRate": 3.9,
       "negRate": 8.9,
-      "role": "Tercera fuente por volumen (180 menc.); despliegue visual de medios, postura de Zury Ríos, caso Pineda y salida de Mario Méndez de la UNE."
-    },
-    {
-      "platform": "TikTok",
-      "key": "TikTok",
-      "mentions": 173,
-      "sharePct": 13,
-      "reach": 1996557,
-      "positive": 10,
-      "negative": 26,
-      "neutral": 137,
-      "posRate": 5.8,
-      "negRate": 15,
-      "role": "Segundo pico de alcance social (2,00 M) y alta reactividad ciudadano-política: sátira UNE, Polo Salazar, caso Arzú y escrutinio electoral 2027."
+      "role": "Cuarta fuente por volumen (180 menc.); despliegue visual de medios, postura de Zury Ríos, caso Pineda y salida de Mario Méndez de la UNE."
     },
     {
       "platform": "X (Twitter)",
       "key": "X (Twitter)",
-      "mentions": 154,
-      "sharePct": 11.6,
-      "reach": 1577424,
+      "mentions": 157,
+      "sharePct": 11.4,
+      "reach": 1621642,
       "positive": 1,
       "negative": 48,
-      "neutral": 105,
+      "neutral": 108,
       "posRate": 0.6,
-      "negRate": 31.2,
-      "role": "Red de mayor dureza crítica (31,2% negativo); periodistas, juristas, presión al TSE y cuestionamientos a descargos."
+      "negRate": 30.6,
+      "role": "Red de mayor dureza crítica (30,6% negativo); periodistas, juristas, presión al TSE y cuestionamientos a descargos."
     },
     {
       "platform": "YouTube/Videos",
       "key": "YouTube/Videos",
-      "mentions": 106,
-      "sharePct": 8,
-      "reach": 614958,
+      "mentions": 111,
+      "sharePct": 8.1,
+      "reach": 693228,
       "positive": 0,
       "negative": 2,
-      "neutral": 104,
+      "neutral": 109,
       "posRate": 0,
-      "negRate": 1.9,
+      "negRate": 1.8,
       "role": "Noticieros, cápsulas de análisis electoral (Canal Antigua, Libertópolis, Jay Fonseca) y ampliación de alertas migratorias."
     },
     {
       "platform": "Blogs/Web",
       "key": "Blogs/Web",
-      "mentions": 104,
-      "sharePct": 7.8,
-      "reach": 98437,
+      "mentions": 111,
+      "sharePct": 8.1,
+      "reach": 101470,
       "positive": 1,
       "negative": 1,
-      "neutral": 102,
-      "posRate": 1,
-      "negRate": 1,
-      "role": "Portales independientes, columnas de opinión (Elefante / alianzas 2027) y análisis geopolítico regional."
+      "neutral": 109,
+      "posRate": 0.9,
+      "negRate": 0.9,
+      "role": "Portales independientes (Metroredes, El Metropolitano), columnas de opinión y análisis geopolítico regional."
     },
     {
       "platform": "Otras redes",
       "key": "Otras redes",
-      "mentions": 26,
+      "mentions": 27,
       "sharePct": 2,
-      "reach": 61637,
+      "reach": 61648,
       "positive": 0,
-      "negative": 4,
+      "negative": 5,
       "neutral": 22,
       "posRate": 0,
-      "negRate": 15.4,
+      "negRate": 18.5,
       "role": "Foros y comunidades abiertas secundarias que replican titulares y listados."
     }
   ],
@@ -4249,29 +4259,29 @@
     {
       "scope": "Sin geolocalización confirmada (incluye gran parte de FB, IG y TikTok GT)",
       "short": "Sin geoloc.",
-      "mentions": 625,
-      "sharePct": 46.9,
-      "reach": 5298875,
+      "mentions": 647,
+      "sharePct": 47,
+      "reach": 5327149,
       "positive": 10,
-      "negative": 64,
+      "negative": 65,
       "color": "#94A3B8"
     },
     {
       "scope": "Guatemala (medios y cuentas geolocalizadas GT)",
       "short": "Guatemala",
-      "mentions": 421,
-      "sharePct": 31.6,
-      "reach": 4142321,
+      "mentions": 436,
+      "sharePct": 31.7,
+      "reach": 4394634,
       "positive": 14,
-      "negative": 56,
+      "negative": 60,
       "color": "#662B81"
     },
     {
       "scope": "Otros países internacionales (MX, ES, CL, CO, SV, BR, etc.)",
       "short": "LatAm / Global",
-      "mentions": 177,
-      "sharePct": 13.3,
-      "reach": 1805239,
+      "mentions": 178,
+      "sharePct": 12.9,
+      "reach": 1806289,
       "positive": 1,
       "negative": 5,
       "color": "#0092A4"
@@ -4279,9 +4289,9 @@
     {
       "scope": "Estados Unidos (US)",
       "short": "Estados Unidos",
-      "mentions": 109,
-      "sharePct": 8.2,
-      "reach": 756120,
+      "mentions": 116,
+      "sharePct": 8.4,
+      "reach": 904699,
       "positive": 3,
       "negative": 8,
       "color": "#F2BB39"
@@ -4290,12 +4300,12 @@
   "narratives": [
     {
       "id": "elecciones2027",
-      "mentions": 782,
-      "sharePct": 58.7,
-      "reach": 7238284,
-      "positive": 18,
-      "negative": 62,
-      "neutral": 702,
+      "mentions": 827,
+      "sharePct": 60.1,
+      "reach": 6959938,
+      "positive": 17,
+      "negative": 78,
+      "neutral": 732,
       "lenses": [
         "ALL",
         "PRES",
@@ -4303,18 +4313,18 @@
         "CIUD"
       ],
       "sampleQuote": {
-        "author": "@edgarortizgtm / TikTok e IG GT (29–31 dic)",
-        "text": "Debate constitucional (Art. 113) y costo electoral rumbo a 2027: salida de Mario Méndez de la fórmula UNE y escrutinio ciudadano a candidatos sin visa."
+        "author": "@edgarortizgtm / Metroredes / TikTok e IG GT (29 dic–1 ene)",
+        "text": "Debate constitucional (Art. 113) y tablero fragmentado rumbo a 2027: salida de Mario Méndez de la fórmula UNE y escrutinio ciudadano a candidatos sin visa."
       }
     },
     {
       "id": "narcopolitica",
-      "mentions": 621,
-      "sharePct": 46.6,
-      "reach": 6832069,
+      "mentions": 633,
+      "sharePct": 46,
+      "reach": 7017049,
       "positive": 8,
-      "negative": 77,
-      "neutral": 536,
+      "negative": 79,
+      "neutral": 546,
       "lenses": [
         "ALL",
         "NARCO",
@@ -4322,36 +4332,36 @@
         "CIUD"
       ],
       "sampleQuote": {
-        "author": "Edmond Mulet / @narconexiones / Prensa Libre",
+        "author": "Edmond Mulet / @narconexiones / LatamEnCorto / Prensa Libre",
         "text": "La decisión estadounidense expone la penetración de la narcopolítica en partidos, Congreso y municipalidades y abre escrutinio a los círculos cercanos rumbo a 2027."
       }
     },
     {
       "id": "financiamiento",
-      "mentions": 346,
-      "sharePct": 26,
-      "reach": 3245847,
+      "mentions": 360,
+      "sharePct": 26.1,
+      "reach": 3387474,
       "positive": 5,
-      "negative": 30,
-      "neutral": 311,
+      "negative": 31,
+      "neutral": 324,
       "lenses": [
         "ALL",
         "NARCO",
         "PRES"
       ],
       "sampleQuote": {
-        "author": "Debate ciudadano · TikTok, IG y Prensa (30–31 dic)",
-        "text": "Llamados a blindar campañas frente al dinero ilícito, depuración de listas partidarias (UNE, Servir, Vamos) y surgimiento de mensajes anticorrupción rumbo a 2027."
+        "author": "Debate ciudadano · TikTok, IG y Metroredes (30 dic–1 ene)",
+        "text": "Llamados a blindar campañas frente al dinero ilícito, depuración de listas partidarias (UNE, Servir, Vamos) y cuestionamientos sobre financiamiento político en 2027."
       }
     },
     {
       "id": "anticorrupcion",
-      "mentions": 277,
-      "sharePct": 20.8,
-      "reach": 3073859,
-      "positive": 6,
-      "negative": 37,
-      "neutral": 234,
+      "mentions": 300,
+      "sharePct": 21.8,
+      "reach": 3239868,
+      "positive": 7,
+      "negative": 53,
+      "neutral": 240,
       "lenses": [
         "ALL",
         "EEUU",
@@ -4364,181 +4374,181 @@
     },
     {
       "id": "injerencia",
-      "mentions": 154,
-      "sharePct": 11.6,
-      "reach": 1127833,
-      "positive": 5,
-      "negative": 21,
-      "neutral": 128,
+      "mentions": 162,
+      "sharePct": 11.8,
+      "reach": 1156107,
+      "positive": 0,
+      "negative": 27,
+      "neutral": 135,
       "lenses": [
         "ALL",
         "EEUU",
         "PRES"
       ],
       "sampleQuote": {
-        "author": "Nery Ramos / Debate en redes (28–31 dic)",
-        "text": "Preocupación por posible presión o incidencia electoral, controversia sobre el rol diplomático estadounidense y reclamos por falta de motivos individuales."
+        "author": "Nery Ramos / Debate en redes (28 dic–1 ene)",
+        "text": "Preocupación por posible presión o incidencia electoral, controversia sobre el rol diplomático estadounidense y señalamientos sobre falta de motivos individuales."
       }
     },
     {
       "id": "pruebas",
       "mentions": 113,
-      "sharePct": 8.5,
-      "reach": 588810,
+      "sharePct": 8.2,
+      "reach": 578445,
       "positive": 0,
-      "negative": 19,
-      "neutral": 94,
+      "negative": 18,
+      "neutral": 95,
       "lenses": [
         "ALL",
         "PRES",
         "EEUU"
       ],
       "sampleQuote": {
-        "author": "Carlos Pineda / UNE / Luis Aguirre / JJ Paredes (30–31 dic)",
-        "text": "Exigencia de pruebas verificables y motivos individuales; al cierre del 31 dic persiste el debate sobre la entrega de ~240 perfiles de Servir y los 12 años sin visa de Pineda."
+        "author": "Carlos Pineda / UNE / Luis Aguirre / JJ Paredes (30 dic–1 ene)",
+        "text": "Exigencia de pruebas verificables y motivos individuales; persiste el debate sobre la entrega de ~240 perfiles de Servir y los 12 años sin visa de Pineda."
       }
     }
   ],
   "actorStats": {
     "sandra-torres": {
-      "mentions": 537,
-      "reach": 5916442,
+      "mentions": 545,
+      "reach": 6004524,
       "positive": 4,
       "negative": 48,
-      "neutral": 485
+      "neutral": 493
     },
     "carlos-pineda": {
-      "mentions": 475,
-      "reach": 6408164,
+      "mentions": 484,
+      "reach": 6517012,
       "positive": 3,
       "negative": 47,
-      "neutral": 425
+      "neutral": 434
     },
     "nery-ramos": {
-      "mentions": 452,
-      "reach": 5321868,
+      "mentions": 460,
+      "reach": 5418280,
       "positive": 7,
-      "negative": 36,
-      "neutral": 409
+      "negative": 37,
+      "neutral": 416
     },
     "roberto-arzu": {
-      "mentions": 384,
-      "reach": 4752348,
+      "mentions": 390,
+      "reach": 4837891,
       "positive": 2,
       "negative": 28,
-      "neutral": 354
+      "neutral": 360
     },
     "luis-fernando-aguirre": {
-      "mentions": 200,
-      "reach": 2367325,
+      "mentions": 202,
+      "reach": 2415296,
       "positive": 1,
       "negative": 13,
-      "neutral": 186
+      "neutral": 188
+    },
+    "jose-ines-castillo": {
+      "mentions": 188,
+      "reach": 1952305,
+      "positive": 1,
+      "negative": 15,
+      "neutral": 172
     },
     "esduin-javier": {
       "mentions": 187,
-      "reach": 2633547,
+      "reach": 2665030,
       "positive": 1,
       "negative": 11,
       "neutral": 175
     },
-    "jose-ines-castillo": {
-      "mentions": 185,
-      "reach": 1939626,
-      "positive": 1,
-      "negative": 15,
-      "neutral": 169
-    },
-    "sofia-hernandez": {
+    "juan-jose-paredes": {
       "mentions": 137,
-      "reach": 1654867,
-      "positive": 3,
-      "negative": 10,
+      "reach": 1790231,
+      "positive": 1,
+      "negative": 12,
       "neutral": 124
     },
-    "juan-jose-paredes": {
-      "mentions": 135,
-      "reach": 1767944,
+    "edilma-navarijo": {
+      "mentions": 136,
+      "reach": 1515355,
       "positive": 1,
       "negative": 11,
-      "neutral": 123
+      "neutral": 124
     },
     "karen-ovalle": {
       "mentions": 130,
-      "reach": 1536748,
+      "reach": 1553414,
       "positive": 1,
       "negative": 9,
       "neutral": 120
     },
-    "edilma-navarijo": {
-      "mentions": 127,
-      "reach": 1475759,
-      "positive": 1,
-      "negative": 11,
-      "neutral": 115
+    "sofia-hernandez": {
+      "mentions": 129,
+      "reach": 1659617,
+      "positive": 3,
+      "negative": 10,
+      "neutral": 116
     },
     "carolina-orellana": {
       "mentions": 123,
-      "reach": 1534644,
+      "reach": 1551706,
       "positive": 1,
       "negative": 9,
       "neutral": 113
     },
     "isel-suniga": {
       "mentions": 122,
-      "reach": 1539042,
+      "reach": 1563204,
       "positive": 1,
       "negative": 9,
       "neutral": 112
     },
     "roderico-ramos": {
       "mentions": 120,
-      "reach": 1412317,
+      "reach": 1417011,
       "positive": 1,
       "negative": 9,
       "neutral": 110
     },
     "sergio-arana": {
       "mentions": 117,
-      "reach": 1436137,
+      "reach": 1441227,
       "positive": 1,
       "negative": 9,
       "neutral": 107
     },
     "rudy-pereira": {
       "mentions": 115,
-      "reach": 1448772,
+      "reach": 1453862,
       "positive": 1,
       "negative": 9,
       "neutral": 105
     },
     "leopoldo-salazar": {
       "mentions": 114,
-      "reach": 1429840,
+      "reach": 1434930,
       "positive": 1,
       "negative": 10,
       "neutral": 103
     },
     "miguel-jordan": {
       "mentions": 114,
-      "reach": 1398810,
+      "reach": 1403561,
       "positive": 1,
       "negative": 9,
       "neutral": 104
     },
-    "carlos-marroquin": {
-      "mentions": 113,
-      "reach": 1391404,
-      "positive": 1,
-      "negative": 9,
-      "neutral": 103
-    },
     "filomeno-hernandez": {
       "mentions": 110,
-      "reach": 1341047,
+      "reach": 1345741,
       "positive": 1,
       "negative": 9,
       "neutral": 100
+    },
+    "carlos-marroquin": {
+      "mentions": 107,
+      "reach": 1352225,
+      "positive": 1,
+      "negative": 9,
+      "neutral": 97
     }
   },
   "mediaEcosystem": {
@@ -5120,9 +5130,9 @@
   },
   "insights": {
     "concerns": [
-      "Impacto directo en fórmulas presidenciales 2027: la renuncia de Mario Méndez Montenegro en la UNE, el escrutinio sobre Polo Salazar en la lista de Hugo Peña, el debate sobre los filtros de ~240 aspirantes de Servir en el caso Carlos Pineda, las diligencias vinculadas a Roberto Arzú y los nexos señalados en el partido Elefante mantienen la presión partidaria.",
-      "Polarización en redes y agenda ampliada de visas: la contraofensiva contra Todd Robinson y la difusión de 15 revocaciones vinculadas a caravanas migrantes sostienen la sensibilidad en torno a la política consular estadounidense.",
-      "Desgaste reputacional sostenido en plataformas sociales: TikTok (2,00 M alc.) e Instagram (180 menc.) mantienen activo el cuestionamiento ciudadano sobre la credibilidad electoral de candidatos sin visa frente a los descargos individuales."
+      "Impacto directo en fórmulas presidenciales 2027: la renuncia de Mario Méndez Montenegro en la UNE, el escrutinio sobre Polo Salazar en la lista de Hugo Peña, el debate sobre los filtros de ~240 aspirantes de Servir en el caso Carlos Pineda, las diligencias vinculadas a Roberto Arzú y el tablero fragmentado destacado el 1 de enero mantienen la presión partidaria.",
+      "Polarización en redes y eco departamental sostenido: la contraofensiva contra Todd Robinson, la difusión de 15 revocaciones vinculadas a caravanas migrantes y la réplica en medios departamentales (Santa Rosa, Petén, Mixco) sostienen la sensibilidad en torno a las visas.",
+      "Desgaste reputacional sostenido en plataformas sociales: TikTok (2,27 M alc.) e Instagram (180 menc.) mantienen activo el cuestionamiento ciudadano sobre la credibilidad electoral de candidatos sin visa frente a los descargos individuales."
     ],
     "openQuestions": [
       "¿Quién reemplazará a Mario Méndez Montenegro en la fórmula de la UNE en su asamblea del 3 de enero y habrá nuevas bajas en partidos con señalados?",
@@ -5130,12 +5140,106 @@
       "¿Qué nuevos nombres podrían sumarse en futuras rondas tras la advertencia oficial de que la lista de 20 personas no es definitiva?"
     ],
     "monitoringPriorities": [
-      "Monitorear el arranque de año (1–3 de enero) y la asamblea de la UNE del 3 de enero conforme regresen columnistas, noticieros y bancadas.",
-      "Medir el costo reputacional en los 4 presidenciables: Sandra Torres lidera volumen (537 menc.) y Carlos Pineda lidera alcance (6,41 M) tras el debate sobre Servir y sus declaraciones sobre la visa.",
+      "Monitorear la asamblea de la UNE del 3 de enero y la reactivación de la agenda política nacional entre el 2 y 5 de enero conforme regresen columnistas, noticieros y bancadas.",
+      "Medir el costo reputacional en los 4 presidenciables: Sandra Torres lidera volumen (545 menc.) y Carlos Pineda lidera alcance (6,52 M) tras el debate sobre Servir y sus declaraciones sobre la visa.",
       "Rastrear en Facebook, Instagram y TikTok la evolución del debate electoral de idoneidad, la postura de partidos aliados y eventuales comunicados adicionales."
     ]
   },
   "mentionsSample": [
+    {
+      "id": "voice-01-1",
+      "date": "2027-01-01",
+      "platform": "Facebook",
+      "role": "Medio departamental (Santa Rosa)",
+      "source": "La Prensa de SANTA ROSA",
+      "author": "@La Prensa de SANTA ROSA",
+      "text": "Nota del 1 de enero en Facebook reportando la revocación y denegación de visas estadounidenses a 20 figuras políticas guatemaltecas, incluyendo cuatro aspirantes presidenciales, y su impacto disruptivo en partidos rumbo a 2027.",
+      "sentiment": "neutral",
+      "reach": 4200,
+      "url": "https://www.facebook.com/",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "PRES",
+        "EEUU",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-01-2",
+      "date": "2027-01-01",
+      "platform": "TikTok",
+      "role": "Medio digital / Creador",
+      "source": "reporte.mixco",
+      "author": "@reporte.mixco",
+      "text": "Video del 1 de enero en TikTok recapitulando a los cuatro presidenciables señalados (Nery Ramos, Sandra Torres, Carlos Pineda y Roberto Arzú) y abriendo debate crítico sobre la reacción de Neto Bran y CREO.",
+      "sentiment": "negative",
+      "reach": 6500,
+      "url": "https://www.tiktok.com/",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "narcopolitica"
+      ],
+      "lenses": [
+        "ALL",
+        "PRES",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-01-3",
+      "date": "2027-01-01",
+      "platform": "TikTok",
+      "role": "Creador especializado",
+      "source": "LatamEnCorto / narconexiones",
+      "author": "@LatamEnCorto",
+      "text": "Entregas del 31 dic y 1 ene analizando el financiamiento político ilícito y las redes de narcopolítica en Guatemala alrededor de los círculos señalados por Washington.",
+      "sentiment": "negative",
+      "reach": 5400,
+      "url": "https://www.tiktok.com/",
+      "origin": "Guatemala",
+      "narratives": [
+        "narcopolitica",
+        "financiamiento",
+        "elecciones2027"
+      ],
+      "lenses": [
+        "ALL",
+        "NARCO",
+        "CIUD"
+      ],
+      "ironyFlag": false
+    },
+    {
+      "id": "voice-01-4",
+      "date": "2027-01-01",
+      "platform": "Blogs/Web",
+      "role": "Medio digital departamental",
+      "source": "Metroredes",
+      "author": "Metroredes",
+      "text": "Análisis del 1 de enero sobre un tablero presidencial 2027 fragmentado tras los retiros de visas y el escrutinio público sobre la idoneidad y capacidad de gobierno de los aspirantes.",
+      "sentiment": "neutral",
+      "reach": 150,
+      "url": "https://metroredes.com/",
+      "origin": "Guatemala",
+      "narratives": [
+        "elecciones2027",
+        "financiamiento"
+      ],
+      "lenses": [
+        "ALL",
+        "PRES",
+        "EEUU"
+      ],
+      "ironyFlag": false
+    },
     {
       "id": "voice-31-1",
       "date": "2026-12-31",
